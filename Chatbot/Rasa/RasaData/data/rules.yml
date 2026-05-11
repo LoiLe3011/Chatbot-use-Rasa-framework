@@ -1,0 +1,344 @@
+version: "3.1"
+
+rules:
+  - rule: Trả lời chào hỏi
+    steps:
+      - intent: chao_hoi
+      - action: chao_hoi/response
+
+  - rule: Trả lời quy định ra vào cổng
+    steps:
+      - intent: quy_dinh_ra_vao_cong
+      - action: quy_dinh_ra_vao_cong/response
+
+  - rule: Trả lời liên chi đoàn học viện
+    steps:
+      - intent: lien_chi_doan_hoc_vien
+      - action: lien_chi_doan_hoc_vien/response
+
+  - rule: Trả lời tạm biệt
+    steps:
+      - intent: tam_biet
+      - action: tam_biet/response
+
+  - rule: Trả lời không có thông tin
+    steps:
+      - intent: khong_co_thong_tin
+      - action: khong_co_thong_tin/response
+
+#  - rule: Trả lời giới thiệu sổ tay
+#    steps:
+#      - intent: gioi_thieu_so_tay
+#      - action: gioi_thieu_so_tay/response
+
+  - rule: Trả lời giới thiệu sổ tay
+    steps:
+      - intent: gioi_thieu_so_tay
+      - action: action_answer_from_database
+
+  - rule: Trả lời ý nghĩa logo
+    steps:
+      - intent: y_nghia_logo
+      - action: y_nghia_logo/response
+
+  - rule: Trả lời mô hình tổ chức
+    steps:
+      - intent: mo_hinh_to_chuc
+      - action: mo_hinh_to_chuc/response
+
+  - rule: Trả lời thông tin phòng ban
+    steps:
+      - intent: thong_tin_phong_ban
+      - action: thong_tin_phong_ban/response
+
+  - rule: Trả lời chương trình đào tạo
+    steps:
+      - intent: chuong_trinh_dao_tao
+      - action: chuong_trinh_dao_tao/response
+
+  - rule: Trả lời nội quy lớp học
+    steps:
+      - intent: noi_quy_lop_hoc
+      - action: noi_quy_lop_hoc/response
+
+  - rule: Trả lời nhiệm vụ lớp trưởng
+    steps:
+      - intent: nhiem_vu_lop_truong
+      - action: nhiem_vu_lop_truong/response
+
+  - rule: Trả lời kỷ luật sinh viên
+    steps:
+      - intent: ky_luat_sinh_vien
+      - action: ky_luat_sinh_vien/response
+
+  - rule: Trả lời thẻ sinh viên
+    steps:
+      - intent: the_sinh_vien
+      - action: the_sinh_vien/response
+
+  - rule: Trả lời email sinh viên
+    steps:
+      - intent: email_sinh_vien
+      - action: email_sinh_vien/response
+
+  - rule: Trả lời nội quy ký túc xá
+    steps:
+      - intent: noi_quy_ky_tuc_xa
+      - action: noi_quy_ky_tuc_xa/response
+
+  - rule: Trả lời đào tạo tín chỉ
+    steps:
+      - intent: dao_tao_tin_chi
+      - action: dao_tao_tin_chi/response
+
+  - rule: Trả lời đăng ký môn học
+    steps:
+      - intent: dang_ky_mon_hoc
+      - action: dang_ky_mon_hoc/response
+
+  - rule: Trả lời học bổng vay vốn
+    steps:
+      - intent: hoc_bong_vay_von
+      - action: hoc_bong_vay_von/response
+
+  - rule: Trả lời công tác sinh viên
+    steps:
+      - intent: cong_tac_sinh_vien
+      - action: cong_tac_sinh_vien/response
+
+  - rule: Trả lời biểu mẫu sinh viên
+    steps:
+      - intent: bieu_mau_sinh_vien
+      - action: bieu_mau_sinh_vien/response
+
+  - rule: Trả lời sứ mệnh PTIT
+    steps:
+      - intent: su_mang_ptit
+      - action: su_mang_ptit/response
+
+  - rule: Trả lời nghĩa vụ sinh viên
+    steps:
+      - intent: nghia_vu_sinh_vien
+      - action: nghia_vu_sinh_vien/response
+
+  - rule: Trả lời quyền lợi sinh viên
+    steps:
+      - intent: quyen_loi_sinh_vien
+      - action: quyen_loi_sinh_vien/response
+
+  - rule: Trả lời cố vấn học tập
+    steps:
+      - intent: co_van_hoc_tap
+      - action: co_van_hoc_tap/response
+
+  - rule: Trả lời phương pháp học POWER
+    steps:
+      - intent: phuong_phap_hoc_power
+      - action: phuong_phap_hoc_power/response
+
+  - rule: Trả lời PTIT thành lập năm nào
+    steps:
+      - intent: ptit_thanh_lap_nam_nao
+      - action: faq_ptit_thanh_lap_nam_nao/response
+
+  - rule: Trả lời lịch sử phát triển PTIT
+    steps:
+      - intent: faq_ptit_lich_su_phat_trien
+      - action: faq_ptit_lich_su_phat_trien/response
+
+  - rule: Trả lời FAQ phòng ban
+    steps:
+      - intent: faq_phong_ban
+      - action: faq_phong_ban/response
+
+  - rule: Trả lời FAQ chương trình
+    steps:
+      - intent: faq_chuong_trinh
+      - action: faq_chuong_trinh/response
+
+  - rule: Trả lời FAQ thẻ sinh viên
+    steps:
+      - intent: faq_the_sv
+      - action: faq_the_sv/response
+
+
+
+  - rule: Trả lời FAQ ký túc xá
+    steps:
+      - intent: faq_ky_tuc_xa
+      - action: faq_ky_tuc_xa/response
+
+  - rule: Trả lời FAQ danh sách học bổng
+    steps:
+      - intent: faq_hoc_bong_danh_sach
+      - action: faq_hoc_bong_danh_sach/response
+
+  - rule: Trả lời FAQ điều kiện học bổng
+    steps:
+      - intent: faq_hoc_bong_dieu_kien
+      - action: faq_hoc_bong_dieu_kien/response
+
+  - rule: Trả lời FAQ giá trị học bổng
+    steps:
+      - intent: faq_hoc_bong_gia_tri
+      - action: faq_hoc_bong_gia_tri/response
+
+  - rule: Trả lời FAQ danh sách vay vốn
+    steps:
+      - intent: faq_vay_von_danh_sach
+      - action: faq_vay_von_danh_sach/response
+
+  - rule: Trả lời FAQ điều kiện vay vốn
+    steps:
+      - intent: faq_vay_von_dieu_kien
+      - action: faq_vay_von_dieu_kien/response
+
+  - rule: Trả lời FAQ thủ tục vay vốn
+    steps:
+      - intent: faq_vay_von_thu_tuc
+      - action: faq_vay_von_thu_tuc/response
+
+  - rule: Trả lời FAQ danh sách biểu mẫu
+    steps:
+      - intent: faq_bieu_mau_danh_sach
+      - action: faq_bieu_mau_danh_sach/response
+
+  - rule: Trả lời FAQ lấy biểu mẫu ở đâu
+    steps:
+      - intent: faq_bieu_mau_lay_o_dau
+      - action: faq_bieu_mau_lay_o_dau/response
+
+  - rule: Trả lời FAQ hướng dẫn biểu mẫu
+    steps:
+      - intent: faq_bieu_mau_huong_dan
+      - action: faq_bieu_mau_huong_dan/response
+
+  - rule: Trả lời FAQ đoàn thanh niên
+    steps:
+      - intent: faq_doan_thanh_nien
+      - action: faq_doan_thanh_nien/response
+
+  - rule: Trả lời FAQ địa chỉ
+    steps:
+      - intent: faq_dia_chi
+      - action: faq_dia_chi/response
+
+  - rule: Trả lời FAQ mạng xã hội
+    steps:
+      - intent: faq_mang_xh
+      - action: faq_mang_xh/response
+
+  - rule: Trả lời FAQ câu lạc bộ
+    steps:
+      - intent: faq_cau_lac_bo
+      - action: faq_cau_lac_bo/response
+
+  - rule: Trả lời FAQ CLB văn hóa
+    steps:
+      - intent: faq_clb_van_hoa
+      - action: faq_clb_van_hoa/response
+
+  - rule: Trả lời FAQ CLB thể dục
+    steps:
+      - intent: faq_clb_the_duc
+      - action: faq_clb_the_duc/response
+
+  - rule: Trả lời FAQ kỹ năng
+    steps:
+      - intent: faq_ky_nang
+      - action: faq_ky_nang/response
+
+  - rule: Trả lời FAQ phương pháp POWER
+    steps:
+      - intent: faq_phuong_phap_power
+      - action: faq_phuong_phap_power/response
+
+  - rule: Trả lời FAQ kế hoạch
+    steps:
+      - intent: faq_ke_hoach
+      - action: faq_ke_hoach/response
+
+  - rule: Trả lời FAQ danh sách CLB
+    steps:
+      - intent: faq_clb_danh_sach
+      - action: faq_clb_danh_sach/response
+
+  - rule: Trả lời FAQ địa điểm CLB
+    steps:
+      - intent: faq_clb_dia_diem
+      - action: faq_clb_dia_diem/response
+
+  - rule: Trả lời FAQ hoạt động CLB
+    steps:
+      - intent: faq_clb_hoat_dong
+      - action: faq_clb_hoat_dong/response
+
+  - rule: Trả lời ngành Kỹ thuật điện tử - viễn thông
+    steps:
+      - intent: nganh_ky_thuat_dien_tu_vien_thong
+      - action: nganh_ky_thuat_dien_tu_vien_thong/response
+
+  - rule: Trả lời ngành Công nghệ kỹ thuật điện, điện tử
+    steps:
+      - intent: nganh_cong_nghe_ky_thuat_dien_dien_tu
+      - action: nganh_cong_nghe_ky_thuat_dien_dien_tu/response
+
+  - rule: Trả lời ngành Công nghệ thông tin
+    steps:
+      - intent: nganh_cong_nghe_thong_tin
+      - action: nganh_cong_nghe_thong_tin/response
+
+  - rule: Trả lời ngành Công nghệ đa phương tiện
+    steps:
+      - intent: nganh_cong_nghe_da_phuong_tien
+      - action: nganh_cong_nghe_da_phuong_tien/response
+
+  - rule: Trả lời ngành An toàn thông tin
+    steps:
+      - intent: nganh_an_toan_thong_tin
+      - action: nganh_an_toan_thong_tin/response
+
+  - rule: Trả lời ngành Quản trị kinh doanh
+    steps:
+      - intent: nganh_quan_tri_kinh_doanh
+      - action: nganh_quan_tri_kinh_doanh/response
+
+  - rule: Trả lời ngành Marketing
+    steps:
+      - intent: nganh_marketing
+      - action: nganh_marketing/response
+
+  - rule: Trả lời ngành Kế toán
+    steps:
+      - intent: nganh_ke_toan
+      - action: nganh_ke_toan/response
+
+  - rule: Trả lời ngành Kỹ thuật Điều khiển và Tự động hóa
+    steps:
+      - intent: nganh_ky_thuat_dieu_khien_tu_dong
+      - action: nganh_ky_thuat_dieu_khien_tu_dong/response
+
+  - rule: Trả lời ngành Công nghệ IoT
+    steps:
+      - intent: nganh_cong_nghe_iot
+      - action: nganh_cong_nghe_iot/response
+
+  - rule: Trả lời ngành CNTT chất lượng cao
+    steps:
+      - intent: nganh_cntt_chat_luong_cao
+      - action: nganh_cntt_chat_luong_cao/response
+
+  - rule: Trả lời ngành Marketing chất lượng cao
+    steps:
+      - intent: nganh_marketing_chat_luong_cao
+      - action: nganh_marketing_chat_luong_cao/response
+
+  - rule: Fallback
+    steps:
+      - intent: nlu_fallback
+      - action: khong_co_thong_tin/response
+
+  - rule: Trả lời kênh thông tin chính thức
+    steps:
+      - intent: kenh_thong_tin_chinh_thuc
+      - action: action_answer_from_database

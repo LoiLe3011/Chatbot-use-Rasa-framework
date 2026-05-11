@@ -1,0 +1,1213 @@
+version: "3.1"
+
+nlu:
+
+  # Trang 1 - Thông tin chung và mục đích của sổ tay
+- intent: gioi_thieu_so_tay
+  examples: |
+    - [Sổ tay sinh viên PTIT](tai_lieu) dùng để làm gì?
+    - Em đọc [sổ tay sinh viên PTIT](tai_lieu) có lợi ích gì?
+    - Mục đích của [cuốn sổ tay PTIT](tai_lieu) này là gì?
+    - [Sổ tay PTIT](tai_lieu) có phải do trường phát hành không?
+    - [Sổ tay sinh viên PTIT](tai_lieu) có những nội dung gì?
+    - Em nên đọc [sổ tay sinh viên PTIT](tai_lieu) khi nào?
+    - [Sổ tay sinh viên PTIT](tai_lieu) giúp ích gì cho em trong quá trình học?
+    - [Sổ tay này PTIT](tai_lieu) có phải là tài liệu chính thức của trường không?
+    - Em có thể tìm hiểu quy định của trường trong [sổ tay PTIT](tai_lieu) không?
+    - [Sổ tay sinh viên PTIT](tai_lieu) có hướng dẫn các thủ tục không?
+    - Trong [sổ tay sinh viên PTIT](tai_lieu) có danh sách phòng ban không?
+    - [Sổ tay sinh viên PTIT](tai_lieu) có thông tin về học bổng không?
+    - [Sổ tay sinh viên PTIT](tai_lieu) có liệt kê các câu lạc bộ không?
+    - Em tra cứu biểu mẫu trong [sổ tay PTIT](tai_lieu) có được không?
+    - [Sổ tay sinh viên PTIT](tai_lieu) có cập nhật chuẩn đầu ra không?
+
+
+- intent: quy_dinh_ra_vao_cong
+  examples: |
+    - Quy định [ra vào cổng](ra_vao) trường như thế nào?
+    - Em có được [vào trường](ra_vao) không đeo thẻ không?
+    - [Thẻ sinh viên](the_sv) có bắt buộc khi vào trường không?
+    - Em đi xe máy vào trường thì [làm sao](quy_dinh)?
+    - [Trang phục](trang_phuc) khi vào trường có quy định gì không?
+    - [Xe máy](xe_co) vào trường có [tốc độ](toc_do) quy định không?
+    - [Đỗ xe](do_xe) trong trường ở đâu?
+    - Sinh viên vào [cổng trường](cong_truong) cần lưu ý gì?
+    - [Bảo vệ](bao_ve) có quyền kiểm tra thẻ sinh viên không?
+    - [Ra vào](ra_vao) trường có [giờ giấc](gio_giac) quy định không?
+    - [Quy định](quy_dinh) về [trang phục](trang_phuc) khi vào trường?
+    - Em quên thẻ có được [vào trường](ra_vao) không?
+    - [Xe đạp](xe_dap) vào trường có quy định gì?
+    - [Khuôn viên](khuon_vien) trường có [tốc độ](toc_do) tối đa không?
+
+
+- intent: lien_chi_doan_hoc_vien
+  examples: |
+    - [Liên chi đoàn](lien_chi_doan) trường có những gì?
+    - Em muốn tham gia [đoàn thanh niên](doan_thanh_nien) thì làm sao?
+    - [LCD](lien_chi_doan) khoa CNTT có không?
+    - [Đoàn thanh niên](doan_thanh_nien) trường tổ chức như thế nào?
+    - [Liên chi đoàn](lien_chi_doan) có những khoa nào?
+    - Em liên hệ [đoàn](doan_thanh_nien) trường ở đâu?
+    - [Fanpage](fanpage) của đoàn thanh niên là gì?
+    - [Email](email) liên hệ đoàn thanh niên?
+    - [Cơ cấu tổ chức](co_cau) đoàn thanh niên như thế nào?
+    - [LCD](lien_chi_doan) viễn thông có không?
+    - [Chi đoàn](chi_doan) khoa điện tử?
+    - [Địa chỉ](dia_chi) văn phòng đoàn thanh niên?
+    - Em muốn biết về [hoạt động đoàn](hoat_dong_doan) trường?
+    - [Đoàn viên](doan_vien) có quyền lợi gì?
+    - [Tham gia](tham_gia) hoạt động đoàn như thế nào?
+
+
+
+- intent: kenh_thong_tin_chinh_thuc
+  examples: |
+    - Em xem [lịch học PTIT](thong_tin) ở đâu?
+    - Trường có [website](kenh) không?
+    - Link [fanpage](kenh) của trường là gì?
+    - [Công việc làm sinh viên PTIT](kenh) là trang nào?
+    - Làm sao để [đăng ký môn học](dang_ky)?
+    - Em quên [email sinh viên](kenh) thì làm sao?
+    - Em muốn biết [thông tin chính thức](kenh) của trường thì xem ở đâu?
+    - Trường có [kênh thông tin](kenh) nào để sinh viên cập nhật thông báo không?
+    - Em có thể liên hệ trường qua [email](kenh) nào?
+    - Làm sao để nhận [thông báo mới nhất](kenh) từ PTIT?
+    - Trường có [nhóm Facebook](kenh)/Zalo cho sinh viên không?
+    - Trường có [cổng thông tin việc làm](kenh) không?
+    - Em muốn xem [thông báo học bổng học viện](kenh) thì xem ở đâu?
+    - Các [kênh chính thức](kenh) của trường gồm những gì?
+    - Em muốn biết [lịch thi](thong_tin) thì phải vào đâu?
+
+
+- intent: y_nghia_logo
+  examples: |
+    - [Logo PTIT](bieu_tuong) của trường có ý nghĩa gì?
+    - [Biểu tượng](bieu_tuong) của PTIT tượng trưng cho điều gì?
+    - [Logo PTIT](bieu_tuong) có ý nghĩa gì đặc biệt?
+    - Vì sao [logo PTIT](bieu_tuong) lại có hình tròn và hình vuông?
+    - Màu đỏ và ngôi sao vàng trên [logo PTIT](bieu_tuong) tượng trưng cho điều gì?
+    - [Logo PTIT](bieu_tuong) có ý nghĩa gì về đào tạo và nghiên cứu không?
+    - Ý nghĩa các vòng tròn trong [logo PTIT](bieu_tuong) là gì?
+    - Chữ PTIT trên [logo PTIT](bieu_tuong) đại diện cho gì?
+    - [Logo PTIT](bieu_tuong) của PTIT có phần nào liên quan đến Thiên – Địa – Nhân không?
+    - Tại sao [logo PTIT](bieu_tuong) lại có hình quyển sách mở?
+    - [Logo học viện](bieu_tuong) của trường có thay đổi theo thời gian không?
+    - Các biểu tượng trên [logo PTIT](bieu_tuong) thể hiện giá trị cốt lõi gì?
+
+
+- intent: mo_hinh_to_chuc
+  examples: |
+    - Trường tổ chức theo [mô hình](mo_hinh) nào?
+    - PTIT cơ sở HCM có những [bộ phận](mo_hinh) nào?
+    - [Cơ cấu tổ chức](mo_hinh) trường gồm những gì?
+    - [Cơ cấu tổ chức](mo_hinh) của PTIT gồm những phòng ban nào?
+    - PTIT có những [trung tâm](mo_hinh) nào?
+    - Ai là người điều hành PTIT cơ sở TP.HCM?
+    - Các [khoa đào tạo](mo_hinh) của PTIT là gì?
+    - Ban giám đốc PTIT cơ sở TP.HCM gồm những ai?
+    - PTIT có những [phòng ban hành chính](mo_hinh) nào?
+    - [Mô hình quản lý](mo_hinh) của trường PTIT hoạt động ra sao?
+    - PTIT có những [đơn vị trực thuộc](mo_hinh) nào?
+    - Trường có bao nhiêu [phòng chức năng](mo_hinh)?
+    - [Tổ chức](mo_hinh) của PTIT có các khối nào?
+    - Các [viện/trung tâm nghiên cứu](mo_hinh) của trường là gì?
+    - [Mô hình điều hành](mo_hinh) ở PTIT có gì đặc biệt?
+
+
+- intent: thong_tin_phong_ban
+  examples: |
+    - Em muốn liên hệ [phòng CTSV PTIT](phong_ban)
+    - [Phòng giáo vụ PTIT](phong_ban) ở đâu?
+    - [Phòng kế toán PTIT](phong_ban) tên là gì?
+    - Em cần số [phòng CTSV PTIT](phong_ban)
+    - Em muốn biết chức năng của [phòng Đào tạo & Khoa học Công nghệ PTIT](phong_ban)
+    - [Phòng Công tác Sinh viên PTIT](phong_ban) hỗ trợ những gì?
+    - [Phòng Kinh tế Tài chính PTIT](phong_ban) có nhiệm vụ gì?
+    - [Trung tâm Khảo thí & Đảm bảo Chất lượng Giáo dục PTIT](phong_ban) làm gì?
+    - Địa chỉ [phòng Tài chính PTIT](phong_ban) nằm ở đâu?
+    - Email của [phòng CTSV](phong_ban) là gì?
+    - [Phòng Đào tạo PTIT](phong_ban) làm việc ở tầng mấy?
+    - Số điện thoại liên hệ [phòng Giáo vụ PTIT](phong_ban)?
+    - [Phòng Tổ chức Hành chính PTIT](phong_ban) có chức năng gì?
+    - [Phòng Quản trị thiết bị PTIT](phong_ban) làm gì?
+    - Trường có bao nhiêu [phòng ban](phong_ban) chính?
+
+
+- intent: chuong_trinh_dao_tao
+  examples: |
+    - [Chương trình học PTIT](chuong_trinh) kéo dài bao lâu?
+    - Bao nhiêu [tín chỉ](yeu_cau_tot_nghiep) thì được tốt nghiệp?
+    - Em học [CNTT](nganh) thì phải học những môn gì?
+    - [Chương trình đào tạo](chuong_trinh) của PTIT có những ngành nào?
+    - Em muốn biết các [chuyên ngành](nganh) của ngành CNTT ở PTIT?
+    - Thời gian học đại học ở PTIT là bao lâu?
+    - Học ngành [Kỹ thuật điện tử - viễn thông](nganh) thì học những gì?
+    - Em cần bao nhiêu [tín chỉ](yeu_cau_tot_nghiep) để tốt nghiệp?
+    - [Khung chương trình](chuong_trinh) của Học viện có bao nhiêu học phần?
+    - Các [môn tự chọn](chuong_trinh) trong chương trình đào tạo gồm những gì?
+    - [Thời gian thực tập](chuong_trinh) chuyên sâu kéo dài bao lâu?
+    - Em muốn biết chương trình học của ngành [An toàn thông tin](nganh) có gì đặc biệt?
+    - [Chương trình chất lượng cao](chuong_trinh) có gì khác với chương trình thường?
+    - Sinh viên [quản trị kinh doanh PTIT](nganh) học những môn nào?
+    - Em có thể học song song hai [chương trình](chuong_trinh) ở PTIT không?
+
+
+- intent: noi_quy_lop_hoc
+  examples: |
+    - Vào lớp trễ bị gì không?
+    - Có được [ăn trong lớp](hanh_vi_cam) không?
+    - Có được chỉnh đồ trong phòng học không?
+    - [Cấm mang](hanh_vi_cam) gì vào lớp?
+    - Quy định về [trang phục](noi_quy) khi đến lớp là gì?
+    - Có được [sử dụng điện thoại](hanh_vi_cam) trong giờ học không?
+    - Nếu vi phạm nội quy lớp học thì bị xử lý thế nào?
+    - Có được [mang đồ ăn](hanh_vi_cam) vào lớp không?
+    - Sinh viên có được [tự ý điều chỉnh thiết bị](hanh_vi_cam) trong lớp không?
+    - Có quy định nào về việc [nghe nhạc](hanh_vi_cam) trong giờ học không?
+    - Thái độ với giảng viên trong lớp được quy định như thế nào?
+    - Có được [mang thú cưng](hanh_vi_cam) vào lớp không?
+    - Nếu làm ồn trong lớp thì có bị trừ điểm chuyên cần không?
+    - Trường có quy định gì về việc [ghi âm, quay video](hanh_vi_cam) trong giờ học không?
+    - Sinh viên có phải mặc đồng phục khi vào lớp không?
+
+
+- intent: nhiem_vu_lop_truong
+  examples: |
+    - [Lớp trưởng](ban_can_su) có trách nhiệm gì?
+    - [Ban cán sự lớp](ban_can_su) phải làm gì?
+    - Ai đại diện lớp liên hệ thầy cô?
+    - [Lớp trưởng](ban_can_su) có phải đại diện lớp liên hệ với các phòng ban không?
+    - [Ban cán sự lớp](ban_can_su) có trách nhiệm gì với sinh viên?
+    - [Ban cán sự](ban_can_su) lớp phải phối hợp với ai để tổ chức hoạt động?
+    - [Lớp trưởng](ban_can_su) có phải họp với phòng CTSV không?
+    - [Ban cán sự lớp](ban_can_su) chịu trách nhiệm điều hành các hoạt động gì?
+    - [Lớp trưởng](ban_can_su) có nhiệm vụ quản lý điểm danh không?
+    - [Ban cán sự lớp](ban_can_su) phải báo cáo tình hình lớp cho ai?
+    - [Lớp trưởng](ban_can_su) có nhiệm vụ hỗ trợ sinh viên mới không?
+    - [Ban cán sự](ban_can_su) có tham gia tổ chức sự kiện của khoa không?
+    - [Lớp trưởng](ban_can_su) có được quyền thu tiền quỹ lớp không?
+    - Khi có thông báo gấp, [lớp trưởng](ban_can_su) phải làm gì?
+    - [Ban cán sự](ban_can_su) có trách nhiệm phổ biến quy định trường cho lớp không?
+
+
+- intent: ky_luat_sinh_vien
+  examples: |
+   - Nếu [thi hộ](vi_pham) thì bị xử lý sao?
+    - [Gian lận](vi_pham) trong thi cử bị gì?
+    - Sử dụng [bằng giả](vi_pham) thì sao?
+    - Nếu bị phát hiện [gian lận thi cử](vi_pham) thì bị kỷ luật ra sao?
+    - Sinh viên sử dụng [bằng giả](vi_pham) sẽ bị xử lý như thế nào?
+    - Hình thức kỷ luật cao nhất đối với sinh viên vi phạm là gì?
+    - [Thi hộ](vi_pham) hoặc nhờ người thi hộ bị xử lý thế nào?
+    - Sinh viên vi phạm [nội quy](vi_pham) có bị ghi hồ sơ không?
+    - Nếu sinh viên [không nộp học phí](vi_pham) thì có bị kỷ luật không?
+    - Vi phạm [quy định ra vào ký túc xá](vi_pham) bị xử lý thế nào?
+    - Sinh viên [hút thuốc trong khuôn viên trường](vi_pham) bị phạt ra sao?
+    - Bị phát hiện [quay cóp](vi_pham) khi thi thì có bị đình chỉ không?
+    - Có trường hợp nào sinh viên bị [buộc thôi học](vi_pham) không?
+    - Khi vi phạm [kỷ luật nhiều lần](vi_pham) thì hình thức xử lý ra sao?
+    - [Sử dụng tài liệu cấm](vi_pham) trong giờ thi có bị đuổi khỏi phòng thi không?
+
+
+- intent: the_sinh_vien
+  examples: |
+    - Em mất [thẻ sinh viên](giay_to) thì làm sao?
+    - [Thẻ sinh viên](giay_to) có tác dụng gì?
+    - Em có được cho bạn mượn [thẻ](giay_to) không?
+    - [Thẻ sinh viên](giay_to) dùng để làm gì ngoài ra vào trường?
+    - Em làm mất [thẻ sinh viên](giay_to) thì phải làm sao?
+    - [Thẻ sinh viên](giay_to) có dùng để vào thư viện không?
+    - Có được cho bạn mượn [thẻ sinh viên](giay_to) không?
+    - [Thẻ sinh viên](giay_to) có giá trị trong bao lâu?
+    - Quy trình làm lại [thẻ sinh viên](giay_to) khi bị mất như thế nào?
+    - Nếu mất [thẻ sinh viên](giay_to) thì có được cấp thẻ tạm thời không?
+    - [Thẻ sinh viên](giay_to) có cần mang theo khi thi không?
+    - [Thẻ sinh viên](giay_to) có dùng để mượn sách ở thư viện không?
+    - Thời hạn sử dụng của [thẻ sinh viên](giay_to) là bao lâu?
+    - Em phải đóng phí bao nhiêu khi làm lại [thẻ sinh viên](giay_to)?
+    - [Thẻ sinh viên](giay_to) có tích hợp thẻ ngân hàng không?
+    - Em có được đổi [thẻ sinh viên](giay_to) sang thẻ mới không?
+    - Quy định về việc cho mượn [thẻ sinh viên](giay_to) như thế nào?
+    - [Thẻ sinh viên](giay_to) có được dùng làm giấy tờ xác nhận sinh viên không?
+    - Khi ra trường [thẻ sinh viên](giay_to) có còn hiệu lực không?
+
+
+- intent: email_sinh_vien
+  examples: |
+    - Em quên mật khẩu [email sinh viên](kenh) thì sao?
+    - [Email sinh viên](kenh) có dạng gì?
+    - Khi nào phải kiểm tra [email sinh viên](kenh)?
+    - Em nhận [email sinh viên](kenh) khi nào?
+    - Cấu trúc [email sinh viên](kenh) PTIT là gì?
+    - Em quên mật khẩu [email](kenh) thì phải làm gì?
+    - [Email sinh viên](kenh) dùng để làm gì?
+    - Em có thể đổi mật khẩu [email sinh viên](kenh) không?
+    - [Email sinh viên](kenh) dùng để nhận thông báo gì?
+    - Em không đăng nhập được [email sinh viên](kenh) thì sao?
+    - Đổi mật khẩu [email sinh viên](kenh) ở đâu?
+    - Khi ra trường [email sinh viên](kenh) có còn hoạt động không?
+    - [Email sinh viên](kenh) có phải bắt buộc dùng không?
+    - [Email sinh viên](kenh) có tích hợp với Microsoft Teams không?
+    - Em có thể chuyển tiếp [email sinh viên](kenh) sang email cá nhân không?
+
+
+- intent: noi_quy_ky_tuc_xa
+  examples: |
+    - [Ký túc xá PTIT](noi_o) có quy định gì?
+    - Em được [tiếp khách](hoat_dong) ở phòng không?
+    - Có phải [đăng ký tạm trú](thu_tuc) không?
+    - Em làm hư đồ trong [ký túc xá](noi_o) thì sao?
+    - Quy định về [giờ giấc](noi_quy) trong [ký túc xá](noi_o) là gì?
+    - Có được [nấu ăn](hoat_dong) trong [ký túc xá](noi_o) không?
+    - Em có được [tiếp khách](hoat_dong) trong phòng [ký túc xá](noi_o) không?
+    - Nếu làm hư đồ trong [ký túc xá PTIT](noi_o) thì bị xử lý thế nào?
+    - Sinh viên nội trú phải [đăng ký tạm trú](thu_tuc) không?
+    - [Ký túc xá PTIT](noi_o) có giờ giới nghiêm mấy giờ?
+    - Có được mang [xe máy](tai_san) vào [ký túc xá](noi_o) không?
+    - Em có được tổ chức sinh nhật trong [ký túc xá](noi_o) không?
+    - Nếu muốn chuyển phòng trong [ký túc xá](noi_o) thì làm sao?
+    - [Ký túc xá PTIT](noi_o) có quy định về vệ sinh như thế nào?
+    - Có được nuôi [thú cưng](tai_san) trong [ký túc xá](noi_o) không?
+
+
+- intent: dao_tao_tin_chi
+  examples: |
+    - Trường [đào tạo theo tín chỉ](chuong_trinh) là sao?
+    - [Quy chế đào tạo](chuong_trinh) của PTIT là gì?
+    - [Đào tạo tín chỉ PTIT](chuong_trinh) có khác gì chương trình thường không?
+    - [Đào tạo tín chỉ](chuong_trinh) ở PTIT có gì khác biệt?
+    - Sinh viên phải tích lũy bao nhiêu [tín chỉ](yeu_cau_tot_nghiep) để tốt nghiệp?
+    - [Quy chế đào tạo tín chỉ](chuong_trinh) của PTIT như thế nào?
+    - Quy chế đào tạo của PTIT như thế nào?
+    - Học [tín chỉ](chuong_trinh) có được học lại môn không?
+    - Cách tính [tín chỉ](yeu_cau_tot_nghiep) ở PTIT ra sao?
+    - Thời gian tối đa học [đào tạo tín chỉ](chuong_trinh) là bao lâu?
+    - Sinh viên có được đăng ký học phần vượt [tín chỉ](yeu_cau_tot_nghiep) không?
+    - Học [tín chỉ](chuong_trinh) có phải làm đồ án không?
+    - Quy định về điểm và học lại trong [đào tạo tín chỉ](chuong_trinh) như thế nào?
+    - [Đào tạo tín chỉ](chuong_trinh) cho phép bảo lưu kết quả không?
+    - Cách đăng ký môn theo [đào tạo tín chỉ PTIT](chuong_trinh) như thế nào?
+
+
+- intent: dang_ky_mon_hoc
+  examples: |
+    - Em [đăng ký môn học](dang_ky) ở đâu?
+    - Không đóng [học phí](hoc_phi) thì bị sao?
+    - [Đăng ký sai môn](dang_ky) thì sửa sao?
+    - Em [đăng ký môn học](dang_ky) qua hệ thống nào?
+    - Nếu [đăng ký sai môn](dang_ky) thì sửa như thế nào?
+    - Không đóng [học phí](hoc_phi) có được [đăng ký môn](dang_ky) không?
+    - [Đăng ký môn học muộn](dang_ky) thì có sao không?
+    - Quy trình [đăng ký môn học](dang_ky) diễn ra thế nào?
+    - Hạn chót [đăng ký môn](dang_ky) là khi nào?
+    - Có thể [hủy đăng ký môn học](dang_ky) sau khi đóng học phí không?
+    - Làm sao [điều chỉnh môn học đã đăng ký](dang_ky)?
+    - Đăng ký môn học xong mà chưa đóng [học phí](hoc_phi) có bị khóa tài khoản không?
+    - Em có thể [đăng ký lại môn học](dang_ky) khi rớt môn không?
+    - Sinh viên năm nhất có phải [đăng ký môn](dang_ky) không?
+
+
+- intent: hoc_bong_vay_von
+  examples: |
+    - Em muốn xin [học bổng](che_do) thì làm gì?
+    - [Học bổng](che_do) cần điều kiện gì?
+    - Trường có hỗ trợ [vay vốn](che_do) không?
+    - Điều kiện để nhận [học bổng PTIT](che_do) là gì?
+    - Em muốn [vay vốn sinh viên](che_do) thì làm thế nào?
+    - [Học bổng khuyến khích học tập](che_do) có khó không?
+    - Trường có hỗ trợ [sinh viên khó khăn](che_do) không?
+    - Em có thể nhận cùng lúc [học bổng](che_do) và [vay vốn](che_do) không?
+    - Làm sao để duy trì [học bổng](che_do) mỗi kỳ?
+    - [Học bổng đầu vào PTIT](che_do) áp dụng cho ai?
+    - Thủ tục xin [vay vốn PTIT](che_do) tại ngân hàng chính sách như thế nào?
+    - [Học bổng tài trợ PTIT](che_do) có giới hạn số lượng không?
+    - Mức hỗ trợ của [vay vốn sinh viên](che_do) là bao nhiêu?
+    - Có cần xác nhận hoàn cảnh khi xin [học bổng](che_do) không?
+    - Khi nào có thông báo [học bổng PTIT](che_do) hàng năm?
+
+
+- intent: cong_tac_sinh_vien
+  examples: |
+    - Trường có chế độ [một cửa](thu_tuc) không?
+    - Làm đơn xin [giấy xác nhận](giay_to) ở đâu?
+    - Em có thể gửi [thắc mắc](phan_hoi) về đâu?
+    - Em cần [xác nhận sinh viên](giay_to) thì làm ở đâu?
+    - Trường có chế độ [một cửa](thu_tuc) cho sinh viên không?
+    - Em muốn gửi [thắc mắc về học vụ](phan_hoi) thì liên hệ ai?
+    - Thủ tục nhận [giấy xác nhận sinh viên](giay_to) thế nào?
+    - Em muốn nộp [đơn khiếu nại](phan_hoi) thì gửi ai?
+    - Có thể xin [miễn giảm học phí](thu_tuc) ở đâu?
+    - Địa chỉ phòng [Công tác Sinh viên](thu_tuc) là gì?
+    - Thời gian trả [giấy xác nhận](giay_to) là bao lâu?
+    - Em muốn hỏi về [học bổng](thu_tuc) thì liên hệ đâu?
+    - Có thể nộp [thắc mắc](phan_hoi) online không?
+    - Làm sao để đặt lịch lấy [giấy xác nhận](giay_to)?
+    - Em muốn xin [bảo lưu kết quả học tập](thu_tuc) thì làm thế nào?
+
+
+- intent: bieu_mau_sinh_vien
+  examples: |
+    - Trường có mẫu [đơn xin nghỉ học](bieu_mau) không?
+    - Mẫu [đơn xin chuyển ngành](bieu_mau) lấy ở đâu?
+    - Có mẫu [xin bảo lưu kết quả](bieu_mau) không?
+    - Em muốn xin mẫu [đơn bảo lưu kết quả](bieu_mau) thì lấy ở đâu?
+    - Trường có mẫu [đơn chuyển ngành](bieu_mau) không?
+    - Có mẫu [đơn xin nghỉ học](bieu_mau) không?
+    - Em cần mẫu [đơn xác nhận sinh viên](bieu_mau) thì làm sao?
+    - Trường có mẫu [đơn xin cấp bảng điểm](bieu_mau) không?
+    - Em muốn tải mẫu [đơn miễn giảm học phí](bieu_mau) ở đâu?
+    - Có mẫu [đơn đăng ký học lại](bieu_mau) không?
+    - Mẫu [đơn xin ra ký túc xá](bieu_mau) lấy ở đâu?
+    - Có mẫu [đơn xin cấp lại thẻ sinh viên](bieu_mau) không?
+    - Em có thể tải các [biểu mẫu sinh viên](bieu_mau) ở đâu?
+    - Học viện có công khai danh sách [biểu mẫu sinh viên](bieu_mau) không?
+    - Mẫu [đơn đề nghị xét học bổng](bieu_mau) lấy ở đâu?
+
+
+  # Trang 36-41 - Câu lạc bộ, kỹ năng mềm
+# Trang 36-41 - Câu lạc bộ, kỹ năng mềm
+- intent: faq_clb_danh_sach
+  examples: |
+      - PTIT có những [câu lạc bộ](loai_clb) nào?
+      - Trường có bao nhiêu [CLB](loai_clb)?
+      - Danh sách các [câu lạc bộ](loai_clb) của trường?
+      - Liệt kê các [CLB](loai_clb) ở PTIT
+      - Em muốn biết trường có những [CLB](loai_clb) nào
+      - Cho em hỏi về các [câu lạc bộ](loai_clb) của trường
+      - PTIT có những [đội nhóm](loai_clb) nào?
+      - Các [CLB](loai_clb) của trường được chia thành những nhóm nào?
+      - Có những [câu lạc bộ](loai_clb) gì ở PTIT?
+      - Ở PTIT có bao nhiêu [câu lạc bộ](loai_clb)?
+      - Trường mình có những [CLB](loai_clb) nào?
+      - Các [câu lạc bộ](loai_clb) tại PTIT gồm những gì?
+      - Liệt kê toàn bộ [CLB](loai_clb) của trường
+      - Các [đội nhóm sinh viên](loai_clb) ở PTIT là gì?
+      - Các [CLB](loai_clb) ở trường thuộc những lĩnh vực nào?
+      - PTIT có [CLB thể thao](loai_clb) nào không?
+      - Danh sách [CLB học thuật](loai_clb) ở PTIT?
+      - [CLB](loai_clb) ở trường có những loại nào?
+      - Kể tên các [câu lạc bộ](loai_clb) trong trường
+      - Trường PTIT có bao nhiêu [câu lạc bộ sinh viên](loai_clb)?
+
+
+- intent: faq_clb_dia_diem
+  examples: |
+      - [CLB Tiếng Anh](ten_cau_lac_bo) sinh hoạt ở đâu?
+      - [CLB An toàn thông tin](ten_cau_lac_bo) học ở đâu?
+      - [CLB Truyền thông](ten_cau_lac_bo) tổ chức ở đâu?
+      - [CLB Kỹ năng](ten_cau_lac_bo) gặp nhau ở đâu?
+      - [CLB Cờ](ten_cau_lac_bo) tập ở đâu?
+      - Địa điểm sinh hoạt của [Đội Sinh viên tình nguyện](ten_cau_lac_bo) là ở đâu?
+      - [CLB Văn nghệ](ten_cau_lac_bo) họp ở đâu?
+      - [CLB Điện tử](ten_cau_lac_bo) tổ chức sinh hoạt tại đâu?
+      - [CLB Bóng đá](ten_cau_lac_bo) sinh hoạt tại đâu?
+
+
+- intent: faq_clb_hoat_dong
+  examples: |
+      - [CLB Kết nối](ten_cau_lac_bo) làm gì?
+      - [CLB 37 độ Sinh viên](ten_cau_lac_bo) có hoạt động gì?
+      - [CLB truyền thông](ten_cau_lac_bo) dạy những gì?
+      - [CLB kỹ năng](ten_cau_lac_bo) có những hoạt động nào?
+      - [Đội Sinh viên tình nguyện](ten_cau_lac_bo) làm những gì?
+      - Hoạt động của [CLB An toàn thông tin](ten_cau_lac_bo) là gì?
+      - [CLB Lập trình](ten_cau_lac_bo) có những hoạt động gì?
+      - [CLB Guitar](ten_cau_lac_bo) dạy những gì?
+      - [CLB Tiếng Anh](ten_cau_lac_bo) tổ chức sinh hoạt như thế nào?
+      - [CLB Bóng chuyền](ten_cau_lac_bo) tập luyện ở đâu?
+      - [CLB E-Club](ten_cau_lac_bo) làm gì?
+      - [CLB Văn nghệ](ten_cau_lac_bo) có lịch sinh hoạt ra sao?
+      - [CLB Bóng rổ](ten_cau_lac_bo) tổ chức hoạt động gì?
+      - Các [câu lạc bộ](ten_cau_lac_bo) của trường hỗ trợ kỹ năng gì?
+      - Làm sao để tham gia [CLB](ten_cau_lac_bo) của trường?
+
+
+# Trang 4–5 - Tầm nhìn, sứ mệnh, giá trị cốt lõi
+- intent: su_mang_ptit
+  examples: |
+    - Tầm nhìn của [PTIT](truong) là gì?
+    - [PTIT](truong) có sứ mệnh gì?
+    - [Học viện](truong) có giá trị cốt lõi nào?
+    - [PTIT](truong) hướng tới mục tiêu gì trong tương lai?
+    - Triết lý giáo dục của [PTIT](truong) là gì?
+    - [PTIT](truong) có chiến lược phát triển gì đến năm 2030?
+    - [Học viện](truong) có tầm nhìn như thế nào?
+    - Giá trị cốt lõi của [PTIT](truong) gồm những gì?
+    - [PTIT](truong) có sứ mệnh và tầm nhìn ra sao?
+    - Chiến lược phát triển của [PTIT](truong) là gì?
+
+
+# Trang 20–22 - Nghĩa vụ và quyền lợi sinh viên
+- intent: nghia_vu_sinh_vien
+  examples: |
+    - [Sinh viên PTIT](doi_tuong) có nghĩa vụ gì?
+    - [Sinh viên PTIT](doi_tuong) phải làm gì để thực hiện đúng nội quy?
+    - [Sinh viên PTIT](doi_tuong) có bị xử phạt nếu vi phạm nghĩa vụ không?
+    - [Sinh viên PTIT](doi_tuong) cần làm gì để thực hiện đúng quy định của trường?
+    - Nghĩa vụ của [sinh viên PTIT](doi_tuong) PTIT là gì?
+    - [Sinh viên PTIT](doi_tuong) có phải tham gia hoạt động xã hội không?
+    - [Sinh viên PTIT](doi_tuong) cần tuân thủ những quy định gì?
+    - Trách nhiệm của [sinh viên PTIT](doi_tuong) trong trường là gì?
+    - [Sinh viên PTIT](doi_tuong) phải làm gì khi đi học?
+    - Những điều [sinh viên PTIT](doi_tuong) cần thực hiện là gì?
+
+
+- intent: quyen_loi_sinh_vien
+  examples: |
+    - [Sinh viên PTIT](doi_tuong) có quyền lợi gì?
+    - [Sinh viên PTIT](doi_tuong) được đảm bảo quyền lợi gì tại trường?
+    - Trường hỗ trợ quyền lợi gì cho [sinh viên PTIT](doi_tuong)?
+    - [Sinh viên PTIT](doi_tuong) PTIT được hưởng những quyền lợi gì?
+    - Trường hỗ trợ [sinh viên PTIT](doi_tuong) về những mặt nào?
+    - [Sinh viên PTIT](doi_tuong) có được đảm bảo quyền lợi khi học ở PTIT không?
+    - Quyền lợi của [sinh viên PTIT](doi_tuong) khi tham gia hoạt động ngoại khóa là gì?
+    - [Sinh viên PTIT](doi_tuong) được hưởng những đặc quyền gì?
+    - Chế độ cho [sinh viên PTIT](doi_tuong) tại PTIT là gì?
+    - [Sinh viên PTIT](doi_tuong) có những quyền gì khi học tại trường?
+
+- intent: co_van_hoc_tap
+  examples: |
+    - [Cố vấn học tập](vai_tro) giúp gì cho em?
+    - Em cần liên hệ [cố vấn học tập](vai_tro) khi nào?
+    - [Cố vấn](vai_tro) có theo dõi điểm rèn luyện không?
+    - [Cố vấn học tập](vai_tro) có giúp em chọn môn học không?
+    - Khi nào cần liên hệ [cố vấn học tập](vai_tro)?
+    - [Cố vấn học tập](vai_tro) có hỗ trợ giải quyết khó khăn học tập không?
+    - Em có thể hỏi [cố vấn](vai_tro) về điểm rèn luyện không?
+    - Nhiệm vụ của [cố vấn học tập](vai_tro) là gì?
+    - [Cố vấn](vai_tro) sẽ hỗ trợ em những gì?
+    - [Cố vấn học tập](vai_tro) có vai trò gì trong quá trình học?
+
+- intent: phuong_phap_hoc_power
+  examples: |
+    - [Phương pháp POWER PTIT](phuong_phap) là gì?
+    - Làm sao để học đại học hiệu quả với [POWER](phuong_phap)?
+    - [POWER](phuong_phap) giúp gì cho sinh viên?
+    - Các bước trong [phương pháp POWER PTIT](phuong_phap) là gì?
+    - [POWER](phuong_phap) có những thành phần nào?
+    - Cách áp dụng [phương pháp POWER PTIT](phuong_phap) như thế nào?
+    - [POWER](phuong_phap) có hiệu quả không?
+    - Em nên áp dụng [phương pháp POWER PTIT](phuong_phap) như thế nào?
+    - Tại sao nên học theo [phương pháp POWER PTIT](phuong_phap)?
+    - [POWER](phuong_phap) có những ưu điểm gì?
+
+
+- intent: faq_ptit_thanh_lap_nam_nao
+  examples: |
+    - [PTIT](truong) thành lập năm nào?
+    - [Trường PTIT](truong) được thành lập vào năm nào?
+    - [Học viện Công nghệ Bưu chính Viễn thông](truong) thành lập năm nào?
+    - [PTIT](truong) có từ năm nào?
+    - [Học viện](truong) được thành lập khi nào?
+    - Năm thành lập [PTIT](truong) là năm nào?
+    - [Trường](truong) được thành lập từ bao giờ?
+    - [PTIT](truong) có lịch sử bao nhiêu năm?
+    - [Học viện](truong) ra đời năm nào?
+    - Ngày thành lập [PTIT](truong) là khi nào?
+
+
+
+- intent: faq_ptit_lich_su_phat_trien
+  examples: |
+    - Cho tôi biết về lịch sử phát triển của [PTIT](truong)
+    - [Học viện](truong) được thành lập khi nào
+    - [Học viện Công nghệ Bưu chính Viễn thông](truong) có từ năm nào
+    - Quá trình phát triển của [PTIT](truong) như thế nào
+    - [PTIT](truong) trải qua những giai đoạn nào
+    - Tiền thân của [PTIT](truong) là gì
+    - [Học viện](truong) có lịch sử bao nhiêu năm rồi
+    - Ai sáng lập ra [PTIT](truong)?
+    - [PTIT](truong) đổi tên bao nhiêu lần?
+    - Khi nào [PTIT](truong) mở cơ sở tại TP.HCM?
+    - [PTIT](truong) bắt đầu đào tạo đại học từ khi nào?
+    - Lịch sử hình thành và phát triển của [PTIT](truong) ra sao?
+    - [PTIT](truong) có mốc phát triển quan trọng nào?
+    - Khi nào [PTIT](truong) trở thành Học viện?
+    - [PTIT](truong) có nguồn gốc từ trường nào trước đây?
+
+
+- intent: faq_phong_ban
+  examples: |
+    - [Phòng Công tác Sinh viên PTIT](ten_phong) ở đâu
+    - [Phòng Đào tạo PTIT](ten_phong) làm việc ở đâu
+    - [Phòng Giáo vụ](ten_phong) nằm ở đâu
+    - Cho tôi biết vị trí của [phòng Kế toán](ten_phong)
+    - [Phòng CTSV PTIT](ten_phong) ở tầng mấy
+    - [Phòng Tổ chức Hành chính](ten_phong) nằm ở đâu
+    - Các [phòng ban](ten_phong) trong trường gồm những gì
+    - Liên hệ [phòng CTSV](ten_phong) như thế nào
+    - Email của [phòng Đào tạo](ten_phong) là gì
+    - Số điện thoại [phòng Giáo vụ](ten_phong)
+    - [Phòng Kinh tế Tài chính](ten_phong) ở đâu
+    - Giờ làm việc của [phòng CTSV PTIT](ten_phong) là khi nào
+    - [Phòng Đào tạo PTIT](ten_phong) tiếp sinh viên vào giờ nào
+    - Trụ sở của [phòng Khảo thí & Đảm bảo Chất lượng Giáo dục PTIT](ten_phong) ở đâu
+    - Cách liên hệ [phòng Kế toán](ten_phong)
+    - [Phòng Giáo vụ PTIT](ten_phong) có số điện thoại gì
+    - Email chính thức của [phòng Công tác Sinh viên](ten_phong)
+    - [Phòng Tổ chức Hành chính](ten_phong) làm nhiệm vụ gì
+    - Địa chỉ [phòng Đào tạo PTIT](ten_phong) cụ thể
+    - Hướng dẫn đường đi đến [phòng CTSV](ten_phong)
+
+- intent: faq_chuong_trinh
+  examples: |
+    - PTIT có những ngành nào
+    - Thời gian học [ngành CNTT](ten_mon_hoc) là bao lâu
+    - [Ngành Marketing](ten_mon_hoc) học mấy năm
+    - Chương trình đào tạo [ngành Điện tử](ten_mon_hoc) như thế nào
+    - [PTIT](truong) đào tạo những chuyên ngành gì
+    - Học [ngành QTKD](ten_mon_hoc) mất bao lâu
+    - [PTIT](truong) có đào tạo [ngành Kế toán](ten_mon_hoc) không
+    - [Chương trình đào tạo](chuong_trinh) của PTIT gồm những gì?
+    - [Bậc đào tạo](chuong_trinh) nào có ở PTIT?
+    - [Ngành kỹ thuật](ten_mon_hoc) học trong bao lâu?
+    - [Ngành kinh tế](ten_mon_hoc) cần bao nhiêu tín chỉ?
+    - [Khối lượng kiến thức](chuong_trinh) của các ngành như thế nào?
+    - [Đào tạo theo tín chỉ](chuong_trinh) hoạt động ra sao?
+    - Thông tin chương trình đào tạo của PTIT?
+    - Chương trình đào tạo của Học viện?
+
+
+- intent: faq_the_sv
+  examples: |
+    - [Thẻ sinh viên](ten_bieu_mau) dùng để làm gì
+    - Làm lại [thẻ sinh viên](ten_bieu_mau) ở đâu
+    - Mất [thẻ sinh viên](ten_bieu_mau) thì làm sao
+    - [Thẻ sinh viên](ten_bieu_mau) bị hỏng phải làm gì
+    - Quy định về sử dụng [thẻ sinh viên](ten_bieu_mau)
+    - Cách xin cấp lại [thẻ sinh viên](ten_bieu_mau)
+    - [Thẻ sinh viên](ten_bieu_mau) có những quyền lợi gì
+    - Thủ tục làm lại [thẻ sinh viên](ten_bieu_mau)
+    - [Mục đích](muc_dich) của việc cấp thẻ sinh viên là gì?
+    - [Cấp phát](cap_phat) thẻ sinh viên như thế nào?
+    - [Phạm vi sử dụng](pham_vi) thẻ sinh viên gồm những gì?
+    - [Trách nhiệm](trach_nhiem) của sinh viên với thẻ là gì?
+    - [Trường hợp mất thẻ](truong_hop) phải làm gì?
+    - Thẻ có dùng làm [thẻ dự thi](pham_vi) không?
+    - Thẻ có dùng làm [thẻ thư viện](pham_vi) không?
+    - Thẻ có dùng làm [thẻ KTX](pham_vi) không?
+    - [Lệ phí](le_phi) làm lại thẻ là bao nhiêu?
+    - Có được [cho mượn thẻ](vi_pham) không?
+    - [Xuất trình thẻ](trach_nhiem) khi nào?
+    - Thẻ sinh viên cúa Học viện dùng để làm gì?
+    - Thẻ sinh viên PTIT?
+
+
+- intent: faq_ky_tuc_xa
+  examples: |
+    - Nội quy [ký túc xá](ten_bieu_mau) có những gì
+    - Đăng ký ở [ký túc xá](ten_bieu_mau) như thế nào
+    - [KTX](ten_bieu_mau) có được nấu ăn không
+    - Quy định về ra vào [ký túc xá](ten_bieu_mau)
+    - Giờ giấc sinh hoạt ở [KTX](ten_bieu_mau)
+    - Chi phí ở [ký túc xá](ten_bieu_mau) là bao nhiêu
+    - Thủ tục đăng ký [KTX](ten_bieu_mau)
+    - Điều kiện để ở [ký túc xá](ten_bieu_mau)
+    - [Nghĩa vụ sinh viên nội trú](nghia_vu) gồm những gì?
+    - [Đăng ký tạm trú](nghia_vu) có bắt buộc không?
+
+- intent: faq_hoc_bong_danh_sach
+  examples: |
+    - PTIT có những loại học bổng nào?
+    - Trường có bao nhiêu loại học bổng?
+    - Danh sách các loại học bổng của trường?
+    - Liệt kê các học bổng ở Học viện
+    - Em muốn biết trường có những học bổng nào
+    - Cho em hỏi về các loại học bổng của trường
+    - PTIT có những chính sách học bổng nào?
+    - Các loại học bổng được chia thành những nhóm nào?
+    - [Học bổng đầu vào](loai_hoc_bong) có ở PTIT không?
+    - [Học bổng khuyến khích](loai_hoc_bong) là loại nào?
+    - [Học bổng tài trợ](loai_hoc_bong) gồm những gì?
+    - [Học bổng vượt khó](loai_hoc_bong) có không?
+    - [Học bổng doanh nghiệp](loai_hoc_bong) nào có ở PTIT?
+    - PTIT có [học bổng trao đổi quốc tế](loai_hoc_bong) không?
+    - [Học bổng nghiên cứu](loai_hoc_bong) dành cho sinh viên nào?
+    - Có [học bổng Viettel](loai_hoc_bong) ở PTIT không?
+    - [Học bổng VNPT](loai_hoc_bong) có giá trị như thế nào?
+    - [Học bổng FPT](loai_hoc_bong) có điều kiện gì?
+    - [Học bổng toàn phần](loai_hoc_bong) như thế nào?
+    - [Học bổng bán phần](loai_hoc_bong) được bao nhiêu?
+    
+
+- intent: faq_hoc_bong_dieu_kien
+  examples: |
+    - [Học bổng khuyến khích học tập](loai_hoc_bong) cần điều kiện gì?
+    - [Học bổng đầu vào](loai_hoc_bong) có điều kiện gì?
+    - [Học bổng chính sách](loai_hoc_bong) dành cho đối tượng nào?
+    - [Học bổng tài trợ](loai_hoc_bong) có yêu cầu gì không?
+    - Điều kiện nhận [học bổng khó khăn](loai_hoc_bong) là gì?
+    - Em cần đạt GPA bao nhiêu để nhận [học bổng khuyến khích](loai_hoc_bong)?
+    - [Học bổng chính sách](loai_hoc_bong) áp dụng cho ai?
+    - Ai được nhận [học bổng tài trợ](loai_hoc_bong)?
+    - Muốn nhận [học bổng khuyến khích học tập](loai_hoc_bong) phải đạt điểm trung bình bao nhiêu?
+    - [Học bổng đầu vào](loai_hoc_bong) yêu cầu điểm thi như thế nào?
+    - Có cần điểm rèn luyện cao để nhận [học bổng khuyến khích](loai_hoc_bong) không?
+    - [Học bổng chính sách](loai_hoc_bong) cấp cho những trường hợp nào?
+    - Sinh viên quốc tế có thể nhận [học bổng tài trợ](loai_hoc_bong) không?
+    - Muốn nhận [học bổng khó khăn](loai_hoc_bong) có cần xác nhận của địa phương không?
+    - [Học bổng khuyến khích học tập](loai_hoc_bong) yêu cầu điểm chuyên cần không?
+    - Điều kiện cụ thể để nhận [học bổng đầu vào](loai_hoc_bong) của PTIT là gì?
+    - Có cần hoạt động ngoại khóa để đủ điều kiện nhận [học bổng tài trợ](loai_hoc_bong) không?
+    - [Học bổng chính sách](loai_hoc_bong) áp dụng cho con em gia đình nào?
+    - Điều kiện để nhận học bổng?
+
+- intent: faq_hoc_bong_gia_tri
+  examples: |
+    - [Học bổng khuyến khích](loai_hoc_bong) được bao nhiêu tiền?
+    - Mức [học bổng đầu vào](loai_hoc_bong) là bao nhiêu?
+    - [Học bổng chính sách](loai_hoc_bong) hỗ trợ bao nhiêu?
+    - Giá trị [học bổng tài trợ](loai_hoc_bong) là bao nhiêu?
+    - [Học bổng khó khăn](loai_hoc_bong) được hỗ trợ bao nhiêu?
+    - [Học bổng khuyến khích](loai_hoc_bong) có giá trị thế nào?
+    - Mỗi kỳ [học bổng chính sách](loai_hoc_bong) được bao nhiêu?
+    - [Học bổng tài trợ](loai_hoc_bong) hỗ trợ bao nhiêu tiền?
+    - [Học bổng khuyến khích học tập](loai_hoc_bong) trị giá bao nhiêu mỗi học kỳ?
+    - Mỗi năm [học bổng đầu vào](loai_hoc_bong) được bao nhiêu tiền?
+    - Sinh viên nhận [học bổng chính sách](loai_hoc_bong) được bao nhiêu?
+    - [Học bổng tài trợ](loai_hoc_bong) có giá trị tối đa là bao nhiêu?
+    - [Học bổng khó khăn](loai_hoc_bong) được hỗ trợ mức nào?
+    - Mỗi lần xét, [học bổng khuyến khích](loai_hoc_bong) được nhận bao nhiêu?
+    - [Học bổng đầu vào](loai_hoc_bong) trị giá như thế nào?
+    - [Học bổng chính sách](loai_hoc_bong) có mức hỗ trợ cụ thể là bao nhiêu?
+    - [Học bổng tài trợ](loai_hoc_bong) nhận được bao nhiêu tiền?
+    - Tổng giá trị của [học bổng khó khăn](loai_hoc_bong) là bao nhiêu?
+    - Tổng giá trị của [học bổng khó khăn](loai_hoc_bong) là bao nhiêu?
+
+- intent: faq_vay_von_danh_sach
+  examples: |
+    - Học viện có những hình thức vay vốn nào?
+    - Trường có hỗ trợ vay vốn không?
+    - Em muốn vay vốn sinh viên thì có những loại nào?
+    - Danh sách các hình thức vay vốn cho sinh viên?
+    - Có những chương trình vay vốn nào cho sinh viên?
+    - Liệt kê các loại vay vốn sinh viên
+    - PTIT có chính sách vay vốn gì không?
+    - [Vay NHCSXH](loai_vay) có ở PTIT không?
+    - [Vay tín chấp](loai_vay) sinh viên được không?
+    - [Vay vốn học tập](loai_vay) có những hình thức nào?
+    - Các [chương trình vay vốn](loai_vay) nào hỗ trợ sinh viên?
+    - Danh sách các loại vay vốn của Học viện?
+    - Danh sách vay vốn của PTIT?
+
+
+- intent: faq_vay_von_dieu_kien
+  examples: |
+    - Điều kiện để vay vốn sinh viên là gì?
+    - Em cần những gì để vay vốn?
+    - Ai được vay vốn sinh viên?
+    - Vay vốn sinh viên cần điều kiện gì?
+    - Muốn vay vốn thì cần những gì?
+    - Đối tượng được vay vốn là ai?
+    - Em có được vay vốn không?
+    - Tiêu chuẩn vay vốn sinh viên là gì?
+    - [Là sinh viên chính quy](dieu_kien_vay) có đủ điều kiện không?
+    - [Có xác nhận địa phương](dieu_kien_vay) có bắt buộc không?
+    - [Điểm TB từ 2.5](dieu_kien_vay) có đủ điều kiện vay không?
+    - [Không nợ môn](dieu_kien_vay) có quan trọng không?
+    - [Có người bảo lãnh](dieu_kien_vay) là yêu cầu của loại vay nào?
+
+
+- intent: faq_vay_von_thu_tuc
+  examples: |
+    - Thủ tục vay vốn sinh viên như thế nào?
+    - Làm sao để vay được vốn sinh viên?
+    - Em muốn vay vốn thì làm thế nào?
+    - Quy trình vay vốn sinh viên ra sao?
+    - Cần chuẩn bị gì để vay vốn?
+    - Hồ sơ vay vốn gồm những gì?
+    - Các bước vay vốn sinh viên?
+    - Nộp hồ sơ vay vốn ở đâu?
+    - [Nộp đơn xin vay](buoc_thu_tuc) ở đâu?
+    - [Chuẩn bị hồ sơ](buoc_thu_tuc) như thế nào?
+    - [Chờ phê duyệt](buoc_thu_tuc) mất bao lâu?
+    - [Nhận tiền vay](buoc_thu_tuc) như thế nào?
+    - [Phê duyệt hồ sơ](buoc_thu_tuc) trong thời gian nào?
+
+
+- intent: faq_bieu_mau_danh_sach
+  examples: |
+    - PTIT có những biểu mẫu nào?
+    - Trường có những mẫu đơn gì?
+    - Danh sách các biểu mẫu của trường?
+    - Liệt kê các loại đơn từ ở PTIT
+    - Em muốn biết trường có những mẫu đơn nào
+    - Cho em hỏi về các biểu mẫu của trường
+    - PTIT có những loại đơn từ nào?
+    - Các biểu mẫu được chia thành những nhóm nào?
+    - [Đơn xin nghỉ học](ten_bieu_mau) có ở PTIT không?
+    - [Đơn xin thôi học](ten_bieu_mau) cần điều kiện gì?
+    - [Đơn học vụ](ten_bieu_mau) gồm những loại nào?
+
+
+- intent: faq_bieu_mau_lay_o_dau
+  examples: |
+    - Lấy biểu mẫu ở đâu?
+    - Em muốn lấy mẫu đơn thì lấy ở đâu?
+    - Tải biểu mẫu ở đâu?
+    - Nơi cung cấp các mẫu đơn?
+    - Địa điểm lấy biểu mẫu?
+    - Tên Website tải biểu mẫu là gì?
+    - Em cần lấy mẫu đơn thì đến đâu?
+    - Phòng nào phát biểu mẫu?
+    - [Website trường](noi_lay) có biểu mẫu không?
+    - [Phòng CTSV](noi_lay) có cung cấp biểu mẫu không?
+    - [Phòng Đào tạo](noi_lay) cung cấp biểu mẫu gì?
+    - [Văn phòng khoa](noi_lay) có mẫu đơn không?
+    - [Hệ thống trực tuyến](noi_lay) có biểu mẫu?
+
+
+- intent: faq_bieu_mau_huong_dan
+  examples: |
+    - Hướng dẫn điền biểu mẫu như thế nào?
+    - Cách điền mẫu đơn ra sao?
+    - Em phải điền biểu mẫu như thế nào?
+    - Quy trình điền và nộp biểu mẫu?
+    - Cần lưu ý gì khi điền biểu mẫu?
+    - Các bước điền mẫu đơn?
+    - Hướng dẫn hoàn thiện biểu mẫu?
+    - Điền biểu mẫu cần những thông tin gì?
+    - Biểu mẫu cần có sự xác nhận của ai?
+    - Điền thông tin gì trong biểu mẫu
+
+
+
+
+- intent: faq_doan_thanh_nien
+  examples: | 
+    - Đoàn thanh niên của trường?
+    - Đoàn trường gồm có những gì?
+    - Hoạt động của [đoàn thanh niên](organization) là gì?
+    - [Đoàn trường](organization) tổ chức những sự kiện nào?
+    - [Đoàn TNCS Hồ Chí Minh](organization) ở [PTIT](organization) có gì?
+    - Cơ cấu tổ chức [đoàn thanh niên](organization) như thế nào?
+    - [Văn phòng đoàn thanh niên](location) ở đâu?
+    - [Email](contact) liên hệ đoàn thanh niên?
+    - [Fanpage](social_media) đoàn thanh niên là gì?
+    - Thông tin về [hoạt động đoàn](activity) trong [học viện](organization)?
+
+
+- intent: faq_dia_chi
+  examples: | 
+    - Địa chỉ trường ở đâu?
+    - Cơ sở của trường ở [Hà Nội](location)?
+    - Trường ở [cơ sở nào](location)?
+    - [Cơ sở chính](location) của trường nằm ở đâu?
+    - [PTIT](organization) có [cơ sở](location) ở đâu?
+    - [Học viện](organization) có địa chỉ gì?
+    - [Cơ sở TP HCM](location) ở [đường nào](location)?
+    - [Địa chỉ](location) [trường PTIT](organization) tại [Sài Gòn](location)?
+    - [Cơ sở chính](location) ở [Hà Nội](location) có địa chỉ gì?
+    - [Học viện Công nghệ Bưu chính Viễn thông](organization) ở [đâu](location)?
+    - [Địa chỉ](location) [học viện](organization) cơ sở [TP HCM](location)?
+
+
+- intent: faq_mang_xh
+  examples: | 
+    - [Facebook](social_media) của trường?
+    - [Email](social_media) của PTIT là gì?
+    - Trang [mạng xã hội](social_media) của trường là gì?
+    - Làm sao liên hệ qua [email](social_media) của đoàn?
+    - [Fanpage](social_media) chính thức của [PTIT](organization)?
+    - [Website](social_media) của [học viện](organization)?
+    - [Zalo](social_media) [trường](organization) có không?
+    - [Youtube](social_media) channel [trường](organization)?
+    - [Kênh](social_media) thông tin chính thức của trường là cái nào?
+    - Email liên hệ của trường là gì?
+    - Trường có bao nhiêu kênh mạng xã hội?
+
+
+
+- intent: faq_cau_lac_bo
+  examples: | 
+    - Những câu lạc bộ của trường [PTIT](organization)?
+    - Câu lạc bộ gồm những gì?
+    - Có [CLB](club_type) nào ở trường không?
+    - Quy trình tham gia CLB là gì?
+    - Thời gian hoạt động của CLB?
+    - Quyền lợi khi tham gia CLB?
+    - Sinh viên khi tham gia CLB có quyền lợi gì?
+    - Nghĩa vụ khi tham gia CLB?
+    - Nghĩa vụ khi tham gia CLB của sinh viên là gì?
+    - Thông tin chung của CLB?
+    - Em muốn biết về thông tin của CLB?
+    - CLB của PTIT?
+    - Câu lạc bộ của PTIT gồm những gì?
+    - Câu lạc bộ của Học viện gồm những gì?
+
+
+
+- intent: faq_clb_van_hoa
+  examples: | 
+    - Có [CLB](club_type) nào về [văn nghệ](club_type) không?
+    - Trường có [câu lạc bộ văn nghệ](club_type) không?
+    - [Đội văn nghệ](club_type) hoạt động gì?
+    - [Chương trình](program) của [đội văn nghệ](club_type)?
+    - [Hoạt động](activity) ngoại khóa về [nghệ thuật](art)?
+    - [Tham gia](join) [CLB Văn Nghệ ](club_type) như thế nào?
+    - CLB Nghệ Thuật hoạt động những gì?
+    - Em muốn biết thêm về các CLB Văn hóa Và Nghệ thuật
+    - Trường có các CLB Văn Hóa không?
+    - Học viện có các CLB về Nghệ Thuật không?
+
+
+- intent: faq_clb_the_duc
+  examples: | 
+    - Em muốn rèn luyện sức khỏe, trường có [câu lạc bộ](club_type) nào?
+    - [CLB thể thao](club_type)?
+    - Có [CLB bóng đá](club_type) nào không?
+    - [Câu lạc bộ thể dục](club_type) ở trường hoạt động ra sao?
+    - [CLB bóng chuyền](club_type) tập ở đâu?
+    - [Tập luyện](training) thể thao hàng tuần?
+    - [Thể dục thể thao](sport) tại [PTIT](organization)?
+    - [Rèn luyện](exercise) sức khỏe ở [CLB](club_type) nào?
+    - Em muốn biết thêm về các CLB thể thao ở trường
+    - Học viện có các CLB Thể Thao không?
+
+
+- intent: faq_ky_nang
+  examples: | 
+    - Những [kỹ năng](skill_type) cần có cho sinh viên khi học đại học?
+    - [Kỹ năng học đại học](skill_type)?
+    - [Lập kế hoạch cá nhân](skill) ra sao?
+    - [Quản lý thời gian](skill) cho [sinh viên](student)?
+    - [Ưu tiên](priority) học tập [kỹ năng](skill) nào?
+    - [Phát triển](development) bản thân ở [đại học](university)?
+    - Các kỹ năng cần có của Sinh Viên?
+    - Sinh viên cần có những kỹ năng học tập nào?
+    - Các khóa học về kỹ năng tại PTIT?
+    - Em muốn biết thêm các kỹ năng cần có của Sinh Viên?
+
+
+- intent: faq_phuong_phap_power
+  examples: | 
+    - [Phương pháp học tập](study_method) ở đại học?
+    - Cách học giỏi với [phương pháp ghi chú](study_method)?
+    - Có [phương pháp](study_method) nào giúp đạt điểm cao không?
+    - [Phương pháp POWER](study_method) có hiệu quả không?
+    - [Prepare](power_step) trong [POWER](study_method) là gì?
+    - [Organize](power_step) có ý nghĩa gì?
+    - [Work](power_step) trong học tập như thế nào?
+    - [Evaluate](power_step) bản thân ra sao?
+    - [Rethink](power_step) có cần thiết không?
+    - [Phương pháp Power](interactive_method) là gì?
+    - [Chuẩn bị](preparation) những gì để học tập hiệu quả?
+    - Em muốn biêt thêm về phương pháp Power?
+    - Phương pháp Power là gì?
+
+
+
+- intent: faq_ke_hoach
+  examples: | 
+    - [Kế hoạch học tập](study_plan) ở đại học
+    - Làm sao lập [kế hoạch](study_plan) học tập hiệu quả?
+    - [Thời khóa biểu](schedule) tuần của sinh viên?
+    - [Deadline bài tập](deadline) cần quản lý thế nào?
+    - [Lịch ôn tập](review_schedule) trước thi?
+    - [Lịch thi giữa kỳ](midterm_schedule) cần chuẩn bị gì?
+    - [Dự án nhóm](group_project) phân chia thời gian?
+    - [Mục tiêu học tập](academic_goal) hàng [năm](year)?
+    - Lập [kế hoạch ngắn hạn](short_term_plan) và [dài hạn](long_term_plan)?
+
+
+- intent: nganh_ky_thuat_dien_tu_vien_thong
+  examples: |
+    - Em muốn học ngành [Kỹ thuật điện tử - viễn thông](nganh)
+    - Ngành [Kỹ thuật điện tử viễn thông](nganh) học những gì?
+    - Chuyên ngành [Mạng và dịch vụ Internet](chuyen_nganh) thuộc ngành nào?
+    - [Vận hành mạng](work_activity) và [thiết bị viễn thông](technology)?
+    - [Kỹ sư thiết kế](job_title) mạng làm gì?
+    - [Chuyên viên](job_title) phát triển dịch vụ?
+    - [Kỹ sư IoT](job_title) có triển vọng không?
+    - [Nghiên cứu viên](job_title) về [viễn thông](field_of_study)?
+    - [Cơ hội việc làm](job_opportunity) của ngành Kỹ Thuật Điện Tử Viễn Thông là gì?
+    - Trường có đào tạo ngành [điện tử viễn thông](nganh) không?
+    - Em muốn biết thêm về Ngành Kỹ thuật điện tử - viễn thông
+
+
+- intent: nganh_cong_nghe_ky_thuat_dien_dien_tu
+  examples: |
+    - Ngành [Công nghệ kỹ thuật điện, điện tử](nganh) học những gì?
+    - Chuyên ngành [Điện tử máy tính - Xử lý tín hiệu và truyền thông](chuyen_nganh)?
+    - [Thiết kế vi mạch](chuyen_nganh) học gì?
+    - [Thiết kế mạch điện tử](circuit_design) cần biết gì?
+    - [Kỹ sư thiết kế mạch](circuit_engineer) làm gì?
+    - [Chuyên viên lập trình nhúng](embedded_specialist) thì học gì ?
+    - [Kỹ sư tự động hóa](automation_engineer) thì học gì?
+    - [Kỹ sư vi mạch](microchip_engineer) cơ hội việc làm?
+    - [Cơ hội việc làm](job_opportunity) ngành Ngành Công nghệ kỹ thuật điện, điện tử?
+    - Trường có đào tạo ngành [kỹ thuật điện điện tử](nganh)?
+    - Em muốn học ngành [công nghệ kỹ thuật điện](nganh)
+
+
+- intent: nganh_cong_nghe_thong_tin
+  examples: |
+    - Em muốn học ngành [Công nghệ thông tin](nganh)
+    - Ngành [CNTT](nganh) học những gì?
+    - [Công nghệ phần mềm](chuyen_nganh) thuộc ngành nào?
+    - [Chuyên viên](job_title) phân tích dữ liệu thuộc ngành nào?
+    - [Kỹ sư](job_title) mạng máy tính thuộc ngành nào?
+    - [Cơ hội việc làm](job_opportunity) ngành [CNTT](field_of_study)?
+    - Trường có đào tạo ngành [công nghệ thông tin](nganh) không?
+    - Các chuyên ngành của Công nghệ thông tin tại học viện là gì?
+    - Kiến thức và kỹ năng cần có của ngành Công Nghệ Thông Tin?
+    - Em muốn biết thêm về kiến thức và kỹ năng cần có của ngành Công Nghệ Thông Tin?
+
+
+- intent: nganh_cong_nghe_da_phuong_tien
+  examples: |
+    - Ngành [Công nghệ đa phương tiện](nganh) có những chuyên ngành nào?
+    - Chuyên ngành của ngành [Công nghệ đa phương tiện](nganh) là gì?
+    - [Thiết kế đa phương tiện](chuyen_nganh) học những gì?
+    - [Phát triển ứng dụng đa phương tiện](chuyen_nganh) là chuyên ngành gì?
+    - Ngành [đa phương tiện](nganh) ra trường làm nghề gì?
+    - Cơ hội việc làm của ngành [đa phương tiện](nganh) ra sao?
+    - Ngành [Công nghệ đa phương tiện](nganh) cần những kỹ năng gì?
+    - Trường có đào tạo ngành [đa phương tiện](nganh) không?
+    - Em muốn học ngành [Công nghệ đa phương tiện](nganh)
+
+
+- intent: nganh_an_toan_thong_tin
+  examples: |
+    - Ngành [An toàn thông tin](nganh) có những chuyên ngành nào?
+    - Chuyên ngành của ngành [An toàn thông tin](nganh) là gì?
+    - Ngành [bảo mật thông tin](nganh) học những gì?
+    - Cơ hội việc làm của ngành [An toàn thông tin](nganh)?
+    - Học ngành [An toàn thông tin](nganh) ra trường làm gì?
+    - Ngành [bảo mật](nganh) cần kỹ năng gì?
+    - Ngành [Information Security](nganh) có triển vọng không?
+    - Trường có đào tạo ngành [bảo mật](nganh) không?
+    - Em muốn học ngành [An toàn thông tin](nganh)
+
+
+- intent: nganh_quan_tri_kinh_doanh
+  examples: |
+    - Ngành [Quản trị kinh doanh](nganh) có những chuyên ngành nào?
+    - Chuyên ngành của ngành [Quản trị kinh doanh](nganh) là gì?
+    - [Quản trị Marketing](chuyen_nganh) thuộc ngành nào?
+    - [Thương mại điện tử](chuyen_nganh) là chuyên ngành của ngành gì?
+    - [Quản trị doanh nghiệp](chuyen_nganh) học những gì?
+    - Cơ hội việc làm của ngành [quản trị kinh doanh](nganh)?
+    - Ngành [quản trị](nganh) ra trường làm gì?
+    - Trường có đào tạo ngành [quản trị kinh doanh](nganh) không?
+    - Em muốn học ngành [Quản trị kinh doanh](nganh)
+    - Thông tin về ngành quản trị kinh doanh tại Học viện?
+
+
+- intent: nganh_marketing
+  examples: |
+    - Ngành [Marketing](nganh) có những chuyên ngành nào?
+    - Chuyên ngành của ngành [Marketing](nganh) là gì?
+    - [Internet Marketing](chuyen_nganh) là chuyên ngành của ngành nào?
+    - [Truyền thông Marketing](chuyen_nganh) thuộc ngành gì?
+    - [Phân tích dữ liệu Marketing số](chuyen_nganh) học gì?
+    - Ngành [tiếp thị](nganh) ra trường làm gì?
+    - Cơ hội việc làm của ngành [Marketing](nganh)?
+    - Ngành [tiếp thị](nganh) cần kỹ năng gì?
+    - Trường có đào tạo ngành [tiếp thị](nganh) không?
+    - Em muốn học ngành [Marketing](nganh)
+
+
+- intent: nganh_ke_toan
+  examples: |
+    - Ngành [Kế toán](nganh) có những chuyên ngành nào?
+    - Chuyên ngành của ngành [Kế toán](nganh) là gì?
+    - [Kế toán tài chính](chuyen_nganh) là chuyên ngành của ngành nào?
+    - [Kế toán quản trị](chuyen_nganh) thuộc ngành gì?
+    - [Kiểm toán](chuyen_nganh) là chuyên ngành của ngành gì?
+    - Ngành [kế toán](nganh) ra trường làm gì?
+    - Cơ hội việc làm của ngành [Kế toán](nganh)?
+    - Ngành [Accounting](nganh) cần kỹ năng gì?
+    - Trường có đào tạo ngành [kế toán](nganh) không?
+    - Em muốn học ngành [Kế toán](nganh)
+
+- intent: nganh_ky_thuat_dieu_khien_tu_dong
+  examples: |
+    - Em muốn học ngành [Kỹ thuật Điều khiển và Tự động hóa](nganh)
+    - Ngành [điều khiển tự động](nganh) học gì?
+    - [Rô bốt và Trí tuệ nhân tạo](chuyen_nganh) có ở trường không?
+    - [Điều khiển và Tự động hóa](chuyen_nganh) học những gì?
+    - [Thiết kế](work_activity) và [triển khai](work_activity) hệ thống điều khiển?
+    - [Phát triển](work_activity) và [lập trình](work_activity) rô bốt thông minh?
+    - [Kỹ sư](job_title) điều khiển tự động?
+    - [Chuyên viên](job_title) rô bốt?
+    - [Lập trình viên](job_title) hệ thống nhúng?
+    - [Kỹ sư](job_title) AI và Machine Learning?
+    - [Cơ hội việc làm](job_opportunity) ngành [điều khiển](field_of_study)?
+    - [Triển vọng](career_prospect) ngành [tự động hóa](field_of_study)?
+    - Trường có đào tạo ngành [automation](nganh) không?
+
+
+- intent: nganh_cong_nghe_iot
+  examples: |
+    - Ngành [Công nghệ Internet vạn vật](nganh) là gì?
+    - Em muốn học ngành [IoT](nganh)
+    - [Công nghệ IoT](nganh) học những gì?
+    - Trường có đào tạo ngành [Internet vạn vật](nganh) không?
+    - [Thiết kế](work_activity) và [phát triển](work_activity) hệ thống IoT?
+    - [Lập trình](work_activity) và [tích hợp](work_activity) thiết bị kết nối?
+    - [Phân tích](work_activity) và [xử lý](work_activity) dữ liệu IoT?
+    - [Quản lý](work_activity) và [bảo mật](work_activity) mạng IoT?
+    - [Kỹ sư](job_title) phát triển IoT?
+    - [Chuyên viên](job_title) tích hợp hệ thống?
+    - [Lập trình viên](job_title) ứng dụng IoT?
+    - [Quản trị viên](job_title) hạ tầng IoT?
+    - [Cơ hội việc làm](job_opportunity) ngành [IoT](technology)?
+    - [Triển vọng](career_prospect) công nghệ [kết nối vạn vật](technology)?
+    - Em quan tâm đến ngành [công nghệ IoT](nganh)
+
+
+- intent: nganh_cntt_chat_luong_cao
+  examples: |
+    - Ngành [Công nghệ thông tin – Chất lượng cao](nganh) học gì?
+    - Em muốn học ngành [CNTT chất lượng cao](nganh)
+    - [Trí tuệ nhân tạo](chuyen_nganh) thuộc ngành nào?
+    - [Công nghệ phần mềm](chuyen_nganh) chất lượng cao là gì?
+    - [Thiết kế](work_activity) và [xây dựng](work_activity) hệ thống thông minh?
+    - [Phân tích](work_activity) và [xử lý](work_activity) dữ liệu lớn?
+    - [Quản lý](work_activity) và [đổi mới](work_activity) công nghệ?
+    - [Nghiên cứu viên](job_title) AI/ML?
+    - [Kỹ sư](job_title) phần mềm cao cấp?
+    - [Chuyên gia](job_title) dữ liệu và phân tích?
+    - [Cơ hội việc làm](job_opportunity) [CNTT chất lượng cao](quality_level)?
+    - [Chất lượng cao](quality_level) khác [CNTT thường](quality_level) gì?
+    - Trường có đào tạo ngành [công nghệ thông tin tiên tiến](nganh)?
+    - Các chuyên ngành của ngành CNTT-CLC?
+
+
+- intent: nganh_marketing_chat_luong_cao
+  examples: |
+    - Ngành [Marketing chất lượng cao](nganh) có những chuyên ngành nào?
+    - Chuyên ngành của ngành [Marketing chất lượng cao](nganh) là gì?
+    - [Marketing truyền thông chất lượng cao](chuyen_nganh) là gì?
+    - [Phân tích dữ liệu Marketing tiên tiến](chuyen_nganh) học gì?
+    - Ngành [Marketing CLC](nganh) khác ngành [Marketing](nganh) thường ở điểm nào?
+    - Học ngành [Marketing chất lượng cao](nganh) có ưu thế gì?
+    - Cơ hội việc làm của ngành [Marketing CLC](nganh)?
+    - Ngành [Marketing chất lượng cao](nganh) ra trường làm gì?
+    - Chương trình học ngành [Marketing chất lượng cao](nganh) như thế nào?
+    - Trường có đào tạo ngành [Marketing chất lượng cao](nganh) không?
+    - Em muốn học ngành [Marketing chất lượng cao](nganh)
+
+
+
+
+
+- intent: chao_hoi
+  examples: |
+    - xin chào
+    - chào bạn
+    - hello
+    - hi
+    - hey
+    - chào buổi sáng
+    - chào buổi chiều
+    - chào buổi tối
+    - có ai ở đây không
+    - bạn ơi
+    - bot ơi
+    - trợ lý ơi
+    - chào trợ lý
+    - chào ad
+    - chào admin
+
+- intent: tam_biet
+  examples: |
+    - tạm biệt
+    - bye
+    - goodbye
+    - bye bye
+    - tạm biệt nhé
+    - hẹn gặp lại
+    - gặp lại sau
+    - chào tạm biệt
+    - tạm biệt bạn
+    - tạm biệt bot
+    - tạm biệt trợ lý
+    - kết thúc nhé
+    - kết thúc cuộc trò chuyện
+    - dừng ở đây nhé
+
+- intent: khong_co_thong_tin
+  examples: |
+    - tôi không hiểu
+    - không hiểu ý bạn
+    - bạn nói gì vậy
+    - không rõ
+    - không biết
+    - tôi không biết
+    - không có thông tin
+    - chưa có thông tin
+    - không tìm thấy thông tin
+    - không có dữ liệu
+    - không có trong cơ sở dữ liệu
+    - chưa cập nhật thông tin này
+    - thông tin này chưa có
+    - không tìm thấy
+
+responses:
+  faq_ptit_thanh_lap_nam_nao/response:
+    - text: "PTIT được thành lập vào năm 1953."
+  faq_ptit_lich_su_phat_trien/response:
+    - text: "Học viện Công nghệ Bưu chính Viễn thông (PTIT) có lịch sử 70 năm hình thành và phát triển, tiền thân là Trường Bưu điện - Vô tuyến điện."
+    - text: "PTIT trải qua nhiều giai đoạn đổi tên, phát triển và hiện là một trong những tổ chức giáo dục hàng đầu về Thông tin và Truyền thông tại Việt Nam."
+  faq_phong_ban/response:
+    - text: "Các phòng ban chính: Phòng Tổ chức Hành chính Quản trị, Phòng Đào tạo & Khoa học Công nghệ, Phòng Giáo vụ, Phòng Công tác Sinh viên, Phòng Kinh tế Tài chính, Trung tâm Khảo thí & Đảm bảo Chất lượng Giáo dục."
+    - text: "Bạn có thể liên hệ phòng Công tác Sinh viên (CTSV) để được hỗ trợ về các vấn đề sinh viên."
+  faq_chuong_trinh/response:
+    - text: "PTIT đào tạo các ngành: CNTT, Điện tử - Viễn thông, Kinh tế, Quản trị kinh doanh, Marketing, Kế toán, An toàn thông tin, Công nghệ đa phương tiện, IoT, Điều khiển & Tự động hóa..."
+    - text: "Thời gian học: 4-4,5 năm tùy ngành, cần tích lũy đủ số tín chỉ theo quy định để tốt nghiệp."
+  faq_the_sv/response:
+    - text: "Thẻ sinh viên dùng để ra vào trường, thư viện, ký túc xá, dự thi, xác nhận nhân thân và nhận các ưu đãi. Nếu mất thẻ, liên hệ phòng CTSV để làm lại."
+    - text: "Không được cho mượn thẻ hoặc sử dụng thẻ của người khác."
+
+  faq_ky_tuc_xa/response:
+    - text: "Sinh viên nội trú phải đăng ký tạm trú, chấp hành quy định về giờ giấc, không gây mất trật tự, không nấu ăn trong phòng, không đưa người lạ vào phòng, giữ gìn vệ sinh và tài sản chung."
+  faq_hoc_bong/response:
+    - text: "Học bổng gồm: đầu vào, khuyến khích học tập, chính sách, tài trợ, hỗ trợ khó khăn. Điều kiện: GPA từ 2.5, không có điểm F, điểm rèn luyện khá trở lên."
+    - text: "Sinh viên có hoàn cảnh khó khăn có thể làm hồ sơ vay vốn theo quy định của Nhà nước và nhà trường."
+  faq_bieu_mau/response:
+    - text: "Bạn có thể tải các biểu mẫu tại http://ptithcm.edu.vn/bieu-mau."
+    - text: "Liên hệ phòng CTSV để được hướng dẫn điền và nộp biểu mẫu."
+  kenh_thong_tin_chinh_thuc/response:
+    - text: "Bạn có thể xem lịch học, thông báo, đăng ký môn học và các thông tin chính thức tại website PTIT: https://ptithcm.edu.vn hoặc liên hệ qua email, fanpage Facebook của trường."
+  y_nghia_logo/response:
+    - text: "Logo PTIT gồm hình tròn, hình vuông, ba vòng tròn quyện vào nhau, quyển sách mở và mô hình nguyên tử, thể hiện sự gắn kết giữa đào tạo, nghiên cứu và sản xuất kinh doanh. Màu đỏ và ngôi sao vàng tượng trưng cho cờ Tổ quốc Việt Nam."
+  mo_hinh_to_chuc/response:
+    - text: "PTIT tổ chức theo mô hình đại học đa ngành với các phòng ban chức năng, các khoa đào tạo và trung tâm nghiên cứu. Cơ sở TP.HCM có các phòng: Tổ chức Hành chính, Đào tạo & Khoa học Công nghệ, Giáo vụ, Công tác Sinh viên, Kinh tế Tài chính, Trung tâm Khảo thí & Đảm bảo Chất lượng Giáo dục và các khoa chuyên ngành."
+  thong_tin_phong_ban/response:
+    - text: "Các phòng ban chính: Phòng Tổ chức Hành chính Quản trị, Phòng Đào tạo & Khoa học Công nghệ, Phòng Giáo vụ, Phòng Công tác Sinh viên, Phòng Kinh tế Tài chính, Trung tâm Khảo thí & Đảm bảo Chất lượng Giáo dục. Mỗi phòng có chức năng hỗ trợ sinh viên về các mặt khác nhau."
+  chuong_trinh_dao_tao/response:
+    - text: "Chương trình đào tạo của PTIT gồm các ngành: CNTT, Điện tử - Viễn thông, Kinh tế, Quản trị kinh doanh, Marketing, Kế toán, An toàn thông tin, Công nghệ đa phương tiện, IoT, Điều khiển & Tự động hóa... Thời gian học 4-4,5 năm tùy ngành, cần tích lũy đủ tín chỉ để tốt nghiệp."
+  noi_quy_lop_hoc/response:
+    - text: "Sinh viên phải ăn mặc lịch sự, đúng giờ, giữ trật tự, không mang chất cấm, không hút thuốc, không ăn quà vặt trong lớp, không tự ý điều chỉnh thiết bị. Vi phạm nội quy sẽ bị xử lý kỷ luật."
+  nhiem_vu_lop_truong/response:
+    - text: "Ban cán sự lớp có trách nhiệm tổ chức, đôn đốc sinh viên thực hiện nhiệm vụ học tập, rèn luyện, đại diện lớp liên hệ các phòng ban, phối hợp tổ chức hoạt động và tham gia đầy đủ các buổi họp."
+  ky_luat_sinh_vien/response:
+    - text: "Sinh viên vi phạm quy chế như gian lận thi cử, sử dụng bằng giả, thi hộ sẽ bị kỷ luật từ cảnh cáo đến buộc thôi học. Hình thức kỷ luật cao nhất là buộc thôi học và thu hồi văn bằng."
+  the_sinh_vien/response:
+    - text: "Thẻ sinh viên dùng để ra vào trường, thư viện, ký túc xá, dự thi, xác nhận nhân thân và nhận các ưu đãi. Nếu mất thẻ, liên hệ phòng CTSV để làm lại. Không được cho mượn thẻ hoặc sử dụng thẻ của người khác."
+  email_sinh_vien/response:
+    - text: "Email sinh viên có dạng: [Mã sinh viên]@student.ptithcm.edu.vn, dùng để liên hệ với trường, nhận thông báo và xác nhận sinh viên. Nếu quên mật khẩu, mang thẻ sinh viên đến phòng CTSV để cấp lại."
+  noi_quy_ky_tuc_xa/response:
+    - text: "Sinh viên nội trú phải đăng ký tạm trú, chấp hành quy định về giờ giấc, không gây mất trật tự, không nấu ăn trong phòng, không đưa người lạ vào phòng, giữ gìn vệ sinh và tài sản chung."
+  dao_tao_tin_chi/response:
+    - text: "PTIT đào tạo theo hệ thống tín chỉ, sinh viên chủ động đăng ký môn học, tích lũy đủ tín chỉ để tốt nghiệp. Quy chế đào tạo tín chỉ giúp sinh viên linh hoạt trong học tập."
+  dang_ky_mon_hoc/response:
+    - text: "Sinh viên đăng ký môn học qua hệ thống trực tuyến của trường, cần đóng học phí đúng hạn. Nếu đăng ký sai môn hoặc không đóng học phí sẽ không được xét học vụ."
+  hoc_bong_vay_von/response:
+    - text: "PTIT có nhiều loại học bổng: đầu vào, khuyến khích học tập, chính sách, tài trợ, hỗ trợ khó khăn. Sinh viên có hoàn cảnh khó khăn có thể làm hồ sơ vay vốn theo quy định của Nhà nước và nhà trường."
+  cong_tac_sinh_vien/response:
+    - text: "Phòng Công tác Sinh viên hỗ trợ xác nhận sinh viên, giải đáp thắc mắc, tiếp nhận đơn từ và triển khai các chế độ chính sách cho sinh viên."
+  bieu_mau_sinh_vien/response:
+    - text: "Các biểu mẫu như đơn xin nghỉ học, chuyển ngành, bảo lưu kết quả... có thể tải tại website trường hoặc liên hệ phòng CTSV để được hướng dẫn."
+  cau_lac_bo_ky_nang/response:
+    - text: "PTIT có nhiều câu lạc bộ học thuật, kỹ năng mềm, văn nghệ, thể thao... giúp sinh viên phát triển toàn diện. Đăng ký tham gia tại website hoặc qua Đoàn Thanh niên."
+  su_mang_ptit/response:
+    - text: "Tầm nhìn: Đến năm 2030, PTIT là trường đại học hàng đầu Việt Nam về công nghệ số, tiên phong chuyển đổi số trong giáo dục. Sứ mạng: Sáng tạo và chuyển giao tri thức, đào tạo nguồn nhân lực chất lượng cao, gắn kết nghiên cứu và chuyển giao công nghệ. Giá trị cốt lõi: Tri thức – Sáng tạo – Đạo đức – Trách nhiệm."
+  nghia_vu_sinh_vien/response:
+    - text: "Sinh viên có nghĩa vụ thực hiện đúng quy chế, tham gia học tập, rèn luyện, hoạt động xã hội, bảo vệ tài sản, giữ gìn hình ảnh nhà trường và trung thực trong học tập."
+  quyen_loi_sinh_vien/response:
+    - text: "Sinh viên được đảm bảo quyền lợi về học tập, nghiên cứu, tham gia hoạt động ngoại khóa, nhận học bổng, hỗ trợ chính sách và được bảo vệ quyền lợi hợp pháp tại trường."
+  co_van_hoc_tap/response:
+    - text: "Cố vấn học tập hỗ trợ sinh viên chọn môn học, giải đáp thắc mắc về học vụ, theo dõi điểm rèn luyện và hỗ trợ giải quyết khó khăn trong học tập."

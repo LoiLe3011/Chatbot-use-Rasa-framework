@@ -1,0 +1,1008 @@
+version: "3.1"
+
+intents:
+    - chao_hoi
+    - tam_biet
+    - khong_co_thong_tin
+    - gioi_thieu_so_tay
+    - kenh_thong_tin_chinh_thuc
+    - y_nghia_logo
+    - mo_hinh_to_chuc
+    - thong_tin_phong_ban
+    - chuong_trinh_dao_tao
+    - noi_quy_lop_hoc
+    - nhiem_vu_lop_truong
+    - ky_luat_sinh_vien
+    - the_sinh_vien
+    - email_sinh_vien
+    - noi_quy_ky_tuc_xa
+    - dao_tao_tin_chi
+    - dang_ky_mon_hoc
+    - hoc_bong_vay_von
+    - cong_tac_sinh_vien
+    - bieu_mau_sinh_vien
+    - su_mang_ptit
+    - nghia_vu_sinh_vien
+    - quyen_loi_sinh_vien
+    - co_van_hoc_tap
+    - phuong_phap_hoc_power
+    - faq_ptit_thanh_lap_nam_nao
+    - faq_ptit_lich_su_phat_trien
+    - faq_phong_ban
+    - faq_chuong_trinh
+    - faq_the_sv
+    - faq_ky_tuc_xa
+    - faq_hoc_bong_danh_sach
+    - faq_hoc_bong_dieu_kien
+    - faq_hoc_bong_gia_tri
+    - faq_vay_von_danh_sach
+    - faq_vay_von_dieu_kien
+    - faq_vay_von_thu_tuc
+    - faq_bieu_mau_danh_sach
+    - faq_bieu_mau_lay_o_dau
+    - faq_bieu_mau_huong_dan
+    - faq_doan_thanh_nien
+    - faq_dia_chi
+    - faq_mang_xh
+    - faq_cau_lac_bo
+    - faq_clb_van_hoa
+    - faq_clb_the_duc
+    - faq_ky_nang
+    - faq_phuong_phap_power
+    - faq_ke_hoach
+    - faq_clb_danh_sach
+    - faq_clb_dia_diem
+    - faq_clb_hoat_dong
+    - quy_dinh_ra_vao_cong
+    - lien_chi_doan_hoc_vien
+    - nganh_ky_thuat_dien_tu_vien_thong
+    - nganh_cong_nghe_ky_thuat_dien_dien_tu
+    - nganh_cong_nghe_thong_tin
+    - nganh_cong_nghe_da_phuong_tien
+    - nganh_an_toan_thong_tin
+    - nganh_quan_tri_kinh_doanh
+    - nganh_marketing
+    - nganh_ke_toan
+    - nganh_ky_thuat_dieu_khien_tu_dong
+    - nganh_cong_nghe_iot
+    - nganh_cntt_chat_luong_cao
+    - nganh_marketing_chat_luong_cao
+
+
+
+entities:
+  - tai_lieu
+  - thong_tin
+  - kenh
+  - dang_ky
+  - bieu_tuong
+  - mo_hinh
+  - phong_ban
+  - chuong_trinh
+  - yeu_cau_tot_nghiep
+  - nganh
+  - hanh_vi_cam
+  - noi_quy
+  - ban_can_su
+  - vi_pham
+  - giay_to
+  - noi_o
+  - hoat_dong
+  - thu_tuc
+  - hoc_phi
+  - che_do
+  - phan_hoi
+  - bieu_mau
+  - truong
+  - doi_tuong
+  - vai_tro
+  - phuong_phap
+  - ten_cau_lac_bo
+  - organization
+  - location
+  - social_media
+  - club_type
+  - skill_type
+  - study_method
+  - study_plan
+  - loai_hoc_bong
+  - chuyen_nganh
+  - ra_vao
+  - the_sv
+  - quy_dinh
+  - trang_phuc
+  - xe_co
+  - toc_do
+  - do_xe
+  - cong_truong
+  - bao_ve
+  - gio_giac
+  - xe_dap
+  - khuon_vien
+  - lien_chi_doan
+  - doan_thanh_nien
+  - fanpage
+  - email
+  - co_cau
+  - chi_doan
+  - dia_chi
+  - hoat_dong_doan
+  - doan_vien
+  - tham_gia
+  - ten_mon_hoc
+  - ten_bieu_mau
+  - muc_dich
+  - cap_phat
+  - pham_vi
+  - trach_nhiem
+  - truong_hop
+  - le_phi
+  - nghia_vu
+  - dieu_kien_vay
+  - buoc_thu_tuc
+  - loai_vay
+  - noi_lay
+  - contact
+  - activity
+  - power_step
+  - interactive_method
+  - preparation
+  - schedule
+  - deadline
+  - review_schedule
+  - midterm_schedule
+  - group_project
+  - academic_goal
+  - year
+  - short_term_plan
+  - long_term_plan
+  - skill
+  - job_title
+  - job_opportunity
+  - technology
+  - business_area
+  - quality_level
+  - work_activity
+  - field_of_study
+
+
+actions:
+  - action_answer_from_database
+
+
+responses:
+  faq_ptit_thanh_lap_nam_nao/response:
+    - text: "PTIT được thành lập từ năm 1953:
+• Ban đầu là Trường Điện và Vô tuyến điện
+• 1961: Đổi tên thành Trường Bưu điện
+• 1980: Thành lập Viện Khoa học Kỹ thuật Bưu điện
+• 1997: Thành lập Học viện Công nghệ Bưu chính Viễn thông
+• 2004: Thành lập cơ sở tại TP.HCM "
+
+  quy_dinh_ra_vao_cong/response:
+    - text: "Quy định ra vào cổng trường:
+• Trang phục: Ăn mặc lịch sự, nghiêm túc, gọn gàng
+• Thẻ sinh viên: Bắt buộc đeo thẻ khi ra vào cổng
+• Xe cộ: Xe máy/xe đạp phải xuống xe, tắt máy, dắt bộ
+• Tốc độ: Không quá 10 km/h trong khuôn viên
+• Đỗ xe: Đúng nơi quy định
+• Xuất trình thẻ khi được yêu cầu bởi bảo vệ
+• Giữ trật tự, không gây ồn trong khuôn viên"
+
+  lien_chi_doan_hoc_vien/response:
+    - text: "Thông tin về Liên chi đoàn PTIT:
+• Cơ cấu tổ chức: Trực thuộc Đoàn Học viện Công nghệ Bưu chính Viễn thông
+• Các Liên chi đoàn theo khoa:
+- LCD Khoa Công nghệ Thông tin
+- LCD Khoa Viễn thông 
+- LCD Khoa Điện tử
+- LCD Khoa Quản trị Kinh doanh
+- LCD Công nghệ Đa phương tiện
+- LCD An toàn Thông tin
+- LCD Kế toán
+- LCD Marketing
+• Liên hệ: 
+- Email: doanthanhnien@ptithcm.edu.vn
+- Fanpage: facebook.com/doanthanhnien.ptithcm
+- Địa chỉ: Số 97 Đường Man Thiện, Phường Hiệp Phú, TP. Thủ Đức"
+
+
+  chao_hoi/response:
+    - text: "Chào bạn! 👋\nTôi là trợ lý ảo PTIT, tôi có thể giúp bạn:\n• Thông tin về trường PTIT\n• Chương trình đào tạo\n• Quy chế, quy định học tập\n• Học bổng, vay vốn\n• Hoạt động sinh viên\n• Và nhiều thông tin khác!\n\nHãy cho tôi biết bạn cần hỗ trợ gì nhé!"
+
+  tam_biet/response:
+    - text: "Tạm biệt bạn! 👋\nRất vui được hỗ trợ bạn. Nếu cần thêm thông tin, hãy quay lại chat với tôi nhé!\nChúc bạn học tập tốt! 😊"
+
+  khong_co_thong_tin/response:
+    - text: "Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅\nBạn có thể:\n• Kiểm tra lại cách hỏi\n• Tìm hiểu thông tin trên website: ptithcm.edu.vn\n• Liên hệ trực tiếp phòng ban liên quan\n• Hoặc hỏi tôi về chủ đề khác\n\nTôi luôn sẵn sàng hỗ trợ bạn! 😊"
+
+  gioi_thieu_so_tay/response:
+    - text: "Sổ tay sinh viên là tài liệu chính thức của trường, giúp sinh viên hiểu rõ về:
+• Quy định, quy chế học tập và rèn luyện
+• Thông tin về tổ chức và cơ cấu của trường
+• Chương trình đào tạo và điều kiện tốt nghiệp
+• Quyền lợi và nghĩa vụ của sinh viên
+• Các dịch vụ và hỗ trợ dành cho sinh viên
+• Hoạt động đoàn thể và câu lạc bộ
+Đây là tài liệu quan trọng mà mọi sinh viên cần nắm rõ để chủ động trong quá trình học tập."
+
+  kenh_thong_tin_chinh_thuc/response:
+    - text: "Các kênh thông tin chính thức của PTIT:
+• Website chính thức: https://ptithcm.edu.vn
+• Email sinh viên: @student.ptithcm.edu.vn
+• Hệ thống đăng ký học: uis.ptithcm.edu.vn
+• Fanpage Facebook chính thức
+• Các bảng thông báo tại trường
+• Email và điện thoại các phòng ban
+Sinh viên cần thường xuyên theo dõi các kênh này để cập nhật thông tin kịp thời."
+
+  y_nghia_logo/response:
+    - text: "Logo PTIT có ý nghĩa:
+• Hình tròn và vuông: Tượng trưng Thiên - Địa - Nhân
+• Ba vòng tròn quyện vào nhau: Thể hiện gắn kết Đào tạo - Nghiên cứu - Sản xuất
+• Quyển sách mở và mô hình nguyên tử: Biểu tượng cho đào tạo và nghiên cứu
+• Chữ PTIT: Viết tắt tiếng Anh, đại diện cho Bưu chính (P), Viễn thông (T), Công nghệ thông tin (IT)
+• Màu đỏ và ngôi sao vàng: Biểu trưng cho cờ Tổ quốc Việt Nam"
+
+  mo_hinh_to_chuc/response:
+    - text: "Cơ cấu tổ chức PTIT cơ sở TP.HCM:
+• Lãnh đạo: TS. Tân Hạnh - Phó Giám đốc phụ trách
+• 5 Phòng chức năng:
+  - Phòng Tổ chức Hành chính Quản trị
+  - Phòng Đào tạo & Khoa học Công nghệ
+  - Phòng Giáo vụ
+  - Phòng Công tác Sinh viên
+  - Phòng Kinh tế Tài chính
+• 1 Trung tâm: Khảo thí & Đảm bảo Chất lượng Giáo dục
+• 5 Khoa đào tạo:
+  - Khoa Cơ bản 2
+  - Khoa Công nghệ Thông tin 2
+  - Khoa Kỹ thuật Điện tử 2
+  - Khoa Viễn thông 2
+  - Khoa Quản trị Kinh doanh 2"
+
+  thong_tin_phong_ban/response:
+    - text: "Thông tin các phòng ban chính:
+• Phòng TCHCQT: Quản lý tổ chức, cơ sở vật chất, dịch vụ
+• Phòng ĐT&KHCN: Quản lý tuyển sinh, tốt nghiệp, nghiên cứu
+• Phòng Giáo vụ: Quản lý đào tạo, xét học vụ
+• Phòng CTSV: Quản lý sinh viên, học bổng, hỗ trợ
+• Phòng KTTC: Quản lý tài chính, học phí
+• TT.KT&ĐBCLGD: Quản lý khảo thí, đảm bảo chất lượng"
+
+  chuong_trinh_dao_tao/response:
+    - text: "Chương trình đào tạo PTIT:
+• Bậc đào tạo: Tiến sĩ (4 ngành), Thạc sĩ (5 ngành), Đại học (12 ngành)
+• Thời gian:
+  - Ngành kỹ thuật: 4.5 năm (9 học kỳ)
+  - Ngành kinh tế: 4 năm (8 học kỳ)
+• Khối lượng:
+  - 4.5 năm: 150-155 tín chỉ
+  - 4 năm: 125-130 tín chỉ
+• Yêu cầu: Hoàn thành GDTC, GDQP, kỹ năng mềm
+• Các ngành đào tạo chính:
+  - CNTT và An toàn thông tin
+  - Điện tử - Viễn thông
+  - Quản trị kinh doanh
+  - Marketing
+  - Kế toán
+  - IoT và Tự động hóa"
+
+  noi_quy_lop_hoc/response:
+    - text: "Nội quy lớp học:
+• Trang phục: Gọn gàng, lịch sự
+• Giờ giấc: Ra vào đúng giờ
+• Trật tự: Giữ trật tự, không gây ồn
+• Thiết bị: Không tự ý di chuyển/điều chỉnh
+• Nghiêm cấm:
+  - Xúc phạm người khác
+  - Gian lận học tập/thi cử
+  - Mang chất cấm
+  - Gây bẩn, gây rối
+  - Đánh bạc, ma túy, rượu bia
+  - Dùng điện thoại/ăn quà vặt trong giờ học
+• Vi phạm: Bị kỷ luật và bồi thường vật chất"
+
+  nhiem_vu_lop_truong/response:
+    - text: "Nhiệm vụ của Ban cán sự lớp:
+• Tổ chức thực hiện nhiệm vụ học tập, rèn luyện theo kế hoạch
+• Đôn đốc sinh viên chấp hành nội quy, quy chế
+• Xây dựng nếp sống văn minh, tự giác
+• Đại diện lớp liên hệ với các đơn vị trong Học viện
+• Phối hợp với Chi đoàn tổ chức hoạt động
+• Họp định kỳ với Phòng CTSV
+• Tham gia đầy đủ các buổi họp của Nhà trường"
+
+  ky_luat_sinh_vien/response:
+    - text: "Kỷ luật sinh viên:
+• Gian lận thi cử: Xử lý theo quy chế thi THPT
+• Thi hộ hoặc nhờ thi hộ:
+  - Lần 1: Đình chỉ học tập 1 năm
+  - Lần 2: Buộc thôi học
+• Sử dụng văn bằng, chứng chỉ giả:
+  - Buộc thôi học
+  - Thu hồi văn bằng đã cấp"
+
+  the_sinh_vien/response:
+    - text: "Thẻ sinh viên:
+• Mục đích: Quản lý sinh viên, nâng cao trách nhiệm, an ninh
+• Cấp phát:
+  - Lần đầu: Miễn phí khi nhập học
+  - Cấp lại: Có lệ phí, làm lại hợp đồng
+• Phạm vi sử dụng:
+  - Ra vào Học viện
+  - Thẻ dự thi
+  - Thẻ thư viện
+  - Thẻ KTX
+  - Xác nhận nhân thân
+• Trách nhiệm:
+  - Giữ gìn, đeo thẻ trong khuôn viên
+  - Xuất trình khi được yêu cầu
+  - Không cho mượn/thay đổi thông tin
+  - Không lợi dụng danh nghĩa"
+
+  email_sinh_vien/response:
+    - text: "Email sinh viên:
+• Địa chỉ đăng nhập: http://mail.student.ptithcm.edu.vn
+• Cấu trúc email: [Mã sinh viên]@student.ptithcm.edu.vn
+• Email lớp: [Tên lớp]@student.ptithcm.edu.vn
+• Mật khẩu mặc định: 12345678
+• Lưu ý:
+  - Thay đổi mật khẩu ngay lần đầu
+  - Gõ đầy đủ đuôi @student.ptithcm.edu.vn
+  - Mất mật khẩu: Mang thẻ SV đến P.CTSV
+  - Bắt buộc dùng email này khi liên hệ
+  - Thường xuyên kiểm tra thông báo"
+
+  noi_quy_ky_tuc_xa/response:
+    - text: "Nội quy Ký túc xá:
+• Nghĩa vụ sinh viên nội trú:
+  - Đăng ký tạm trú theo quy định
+  - Chấp hành quy định giờ giấc
+  - Tiết kiệm điện nước
+  - Phòng chống cháy nổ
+  - Nộp phí đúng hạn
+  - Tham gia hoạt động văn hóa, thể thao
+• Nghiêm cấm:
+  - Cải tạo phòng, câu điện
+  - Uống rượu bia, nấu ăn trong phòng
+  - Tụ tập đông người
+  - Đưa người lạ vào phòng
+  - Tàng trữ vật cấm
+  - Tổ chức đánh bạc, mại dâm"
+
+  dao_tao_tin_chi/response:
+    - text: "Đào tạo theo tín chỉ:
+• Quy định theo Thông tư 08/2021/TT-BGDĐT
+• Thời gian:
+  - Tối thiểu: 3.5-4 năm
+  - Tối đa: 8-9 năm
+• Khối lượng:
+  - 4.5 năm: 150-155 tín chỉ
+  - 4 năm: 125-130 tín chỉ
+• Yêu cầu: Hoàn thành GDTC, GDQP, kỹ năng mềm
+• Đặc điểm:
+  - Linh hoạt trong đăng ký học phần
+  - Tự chủ trong kế hoạch học tập
+  - Có thể học vượt hoặc kéo dài"
+
+  dang_ky_mon_hoc/response:
+    - text: "Quy trình đăng ký môn học:
+1. Thông báo ĐKMH (6 tuần trước học kỳ)
+2. Liên hệ cố vấn học tập tư vấn
+3. Đăng ký môn học trực tuyến (3 tuần trước)
+4. Xem và điều chỉnh TKB (1 tuần trước)
+5. Điều chỉnh kế hoạch nếu cần (tuần đầu)
+6. Đóng học phí (tuần 2-6)
+
+Lưu ý:
+• Đăng ký qua hệ thống uis.ptithcm.edu.vn
+• Không đóng học phí = chưa đăng ký
+• Có thể điều chỉnh trong tuần đầu"
+
+  hoc_bong_vay_von/response:
+    - text: "Học bổng và vay vốn:
+• Học bổng đầu vào:
+  - 50-100% học phí năm đầu
+  - Duy trì khi đạt loại giỏi
+• Học bổng khuyến khích:
+  - Tối đa 120% học phí/học kỳ
+  - Cần tích lũy đủ tín chỉ
+• Học bổng chính sách:
+  - 100% học phí cho đối tượng chính sách
+  - Hỗ trợ 700 triệu/năm
+• Học bổng tài trợ:
+  - 200 triệu cho sinh viên khó khăn
+  - Hỗ trợ tối đa 10 triệu/sinh viên
+• Vay vốn:
+  - Theo quy định Nhà nước
+  - Lãi suất ưu đãi
+  - Thủ tục đơn giản"
+
+  cong_tac_sinh_vien/response:
+    - text: "Quy trình một cửa:
+1. Nhận mẫu đơn và hướng dẫn
+2. Nộp hồ sơ tại P.CTSV
+3. Kiểm tra và đối chiếu lệ phí
+4. Hoàn thiện nếu thiếu
+5. Nhận kết quả qua email
+6. Lưu trữ hồ sơ
+
+Dịch vụ:
+• Xác nhận sinh viên
+• Giải đáp thắc mắc
+• Tiếp nhận phản ánh
+• Hỗ trợ chế độ chính sách"
+
+  bieu_mau_sinh_vien/response:
+    - text: "Biểu mẫu sinh viên:
+• Địa chỉ tải: http://ptithcm.edu.vn/bieu-mau
+• Các loại biểu mẫu:
+  - Đơn xin nghỉ học
+  - Đơn xin chuyển ngành
+  - Đơn bảo lưu kết quả
+  - Đơn xác nhận sinh viên
+  - Đơn xin cấp bảng điểm
+  - Đơn xin miễn giảm học phí
+• Hướng dẫn:
+  - Điền đầy đủ thông tin
+  - Nộp tại phòng CTSV
+  - Đính kèm giấy tờ cần thiết"
+
+  su_mang_ptit/response:
+    - text: "Tầm nhìn: Đến năm 2030, PTIT sẽ là trường đại học hàng đầu Việt Nam về quy mô và chất lượng đào tạo, nghiên cứu khoa học. Là hình mẫu tiên phong về chuyển đổi số trong giáo dục đại học.
+
+Sứ mạng: Sáng tạo và chuyển giao tri thức cho xã hội. Gắn kết đào tạo nguồn nhân lực chất lượng cao với nghiên cứu phát triển và chuyển giao khoa học công nghệ.
+
+Giá trị cốt lõi: 'Tri thức – Sáng tạo — Đạo đức – Trách nhiệm'
+
+Mục tiêu đến 2025:
+• Trở thành trường đại học hàng đầu về công nghệ số
+• Là đơn vị chủ lực cung cấp nhân lực cho chuyển đổi số
+• Tiên phong đổi mới với hệ sinh thái số
+
+Chiến lược phát triển:
+1. Phát triển quy mô: 20.000 SV chính quy
+2. Nâng cao chất lượng: Đạt chuẩn quốc tế
+3. Trung tâm nghiên cứu: Hàng đầu quốc gia
+4. Hình mẫu chuyển đổi số
+5. Tự chủ và bền vững"
+
+  nghia_vu_sinh_vien/response:
+    - text: "Nghĩa vụ sinh viên:
+• Học tập:
+  - Thực hiện kế hoạch và chương trình học
+  - Tham gia đầy đủ các hoạt động giáo dục
+  - Thực hiện nghiêm túc quy chế thi cử
+• Rèn luyện:
+  - Rèn luyện đạo đức, tác phong
+  - Tham gia hoạt động xã hội
+  - Giữ gìn và bảo vệ tài sản
+• Kỷ luật:
+  - Chấp hành nội quy, quy định
+  - Đóng học phí đúng hạn
+  - Khai báo thông tin trung thực
+• Văn hóa:
+  - Tôn trọng giảng viên, cán bộ
+  - Đoàn kết, giúp đỡ bạn bè
+  - Giữ gìn uy tín nhà trường"
+
+  quyen_loi_sinh_vien/response:
+    - text: "Quyền lợi sinh viên:
+• Học tập:
+  - Sử dụng trang thiết bị, thư viện
+  - Tham gia nghiên cứu khoa học
+  - Nhận văn bằng khi tốt nghiệp
+• Chế độ:
+  - Nhận học bổng, trợ cấp
+  - Miễn giảm học phí theo quy định
+  - Vay vốn học tập
+• Hoạt động:
+  - Tham gia đoàn thể, câu lạc bộ
+  - Sử dụng các dịch vụ y tế
+  - Tham gia hoạt động văn hóa
+• Quyền khác:
+  - Được tôn trọng và đối xử bình đẳng
+  - Được bảo vệ thông tin cá nhân
+  - Được khiếu nại, tố cáo"
+
+  co_van_hoc_tap/response:
+    - text: "Nhiệm vụ cố vấn học tập:
+• Hướng dẫn sinh viên:
+  - Hiểu về truyền thống, tầm nhìn trường
+  - Nắm rõ quy chế, quy định đào tạo
+  - Đăng ký môn học, lập kế hoạch học tập
+  - Tiếp cận học liệu
+• Tư vấn:
+  - Định hướng nghề nghiệp
+  - Chọn nơi thực tập
+  - Đề tài khóa luận
+  - Nghiên cứu khoa học
+• Theo dõi:
+  - Tình hình học tập
+  - Điểm rèn luyện
+  - Nộp học phí
+  - Bảo hiểm y tế
+• Hỗ trợ:
+  - Giải quyết khó khăn
+  - Liên hệ gia đình
+  - Bảo vệ quyền lợi"
+
+  phuong_phap_hoc_power/response:
+    - text: "Phương pháp học POWER:
+• P - Prepare (Chuẩn bị):
+  - Đọc trước tài liệu
+  - Chuẩn bị tâm thế học tập
+  - Tự đặt câu hỏi
+• O - Organize (Tổ chức):
+  - Sắp xếp kế hoạch học tập
+  - Quản lý thời gian hiệu quả
+• W - Work (Làm việc):
+  - Tích cực trong lớp
+  - Ghi chép, thảo luận
+  - Thực hành, thí nghiệm
+• E - Evaluate (Đánh giá):
+  - Tự đánh giá kết quả
+  - Xác định điểm cần cải thiện
+• R - Rethink (Suy nghĩ lại):
+  - Phát triển tư duy phản biện
+  - Tìm cách học hiệu quả hơn
+  - Cân bằng học tập và giải trí"
+
+  faq_clb_danh_sach/response:
+    - text: "Câu lạc bộ tại PTIT:
+• Văn hóa Nghệ thuật:
+  - Đội Văn nghệ
+  - CLB Guitar (PGC)
+• Thể dục Thể thao:
+  - CLB Bóng chuyền
+  - CLB Bóng rổ
+  - CLB Cờ
+• Học thuật:
+  - CLB Lập trình (ITMC)
+  - CLB Điện tử (E-Club)
+  - CLB Tiếng Anh
+  - CLB An toàn thông tin
+• Công tác xã hội:
+  - Đội Sinh viên tình nguyện
+  - CLB Kết nối
+• Kỹ năng mềm:
+  - CLB 37 độ Sinh viên
+  - CLB Truyền thông (CMC)
+  - CLB Kỹ năng (BMA)"
+
+  faq_clb_dia_diem/response:
+    - text: "Địa điểm sinh hoạt các CLB:
+• Văn nghệ: Sảnh Hội trường A
+• Guitar: Phòng Tin học ngoại ngữ
+• Bóng chuyền: Sân bóng chuyền Học viện
+• Bóng rổ: Sân TT TDTT Thủ Đức
+• ITMC: Phòng 2E01
+• E-Club: Phòng thực hành 2D06
+• Tình nguyện: Phòng I06
+• CLB Kết nối: Sảnh Hội trường A
+• CLB 37 độ: Phòng I06"
+
+  faq_clb_hoat_dong/response:
+    - text: "Hoạt động các CLB:
+• Văn nghệ & Guitar:
+  - Tập luyện thường xuyên
+  - Thực hiện MV
+  - Tổ chức sự kiện văn nghệ
+  - Dạy nhạc miễn phí
+• Thể thao:
+  - Tập luyện định kỳ
+  - Tham gia giải đấu
+  - Tổ chức giải nội bộ
+• Học thuật:
+  - Dạy lập trình căn bản
+  - Workshop kỹ thuật
+  - Cuộc thi học thuật
+• Tình nguyện & Kết nối:
+  - Đảm bảo an ninh KTX
+  - Hỗ trợ sự kiện
+  - Hoạt động thiện nguyện
+• Truyền thông:
+  - Đào tạo MC
+  - Thiết kế, dựng video
+  - Hỗ trợ truyền thông"
+
+  faq_ptit_lich_su_phat_trien/response:
+    - text: "Lịch sử phát triển PTIT:
+• 1953: Thành lập Trường Điện và Vô tuyến điện
+• 1961: Đổi tên thành Trường Bưu điện
+• 1980: Thành lập Viện Khoa học Kỹ thuật Bưu điện
+• 1997: Thành lập Học viện Công nghệ Bưu chính Viễn thông
+• 2004: Thành lập cơ sở tại TP.HCM
+• 2014: Mở rộng đào tạo ngành CNTT, QTKD
+• 2020: Trở thành trường trọng điểm về ICT"
+
+  faq_phong_ban/response:
+    - text: "Thông tin chi tiết các phòng ban:
+• Phòng Đào tạo & KHCN:
+  - Địa điểm: Tầng 1, nhà A2
+  - Nhiệm vụ: Quản lý đào tạo, NCKH
+• Phòng Công tác Sinh viên:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Quản lý sinh viên, học bổng
+• Phòng Giáo vụ:
+  - Địa điểm: Tầng 2, nhà A2
+  - Nhiệm vụ: Xét học vụ, điểm số
+• Phòng Tài chính:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Thu học phí, thanh toán"
+
+  faq_chuong_trinh/response:
+    - text: "Thông tin chi tiết chương trình đào tạo:
+• Ngành CNTT:
+  - 150 tín chỉ, 4.5 năm
+  - 3 chuyên ngành: CNPM, HTTT, MMT
+• Ngành ATTT:
+  - 150 tín chỉ, 4.5 năm
+  - 2 chuyên ngành: ATHTTT, ANMMT
+• Ngành QTKD:
+  - 125 tín chỉ, 4 năm
+  - 2 chuyên ngành: QTKD, TMĐT
+• Ngành Marketing:
+  - 125 tín chỉ, 4 năm
+  - Marketing số, Truyền thông"
+
+  faq_the_sv/response:
+    - text: "Thông tin chi tiết về thẻ sinh viên:
+• Quy trình làm thẻ:
+  - Nộp ảnh 3x4 nền xanh
+  - Điền form thông tin
+  - Chờ 2 tuần để nhận thẻ
+• Trường hợp mất thẻ:
+  - Làm đơn tại P.CTSV
+  - Nộp lệ phí làm lại
+  - Thời gian chờ: 1 tuần
+• Sử dụng thẻ:
+  - Xuất trình khi vào trường
+  - Dùng để mượn sách
+  - Dùng làm thẻ ATM (nếu liên kết)"
+
+  faq_ky_tuc_xa/response:
+    - text: "Thông tin chi tiết về KTX:
+• Đăng ký ở:
+  - Nộp hồ sơ tại văn phòng KTX
+  - Ưu tiên SV năm nhất và hoàn cảnh khó khăn
+  - Đóng phí theo học kỳ
+• Cơ sở vật chất:
+  - Phòng 8 người
+  - Có điều hòa, nóng lạnh
+  - Wifi miễn phí
+  - Căn tin, siêu thị
+• Chi phí:
+  - Phí KTX: 300k/tháng
+  - Điện nước: Tính riêng
+  - Đặt cọc: 500k"
+
+  faq_hoc_bong_danh_sach/response:
+    - text: "Danh sách các loại học bổng:
+• Học bổng khuyến khích:
+  - Loại xuất sắc: 120% học phí
+  - Loại giỏi: 100% học phí
+  - Loại khá: 80% học phí
+• Học bổng tài trợ:
+  - Viettel: 10 triệu/năm
+  - VNPT: 12 triệu/năm
+  - FPT: 15 triệu/năm
+• Học bổng khác:
+  - Học bổng vượt khó
+  - Học bổng nghiên cứu
+  - Học bổng trao đổi quốc tế"
+
+  faq_hoc_bong_dieu_kien/response:
+    - text: "Điều kiện nhận học bổng:
+• Học bổng khuyến khích:
+  - Điểm TB từ 3.2 trở lên
+  - Điểm rèn luyện từ 80
+  - Không nợ môn
+• Học bổng tài trợ:
+  - Điểm TB từ 3.0
+  - Hoàn cảnh khó khăn
+  - Tích cực hoạt động
+• Học bổng vượt khó:
+  - Điểm TB từ 2.5
+  - Hoàn cảnh đặc biệt khó khăn
+  - Có xác nhận địa phương"
+
+  faq_hoc_bong_gia_tri/response:
+    - text: "Giá trị các loại học bổng:
+• Học bổng khuyến khích:
+  - Xuất sắc: 8-10 triệu/kỳ
+  - Giỏi: 6-8 triệu/kỳ
+  - Khá: 4-6 triệu/kỳ
+• Học bổng doanh nghiệp:
+  - Viettel: 30-50 triệu/năm
+  - VNPT: 24-36 triệu/năm
+  - FPT: 45 triệu/năm
+• Học bổng đặc biệt:
+  - Trao đổi quốc tế: 100%
+  - Nghiên cứu: 20-30 triệu
+  - Vượt khó: 5-10 triệu/năm"
+
+  faq_vay_von_danh_sach/response:
+    - text: "Các khoản vay dành cho sinh viên:
+• Vay ngân hàng CSXH:
+  - Tối đa 2.5 triệu/tháng
+  - Lãi suất 0.55%/tháng
+• Vay tín chấp SV:
+  - Tối đa 20 triệu/kỳ
+  - Lãi suất ưu đãi
+• Vay hỗ trợ học tập:
+  - Tối đa 50 triệu
+  - Trả góp trong 5 năm"
+
+  faq_vay_von_dieu_kien/response:
+    - text: "Điều kiện vay vốn:
+• Vay NHCSXH:
+  - Là sinh viên chính quy
+  - Hoàn cảnh khó khăn
+  - Có xác nhận địa phương
+• Vay tín chấp:
+  - Điểm TB từ 2.5
+  - Không nợ môn
+  - Có người bảo lãnh
+• Yêu cầu hồ sơ:
+  - Đơn xin vay vốn
+  - Giấy xác nhận SV
+  - Sổ hộ khẩu, CMND
+  - Giấy xác nhận khó khăn"
+
+  faq_vay_von_thu_tuc/response:
+    - text: "Thủ tục vay vốn:
+• Bước 1: Chuẩn bị hồ sơ
+  - Đơn vay vốn
+  - Giấy tờ tùy thân
+  - Xác nhận sinh viên
+• Bước 2: Nộp hồ sơ
+  - Tại địa phương
+  - Hoặc ngân hàng
+• Bước 3: Phê duyệt
+  - Thời gian: 7-10 ngày
+  - Thông báo qua SMS
+• Bước 4: Nhận tiền
+  - Tại quầy
+  - Hoặc chuyển khoản"
+
+  faq_bieu_mau_danh_sach/response:
+    - text: "Danh sách biểu mẫu thường dùng:
+• Đơn xin nghỉ học:
+  - Nghỉ ốm
+  - Nghỉ việc riêng
+  - Bảo lưu
+• Đơn xin xác nhận:
+  - Xác nhận sinh viên
+  - Bảng điểm
+  - Thực tập
+• Đơn học vụ:
+  - Đăng ký tốt nghiệp
+  - Phúc khảo
+  - Hoãn thi
+• Đơn hành chính:
+  - Làm lại thẻ
+  - Đổi chỗ ở KTX
+  - Rút hồ sơ"
+
+  faq_bieu_mau_lay_o_dau/response:
+    - text: "Địa điểm lấy biểu mẫu:
+• Trực tuyến:
+  - Website: ptithcm.edu.vn/bieu-mau
+  - Portal sinh viên
+  - Email từ phòng ban
+• Trực tiếp:
+  - Phòng CTSV (A1-101)
+  - Phòng Đào tạo (A2-102)
+  - Văn phòng khoa
+• Thời gian:
+  - Giờ hành chính
+  - Trực tuyến 24/7"
+
+  faq_bieu_mau_huong_dan/response:
+    - text: "Hướng dẫn điền biểu mẫu:
+• Thông tin cơ bản:
+  - Họ tên đầy đủ
+  - MSSV
+  - Lớp, khoa
+  - Số điện thoại
+• Nội dung:
+  - Viết rõ ràng, ngắn gọn
+  - Nêu lý do chính đáng
+  - Kèm minh chứng
+• Xác nhận:
+  - Chữ ký sinh viên
+  - Xác nhận lớp trưởng
+  - Phê duyệt CVHT
+• Nộp đơn:
+  - Đúng phòng ban
+  - Đúng thời hạn
+  - Giữ biên nhận"
+
+  faq_doan_thanh_nien/response:
+    - text: "Hoạt động Đoàn Thanh niên:
+• Tổ chức:
+  - BCH Đoàn trường
+  - Đoàn khoa
+  - Chi đoàn lớp
+• Hoạt động chính:
+  - Tình nguyện xã hội
+  - Văn nghệ, thể thao
+  - Học thuật, nghiên cứu
+• Quyền lợi:
+  - Rèn luyện kỹ năng
+  - Cộng điểm rèn luyện
+  - Ưu tiên học bổng
+• Nghĩa vụ:
+  - Đóng đoàn phí
+  - Tham gia sinh hoạt
+  - Thực hiện nhiệm vụ"
+
+  faq_dia_chi/response:
+    - text: "Địa chỉ các cơ sở PTIT:
+• Cơ sở chính:
+  - 97 Man Thiện, P.Hiệp Phú, TP.Thủ Đức
+  - ĐT: (028) 3897 2222
+• Ký túc xá:
+  - KTX khu A: 97 Man Thiện
+  - KTX khu B: Đông Hòa, Dĩ An
+• Phòng ban:
+  - Đào tạo: A2-101
+  - CTSV: A1-101
+  - Tài chính: A1-102
+• Các khoa:
+  - CNTT: A3-201
+  - QTKD: A2-301
+  - Viễn thông: A3-401"
+
+  faq_mang_xh/response:
+    - text: "Kênh mạng xã hội chính thức:
+• Facebook:
+  - Fanpage: PTIT.HCM
+  - Group: SV PTIT HCM
+• Website:
+  - Portal: portal.ptit.edu.vn
+  - Thư viện: lib.ptit.edu.vn
+• Youtube:
+  - Kênh PTIT Media
+  - Kênh Đoàn-Hội
+• Zalo:
+  - OA: PTIT.HCM
+  - Group: Sinh viên PTIT
+• Email:
+  - contact@ptit.edu.vn
+  - support@ptit.edu.vn"
+
+  faq_cau_lac_bo/response:
+    - text: "Thông tin chung về CLB:
+• Thời gian hoạt động:
+  - Học kỳ chính: T2-T7
+  - Giờ sinh hoạt: 17h30-21h00
+• Quy trình tham gia:
+  - Đăng ký online
+  - Phỏng vấn/Casting
+  - Thử thách đầu vào
+• Quyền lợi:
+  - Phát triển kỹ năng
+  - Mở rộng quan hệ
+  - Cộng điểm rèn luyện
+• Nghĩa vụ:
+  - Tham gia đều đặn
+  - Đóng phí CLB
+  - Tuân thủ nội quy"
+
+  faq_clb_van_hoa/response:
+    - text: "CLB Văn hóa Nghệ thuật:
+• CLB Guitar:
+  - Học đàn miễn phí
+  - Biểu diễn văn nghệ
+  - Show thường niên
+• Đội Văn nghệ:
+  - Ca hát, nhảy múa
+  - Tổ chức sự kiện
+  - Giao lưu văn nghệ
+• CLB Nghệ thuật:
+  - Vẽ, nhiếp ảnh
+  - Làm phim
+  - Triển lãm nghệ thuật"
+
+  faq_clb_the_duc/response:
+    - text: "CLB Thể dục Thể thao:
+• CLB Bóng đá:
+  - Tập luyện: T3, T5, T7
+  - Giải nội bộ
+  - Giao hữu liên trường
+• CLB Bóng chuyền:
+  - Tập luyện: T2, T4, T6
+  - Đội tuyển nam/nữ
+  - Giải đấu thường niên
+• CLB Cầu lông:
+  - Tập luyện hàng ngày
+  - Huấn luyện miễn phí
+  - Giải phong trào"
+
+  faq_ky_nang/response:
+    - text: "Các khóa học kỹ năng:
+• Kỹ năng mềm:
+  - Giao tiếp
+  - Thuyết trình
+  - Làm việc nhóm
+• Kỹ năng học tập:
+  - Quản lý thời gian
+  - Ghi chép hiệu quả
+  - Tư duy phản biện
+• Kỹ năng nghề nghiệp:
+  - Viết CV
+  - Phỏng vấn
+  - Khởi nghiệp
+• Chứng chỉ:
+  - IELTS
+  - Tin học
+  - Kỹ năng mềm"
+
+  faq_phuong_phap_power/response:
+    - text: "Chi tiết phương pháp POWER:
+• P - Prepare:
+  - Lập kế hoạch học tập
+  - Chuẩn bị tài liệu
+  - Đọc trước bài học
+• O - Organize:
+  - Sắp xếp thời gian
+  - Phân loại tài liệu
+  - Tạo môi trường học
+• W - Work:
+  - Tập trung trong lớp
+  - Ghi chép đầy đủ
+  - Thực hành nhiều
+• E - Evaluate:
+  - Tự kiểm tra
+  - Làm bài tập
+  - Ôn tập định kỳ
+• R - Rethink:
+  - Điều chỉnh phương pháp
+  - Học hỏi kinh nghiệm
+  - Cải thiện liên tục"
+
+  faq_ke_hoach/response:
+    - text: "Lập kế hoạch học tập:
+• Ngắn hạn (tuần):
+  - Thời khóa biểu
+  - Deadline bài tập
+  - Lịch ôn tập
+• Trung hạn (học kỳ):
+  - Đăng ký môn học
+  - Lịch thi giữa kỳ
+  - Dự án nhóm
+• Dài hạn (năm học):
+  - Mục tiêu học tập
+  - Chứng chỉ cần đạt
+  - Hoạt động ngoại khóa
+• Lưu ý:
+  - Cân đối thời gian
+  - Ưu tiên deadline
+  - Dự phòng rủi ro"
+  nganh_ky_thuat_dien_tu_vien_thong/response:
+    - text: "Ngành Kỹ thuật điện tử - viễn thông gồm các chuyên ngành: Mạng và dịch vụ Internet, Thông tin vô tuyến và di động, Hệ thống IoT... Trường có đào tạo ngành này với nhiều cơ hội nghề nghiệp trong lĩnh vực điện tử, viễn thông, IoT."
+  nganh_cong_nghe_ky_thuat_dien_dien_tu/response:
+    - text: "Ngành Công nghệ kỹ thuật điện, điện tử gồm các chuyên ngành: Điện tử máy tính - Xử lý tín hiệu và truyền thông, Kỹ thuật Rô bốt, Thiết kế vi mạch... Sinh viên được học về điện, điện tử, tự động hóa, vi mạch, robot."
+  nganh_cong_nghe_thong_tin/response:
+    - text: "Ngành Công nghệ thông tin gồm các chuyên ngành: Công nghệ phần mềm, Mạng máy tính và truyền thông dữ liệu, Hệ thống thông tin... Trường có đào tạo ngành này với nhiều cơ hội việc làm trong lĩnh vực CNTT."
+  nganh_cong_nghe_da_phuong_tien/response:
+    - text: "Ngành Công nghệ đa phương tiện gồm các chuyên ngành: Thiết kế đa phương tiện, Phát triển ứng dụng đa phương tiện... Sinh viên được học về thiết kế, truyền thông, phát triển ứng dụng đa phương tiện."
+  nganh_an_toan_thong_tin/response:
+    - text: "Ngành An toàn thông tin gồm các chuyên ngành: An toàn hệ thống thông tin, An ninh mạng máy tính... Trường có đào tạo ngành này, tập trung vào bảo mật, an toàn dữ liệu, phòng chống tấn công mạng."
+  nganh_quan_tri_kinh_doanh/response:
+    - text: "Ngành Quản trị kinh doanh gồm các chuyên ngành: Quản trị Marketing, Thương mại điện tử, Quản trị doanh nghiệp... Sinh viên được học về quản trị, kinh doanh, marketing, thương mại điện tử."
+  nganh_marketing/response:
+    - text: "Ngành Marketing gồm các chuyên ngành: Internet Marketing, Truyền thông Marketing, Phân tích dữ liệu Marketing số... Trường có đào tạo ngành này, tập trung vào marketing số, truyền thông, phân tích dữ liệu."
+  nganh_ke_toan/response:
+    - text: "Ngành Kế toán gồm các chuyên ngành: Kế toán quốc tế, Kiểm toán, Kế toán trong các đơn vị đặc thù... Sinh viên được học về kế toán, kiểm toán, tài chính doanh nghiệp."
+  nganh_ky_thuat_dieu_khien_tu_dong/response:
+    - text: "Ngành Kỹ thuật Điều khiển và Tự động hóa gồm các chuyên ngành: Rô bốt và Trí tuệ nhân tạo, Điều khiển và Tự động hóa... Trường có đào tạo ngành này, tập trung vào tự động hóa, robot, AI."
+  nganh_cong_nghe_iot/response:
+    - text: "Ngành Công nghệ Internet vạn vật (IoT) gồm các chuyên ngành liên quan đến IoT, hệ thống thông minh, kết nối thiết bị... Trường có đào tạo ngành này, tập trung vào công nghệ IoT, hệ thống nhúng."
+  nganh_cntt_chat_luong_cao/response:
+    - text: "Ngành Công nghệ thông tin – Chất lượng cao gồm các chuyên ngành: Trí tuệ nhân tạo, Công nghệ phần mềm... Chương trình chất lượng cao với nhiều ưu điểm về môi trường học tập, cơ hội thực tập, việc làm."
+  nganh_marketing_chat_luong_cao/response:
+    - text: "Ngành Marketing – Chất lượng cao gồm các chuyên ngành: Digital Marketing, Marketing số... Chương trình chất lượng cao, tập trung vào marketing hiện đại, kỹ năng số, thực hành thực tế."

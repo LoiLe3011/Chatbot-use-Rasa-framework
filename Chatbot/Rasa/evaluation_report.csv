@@ -1,0 +1,5 @@
+question,gold,pred,pred_text,cosine_similarity,is_correct
+Xin chào,1,0,"Xin lỗi, tôi chưa hiểu câu hỏi.",0.4977,0
+Hẹn gặp lại,0,0,"Xin lỗi, tôi chưa hiểu câu hỏi.",0.4977,1
+Cảm ơn bạn,1,0,"Xin lỗi, tôi chưa hiểu câu hỏi.",0.4472,0
+Tạm biệt,0,0,"Xin lỗi, tôi chưa hiểu câu hỏi.",0.4977,1

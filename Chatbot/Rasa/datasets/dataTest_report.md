@@ -1,0 +1,101 @@
+# DataTest Normalization Report
+
+- Total items: 130
+- Items missing answer: 2
+- Items missing question: 0
+- Items with <3 negatives AFTER fill: 77
+- Items auto-filled negatives: 130 (added 310 negatives)
+
+## Sample issues
+
+- Unparsed line: đáp mở rộng, căn cứ Sổ tay PTIT (Cơ sở TP.HCM)
+- Unparsed line: - Ngắn hạn: Lập thời khóa biểu chi tiết cho từng ngày, ghi deadline bài tập, báo
+- Unparsed line: - Trung hạn(học kỳ): Lên kế hoạch đăng ký môn học trước kỳ học, Nắm lịch thi giữ
+- Unparsed line: - Dài hạn( năm học): Xác định mục tiêu học tập của năm (GPA, kỹ năng), Liệt kê c
+- Unparsed line: Cải tạo phòng, câu móc điện 
+- Unparsed line: Thay đổi/di chuyển trang thiết bị 
+- Unparsed line: Uống rượu bia, nấu ăn trong phòng 
+- Unparsed line: Tụ tập đông người gây ồn ào 
+- Unparsed line: Tự ý đưa người lạ vào phòng 
+- Unparsed line: Tàng trữ vật cấm 
+- Unparsed line: Tổ chức đánh bạc, mại dâm 
+
+## Items needing attention (<3 negatives or missing fields)
+
+- id=003 section='Định hướng đến năm 2025' q_missing=False a_missing=False neg_count=2
+- id=006 section='+Lưu ý quan trọng' q_missing=False a_missing=False neg_count=2
+- id=013 section='• Vay hỗ trợ học tập' q_missing=False a_missing=False neg_count=2
+- id=014 section='• Vay hỗ trợ học tập' q_missing=False a_missing=False neg_count=2
+- id=015 section='• Vay hỗ trợ học tập' q_missing=False a_missing=True neg_count=1
+- id=016 section='A' q_missing=False a_missing=False neg_count=2
+- id=017 section='A' q_missing=False a_missing=False neg_count=2
+- id=020 section='• Lưu ý' q_missing=False a_missing=False neg_count=2
+- id=022 section='• Lưu ý' q_missing=False a_missing=False neg_count=2
+- id=027 section='• Sử dụng văn bằng, chứng chỉ giả' q_missing=False a_missing=False neg_count=2
+- id=028 section='• Sử dụng văn bằng, chứng chỉ giả' q_missing=False a_missing=False neg_count=2
+- id=031 section='• Phòng Tài chính' q_missing=False a_missing=False neg_count=2
+- id=032 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=033 section='• Truyền thông' q_missing=False a_missing=False neg_count=2
+- id=034 section='• Truyền thông' q_missing=False a_missing=False neg_count=2
+- id=035 section='• Truyền thông' q_missing=False a_missing=False neg_count=2
+- id=036 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=037 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=039 section='• Hướng dẫn' q_missing=False a_missing=False neg_count=2
+- id=041 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=042 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=044 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=045 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=046 section='- IELTS' q_missing=False a_missing=False neg_count=2
+- id=047 section='• Văn hóa' q_missing=False a_missing=False neg_count=2
+- id=050 section='• Văn hóa' q_missing=False a_missing=False neg_count=2
+- id=051 section='• Hướng dẫn' q_missing=False a_missing=False neg_count=2
+- id=052 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=053 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=054 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=055 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=056 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=057 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=058 section='• Cơ hội việc làm' q_missing=False a_missing=False neg_count=2
+- id=065 section='• Yêu cầu hồ sơ' q_missing=False a_missing=False neg_count=2
+- id=067 section='• Thời gian' q_missing=False a_missing=False neg_count=2
+- id=070 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=072 section='• CLB Cầu lông' q_missing=False a_missing=False neg_count=2
+- id=073 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=074 section='• CLB Nghệ thuật' q_missing=False a_missing=False neg_count=2
+- id=075 section='Tôi là trợ lý ảo PTIT, tôi có thể giúp bạn' q_missing=False a_missing=False neg_count=2
+- id=076 section='Tôi là trợ lý ảo PTIT, tôi có thể giúp bạn' q_missing=False a_missing=False neg_count=2
+- id=077 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=079 section='- QTKD: A2-301' q_missing=False a_missing=False neg_count=2
+- id=080 section='• Email' q_missing=False a_missing=False neg_count=2
+- id=081 section='- IELTS' q_missing=False a_missing=False neg_count=2
+- id=082 section='• R - Rethink (Suy nghĩ lại)' q_missing=False a_missing=False neg_count=2
+- id=085 section='Phần IV: Đoàn Thanh niên & Các CLB sinh viên' q_missing=False a_missing=False neg_count=2
+- id=088 section='• Truyền thông' q_missing=False a_missing=False neg_count=2
+- id=089 section='• Truyền thông' q_missing=False a_missing=False neg_count=2
+- id=093 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=094 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=095 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=096 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=097 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=098 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=100 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=101 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=102 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=105 section='• Kỹ năng mềm' q_missing=False a_missing=True neg_count=1
+- id=106 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=109 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=110 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=111 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=118 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=119 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=120 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=121 section='• Kỹ năng mềm' q_missing=False a_missing=False neg_count=2
+- id=122 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=123 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=124 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=125 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=126 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=127 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=128 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=129 section='Bạn có thể' q_missing=False a_missing=False neg_count=2
+- id=130 section='Bạn có thể' q_missing=False a_missing=False neg_count=2

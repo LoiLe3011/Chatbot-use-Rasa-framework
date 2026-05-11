@@ -1,0 +1,1642 @@
+id,question,predicted_answer,best_gold,sim_pos,max_sim_neg,decision,is_correct
+001,PTIT thành lập năm nào?,"PTIT được thành lập từ năm 1953:
+• Ban đầu là Trường Điện và Vô tuyến điện
+• 1961: Đổi tên thành Trường Bưu điện
+• 1980: Thành lập Viện Khoa học Kỹ thuật Bưu điện
+• 1997: Thành lập Học viện Công nghệ Bưu chính Viễn thông
+• 2004: Thành lập cơ sở tại TP.HCM","Học viện Công nghệ Bưu chính Viễn thông (PTIT) có lịch sử hình thành lâu đời từ năm 1953. Ban đầu là Trường Điện và Vô tuyến điện, đến năm 1961 đổi tên thành Trường Bưu điện. Năm 1980 thành lập Viện Khoa học Kỹ thuật Bưu điện. Đến năm 1997 chính thức trở thành Học viện Công nghệ Bưu chính Viễn thông, và năm 2004 mở cơ sở tại TP. Hồ Chí Minh.",0.8580,0.8376,correct,1
+002,Tầm nhìn / sứ mệnh / giá trị cốt lõi của Học viện là gì?,"Tầm nhìn: Đến năm 2030, PTIT sẽ là trường đại học hàng đầu Việt Nam về quy mô và chất lượng đào tạo, nghiên cứu khoa học. Là hình mẫu tiên phong về chuyển đổi số trong giáo dục đại học.
+        
+Sứ mạng: Sáng tạo và chuyển giao tri thức cho xã hội. Gắn kết đào tạo nguồn nhân lực chất lượng cao với nghiên cứu phát triển và chuyển giao khoa học công nghệ. Giá trị cốt lõi: 'Tri thức – Sáng tạo — Đạo đức – Trách nhiệm' Mục tiêu đến 2025:
+• Trở thành trường đại học hàng đầu về công nghệ số
+• Là đơn vị chủ lực cung cấp nhân lực cho chuyển đổi số
+• Tiên phong đổi mới với hệ sinh thái số Chiến lược phát triển:
+1. Phát triển quy mô: 20.000 SV chính quy
+2. Nâng cao chất lượng: Đạt chuẩn quốc tế
+3. Trung tâm nghiên cứu: Hàng đầu quốc gia
+4. Hình mẫu chuyển đổi số
+5. Tự chủ và bền vững","Đến năm 2030, Học viện Công nghệ Bưu chính Viễn thông phấn đấu trở thành cơ sở giáo dục đại học top đầu Việt Nam về quy mô, chất lượng đào tạo và nghiên cứu khoa học; đồng thời đóng vai trò là hình mẫu tiên phong trong quá trình chuyển đổi số của khối đại học. Sứ mạng: Học viện hướng tới việc sáng tạo, truyền bá và chuyển giao tri thức cho cộng đồng, kết nối chặt chẽ công tác đào tạo nhân lực chất lượng cao với hoạt động nghiên cứu – phát triển và chuyển giao công nghệ. - Tri thức – Sáng tạo – Đạo đức – Trách nhiệm. - Khẳng định vị thế là trường đại học hàng đầu về lĩnh vực công nghệ số. - Đóng góp chủ lực vào việc đào tạo nguồn nhân lực phục vụ chuyển đổi số quốc gia. - Tiếp tục tiên phong đổi mới, hình thành hệ sinh thái số toàn diện trong Học viện. Chiến lược phát triển - Mở rộng quy mô đào tạo lên 20. 000 sinh viên hệ chính quy. - Cải tiến chất lượng để đạt chuẩn kiểm định quốc tế. - Phát triển các trung tâm nghiên cứu đạt tầm quốc gia. - Xây dựng mô hình chuyển đổi số kiểu mẫu trong giáo dục đại học. - Tăng cường tự chủ, bảo đảm sự phát triển ổn định và bền vững.",0.8754,0.8149,correct,1
+003,Logo PTIT có ý nghĩa gì?,"Logo PTIT có ý nghĩa:
+• Hình tròn và vuông: Tượng trưng Thiên - Địa - Nhân
+• Ba vòng tròn quyện vào nhau: Thể hiện gắn kết Đào tạo - Nghiên cứu - Sản xuất
+• Quyển sách mở và mô hình nguyên tử: Biểu tượng cho đào tạo và nghiên cứu
+• Chữ PTIT: Viết tắt tiếng Anh, đại diện cho Bưu chính (P), Viễn thông (T), Công nghệ thông tin (IT)
+• Màu đỏ và ngôi sao vàng: Biểu trưng cho cờ Tổ quốc Việt Nam","- Hình tròn kết hợp hình vuông gợi nhắc đến mối quan hệ hài hòa giữa Trời – Đất – Con người. - Ba vòng tròn lồng ghép tượng trưng cho sự kết nối chặt chẽ giữa ba trụ cột: Đào tạo, Nghiên cứu và Sản xuất/Kinh doanh. - Hình quyển sách mở cùng mô hình nguyên tử thể hiện định hướng gắn kết tri thức với khoa học công nghệ, vừa đào tạo vừa nghiên cứu. - Chữ PTIT là viết tắt theo tiếng Anh, phản ánh lĩnh vực hoạt động: Post (Bưu chính), Telecommunication (Viễn thông), Information Technology (Công nghệ thông tin). - Tông màu đỏ với ngôi sao vàng khẳng định bản sắc Việt Nam, lấy cảm hứng từ lá cờ Tổ quốc.",0.6965,0.3035,incorrect,0
+004,Địa chỉ và cơ sở của PTIT (TP. HCM)?,"Địa chỉ các cơ sở PTIT:
+• Cơ sở chính:
+  - 97 Man Thiện, P.Hiệp Phú, TP.Thủ Đức
+  - ĐT: (028) 3897 2222
+• Ký túc xá:
+  - KTX khu A: 97 Man Thiện
+  - KTX khu B: Đông Hòa, Dĩ An
+• Phòng ban:
+  - Đào tạo: A2-101
+  - CTSV: A1-101
+  - Tài chính: A1-102
+• Các khoa:
+  - CNTT: A3-201
+  - QTKD: A2-301
+  - Viễn thông: A3-401","Địa chỉ các cơ sở PTIT: - 97 Man Thiện, P. Hiệp Phú, TP. Thủ Đức - KTX khu A: 97 Man Thiện - KTX khu B: Đông Hòa, Dĩ An - Đào tạo: A2-101 - Tài chính: A1-102 - Viễn thông: A3-401",0.9184,0.9104,correct,1
+005,Làm thế nào đăng ký môn?,"Quy trình đăng ký môn học:
+1. Thông báo ĐKMH (6 tuần trước học kỳ)
+2. Liên hệ cố vấn học tập tư vấn
+3. Đăng ký môn học trực tuyến (3 tuần trước)
+4. Xem và điều chỉnh TKB (1 tuần trước)
+5. Điều chỉnh kế hoạch nếu cần (tuần đầu)
+6. Đóng học phí (tuần 2-6) Lưu ý:
+• Đăng ký qua hệ thống uis.ptithcm.edu.vn
+• Không đóng học phí = chưa đăng ký
+• Có thể điều chỉnh trong tuần đầu","+ Quy trình đăng ký học phần tại PTIT • Khoảng 6 tuần trước khi bắt đầu học kỳ, Học viện công bố thông báo đăng ký môn học. • Sinh viên trao đổi với Cố vấn học tập để được tư vấn lựa chọn học phần. • 3 tuần trước khi vào học, sinh viên thực hiện đăng ký môn học trực tuyến trên hệ thống uis. ptithcm. edu. vn. • 1 tuần trước học kỳ, sinh viên kiểm tra thời khóa biểu, điều chỉnh nếu cần. • Trong tuần học đầu tiên, có thể tiếp tục điều chỉnh kế hoạch học tập. • Từ tuần 2–6, sinh viên phải hoàn thành nghĩa vụ đóng học phí theo thông báo. • Việc đăng ký, điều chỉnh chỉ hợp lệ khi thực hiện qua hệ thống UIS. • Không đóng học phí đúng hạn được coi như chưa đăng ký môn học. • Sinh viên nên chủ động kiểm tra và điều chỉnh kế hoạch học tập trong tuần đầu để tránh phát sinh rủi ro.",0.7996,0.7927,correct,1
+006,Nếu đăng ký môn mà chưa đóng học phí thì sao?,"Quy trình đăng ký môn học:
+1. Thông báo ĐKMH (6 tuần trước học kỳ)
+2. Liên hệ cố vấn học tập tư vấn
+3. Đăng ký môn học trực tuyến (3 tuần trước)
+4. Xem và điều chỉnh TKB (1 tuần trước)
+5. Điều chỉnh kế hoạch nếu cần (tuần đầu)
+6. Đóng học phí (tuần 2-6) Lưu ý:
+• Đăng ký qua hệ thống uis.ptithcm.edu.vn
+• Không đóng học phí = chưa đăng ký
+• Có thể điều chỉnh trong tuần đầu","Đăng ký môn học nhưng chưa đóng học phí: • Trường hợp sinh viên đã đăng ký học phần nhưng chưa thanh toán và cũng không hủy đăng ký thì sẽ được ghi nhận là nợ học phí. • Sinh viên cần thực hiện việc nộp tiền theo thông báo của Phòng Kế toán – Tài chính để tránh việc bị khóa quyền học tập. • Toàn bộ quy trình đăng ký, thanh toán học phí và hủy đăng ký đã được hướng dẫn chi tiết trong Sổ tay sinh viên và trên hệ thống UIS.",0.7782,0.5609,correct,1
+007,Giá trị của từng mức học bổng như thế nào?,"Giá trị các loại học bổng:
+• Học bổng khuyến khích:
+  - Xuất sắc: 8-10 triệu/kỳ (120% học phí)
+  - Giỏi: 6-8 triệu/kỳ (100% học phí)
+  - Khá: 4-6 triệu/kỳ (80% học phí)
+• Học bổng doanh nghiệp:
+  - Viettel: 30-50 triệu/năm
+  - VNPT: 24-36 triệu/năm
+  - FPT: 45 triệu/năm
+• Học bổng đặc biệt:
+  - Trao đổi quốc tế: 100% chi phí
+  - Nghiên cứu: 20-30 triệu/đề tài
+  - Vượt khó: 5-10 triệu/năm
+• Điều kiện duy trì:
+  - Duy trì kết quả học tập
+  - Tham gia hoạt động theo yêu cầu
+  - Báo cáo định kỳ với nhà tài trợ","Học bổng khuyến khích học tập: -Mức Xuất sắc: từ 8 đến 10 triệu đồng mỗi học kỳ (tương đương 120% học phí) - Mức Giỏi: từ 6 đến 8 triệu đồng mỗi học kỳ (tương đương 100% học phí). - Mức Khá: từ 4 đến 6 triệu đồng mỗi học kỳ (tương đương 80% học phí). - Viettel: 30 – 50 triệu đồng/năm. - VNPT: 24 – 36 triệu đồng/năm. - FPT: 45 triệu đồng/năm. - Trao đổi quốc tế: hỗ trợ toàn bộ chi phí. - Nghiên cứu khoa học: từ 20 – 30 triệu đồng/đề tài. - Học bổng vượt khó: 5 – 10 triệu đồng/năm. Yêu cầu để duy trì học bổng: Sinh viên phải giữ vững thành tích học tập, tích cực tham gia các hoạt động theo yêu cầu và thực hiện báo cáo định kỳ cho đơn vị tài trợ.",0.9475,0.9453,correct,1
+008,Điều kiện nhận các loại học bổng?,"Điều kiện nhận học bổng:
+• Học bổng đâù vào:
+  - Dành cho sinh viên có kết quả cao trong kỳ thi THPT quốc gia hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế dành cho học sinh THPT, đã trúng tuyển và đã nhập học tại Học viện Cơ sở theo quy định về tuyển sinh.
+• Học bổng khuyến khích:
+  - Điểm TB từ 3.2 trở lên
+  - Điểm rèn luyện từ 80
+  - Không nợ môn
+  - Tích lũy đủ số tín chỉ theo kế hoạch
+• Học bổng tài trợ:
+  - Điểm TB từ 3.0
+  - Hoàn cảnh khó khăn
+  - Tích cực hoạt động
+  - Được giới thiệu bởi khoa/trường
+• Học bổng vượt khó:
+  - Điểm TB từ 2.5
+  - Hoàn cảnh đặc biệt khó khăn
+  - Có xác nhận địa phương
+  - Tích cực tham gia hoạt động","Điều kiện xét học bổng tại PTIT: -Áp dụng cho tân sinh viên có thành tích cao trong kỳ thi THPT quốc gia hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế. Người học đã trúng tuyển và hoàn tất thủ tục nhập học theo quy định tuyển sinh của Học viện. -Cần đạt điểm trung bình học tập từ 3. 2 trở lên, điểm rèn luyện tối thiểu 80, không còn nợ học phần, đồng thời phải tích lũy đủ số tín chỉ theo kế hoạch đào tạo. -Điều kiện gồm điểm trung bình từ 3. 0, có hoàn cảnh khó khăn, tích cực tham gia các hoạt động và được khoa hoặc Học viện giới thiệu. -Áp dụng cho sinh viên có điểm trung bình từ 2. 5 trở lên, thuộc hoàn cảnh đặc biệt khó khăn, có xác nhận của địa phương và tích cực tham gia các hoạt động của trường.",0.9067,0.9034,correct,1
+009,Trường có hỗ trợ vay vốn cho sinh viên không?,"Học bổng và vay vốn:
+• Học bổng đầu vào:
+  - 50-100% học phí năm đầu
+  - Duy trì khi đạt loại giỏi
+• Học bổng khuyến khích:
+  - Tối đa 120% học phí/học kỳ
+  - Cần tích lũy đủ tín chỉ
+• Học bổng chính sách:
+  - 100% học phí cho đối tượng chính sách
+  - Hỗ trợ 700 triệu/năm
+• Học bổng tài trợ:
+  - 200 triệu cho sinh viên khó khăn
+  - Hỗ trợ tối đa 10 triệu/sinh viên
+• Vay vốn:
+  - Theo quy định Nhà nước
+  - Lãi suất ưu đãi
+  - Thủ tục đơn giản",Các khoản vay dành cho sinh viên: - Tối đa 2. 5 triệu/tháng - Lãi suất 0. 55%/tháng - Tối đa 20 triệu/kỳ - Lãi suất ưu đãi - Tối đa 50 triệu - Trả góp trong 5 năm,0.6857,0.6962,incorrect,0
+010,"Trường có mẫu đơn (ví dụ: nghỉ học, chuyển ngành, bảo lưu) không? Lấy ở đâu?","Biểu mẫu sinh viên:
+• Địa chỉ tải: http://ptithcm.edu.vn/bieu-mau
+• Các loại biểu mẫu:
+  - Đơn xin nghỉ học
+  - Đơn xin chuyển ngành
+  - Đơn bảo lưu kết quả
+  - Đơn xác nhận sinh viên
+  - Đơn xin cấp bảng điểm
+  - Đơn xin miễn giảm học phí
+• Hướng dẫn:
+  - Điền đầy đủ thông tin
+  - Nộp tại phòng CTSV
+  - Đính kèm giấy tờ cần thiết","Có, Tải tại: ptithcm. edu. vn/bieu-mau - Các mẫu chính: Đơn xin nghỉ học, chuyển ngành, bảo lưu kết quả, xác nhận sinh viên, cấp bảng điểm, miễn giảm học phí… - Cách thực hiện: Điền đủ thông tin theo mẫu, đính kèm giấy tờ cần thiết, nộp tại Phòng CTSV.",0.8548,0.8655,incorrect,0
+011,Trường có câu lạc bộ nào?,"Câu lạc bộ tại PTIT:
+• Văn hóa Nghệ thuật:
+  - Đội Văn nghệ
+  - CLB Guitar (PGC)
+• Thể dục Thể thao:
+  - CLB Bóng chuyền
+  - CLB Bóng rổ
+  - CLB Cờ
+• Học thuật:
+  - CLB Lập trình (ITMC)
+  - CLB Điện tử (E-Club)
+  - CLB Tiếng Anh
+  - CLB An toàn thông tin
+• Công tác xã hội:
+  - Đội Sinh viên tình nguyện
+  - CLB Kết nối
+• Kỹ năng mềm:
+  - CLB 37 độ Sinh viên
+  - CLB Truyền thông (CMC)
+  - CLB Kỹ năng (BMA)","Câu lạc bộ tại PTIT - Văn hoá – Nghệ thuật: Đội Văn nghệ, CLB Guitar (PGC) - Thể dục – Thể thao: CLB Bóng chuyền, CLB Bóng rổ, CLB Cờ - Học thuật: CLB Lập trình (ITMC), CLB Điện tử (E-Club), CLB Tiếng Anh, CLB An toàn Thông tin - Công tác xã hội: Đội Sinh viên Tình nguyện, CLB Kết nối - Kỹ năng mềm: CLB 37 độ Sinh viên, CLB Truyền thông (CMC), CLB Kỹ năng (BMA)",0.9516,0.9462,correct,1
+012,CLB hoạt động ở đâu?,"Địa điểm sinh hoạt các CLB:
+• Văn nghệ: Sảnh Hội trường A
+• Guitar: Phòng Tin học ngoại ngữ
+• Bóng chuyền: Sân bóng chuyền Học viện
+• Bóng rổ: Sân TT TDTT Thủ Đức
+• ITMC: Phòng 2E01
+• E-Club: Phòng thực hành 2D06
+• Tình nguyện: Phòng I06
+• CLB Kết nối: Sảnh Hội trường A
+• CLB 37 độ: Phòng I06",Địa điểm sinh hoạt các CLB PTIT - Đội Văn nghệ: Sảnh Hội trường A - CLB Guitar (PGC): Phòng Tin học Ngoại ngữ - CLB Bóng chuyền: Sân bóng chuyền Học viện - CLB Bóng rổ: Sân Trung tâm Thể dục Thể thao Thủ Đức - CLB Lập trình (ITMC): Phòng 2E01 - CLB Điện tử (E-Club): Phòng thực hành 2D06 - Đội Sinh viên tình nguyện: Phòng I06 - CLB Kết nối: Sảnh Hội trường A - CLB 37 độ Sinh viên: Phòng I06,0.9307,0.9262,correct,1
+013,Cần có những kỹ năng gì ở trường?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Kỹ năng mềm: Giao tiếp, thuyết trình, làm việc nhóm. Kỹ năng học tập: Quản lý thời gian học, ghi chép hiệu quả, có tư duy phản biện tốt. Kỹ năng nghề nghiệp: Viết CV, phỏng vấn, khởi nghiệp. Chứng chỉ khuyến khích: IELTS/TOEIC, Tin học, chứng chỉ kỹ năng mềm.",0.4279,0.2602,incorrect,0
+014,Phương pháp học POWER là gì?,"Chi tiết phương pháp POWER:
+• P - Prepare (Chuẩn bị):
+  - Lập kế hoạch học tập
+  - Chuẩn bị tài liệu
+  - Đọc trước bài học
+• O - Organize (Tổ chức):
+  - Sắp xếp thời gian
+  - Phân loại tài liệu
+  - Tạo môi trường học
+• W - Work (Làm việc):
+  - Tập trung trong lớp
+  - Ghi chép đầy đủ
+  - Thực hành nhiều
+• E - Evaluate (Đánh giá):
+  - Tự kiểm tra
+  - Làm bài tập
+  - Ôn tập định kỳ
+• R - Rethink (Suy nghĩ lại):
+  - Điều chỉnh phương pháp
+  - Học hỏi kinh nghiệm
+  - Cải thiện liên tục",POWER = Prepare – Organize – Work – Evaluate – Rethink. Sổ tay giải thích cách áp dụng từng bước để học hiệu quả ở đại học.,0.8052,0.3228,correct,1
+015,Làm sao để lập kế hoạch 4 năm đại học?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊",,0.0000,0.2006,incorrect,0
+016,Sinh viên có nghĩa vụ gì?,"Nghĩa vụ sinh viên:
+• Học tập:
+  - Thực hiện kế hoạch và chương trình học
+  - Tham gia đầy đủ các hoạt động giáo dục
+  - Thực hiện nghiêm túc quy chế thi cử
+• Rèn luyện:
+  - Rèn luyện đạo đức, tác phong
+  - Tham gia hoạt động xã hội
+  - Giữ gìn và bảo vệ tài sản
+• Kỷ luật:
+  - Chấp hành nội quy, quy định
+  - Đóng học phí đúng hạn
+  - Khai báo thông tin trung thực
+• Văn hóa:
+  - Tôn trọng giảng viên, cán bộ
+  - Đoàn kết, giúp đỡ bạn bè
+  - Giữ gìn uy tín nhà trường","Học tập: Thực hiện đúng kế hoạch và chương trình đào tạo; tham gia đầy đủ hoạt động học tập; tuân thủ nghiêm quy chế thi cử. - Rèn luyện: Giữ gìn đạo đức, tác phong; tích cực tham gia các hoạt động xã hội; bảo vệ tài sản chung. - Kỷ luật: Chấp hành nội quy, quy định của Học viện; đóng học phí đúng hạn; khai báo thông tin trung thực. - Văn hoá: Tôn trọng giảng viên và cán bộ; đoàn kết, giúp đỡ bạn bè; giữ gìn hình ảnh, uy tín nhà trường.",0.9145,0.3864,correct,1
+017,Sinh viên có những quyền lợi gì?,"Quyền lợi sinh viên:
+• Học tập:
+  - Sử dụng trang thiết bị, thư viện
+  - Tham gia nghiên cứu khoa học
+  - Nhận văn bằng khi tốt nghiệp
+• Chế độ:
+  - Nhận học bổng, trợ cấp
+  - Miễn giảm học phí theo quy định
+  - Vay vốn học tập
+• Hoạt động:
+  - Tham gia đoàn thể, câu lạc bộ
+  - Sử dụng các dịch vụ y tế
+  - Tham gia hoạt động văn hóa
+• Quyền khác:
+  - Được tôn trọng và đối xử bình đẳng
+  - Được bảo vệ thông tin cá nhân
+  - Được khiếu nại, tố cáo","Học tập: Có quyền tiếp cận và sử dụng cơ sở vật chất, thư viện, tham gia các hoạt động nghiên cứu khoa học và nhận văn bằng, chứng chỉ khi hoàn thành chương trình. - Chế độ: Được hưởng các loại học bổng, trợ cấp, chính sách miễn giảm học phí, cũng như tiếp cận nguồn vay vốn phục vụ học tập. - Hoạt động: Có thể tham gia các tổ chức đoàn thể, câu lạc bộ, sử dụng dịch vụ y tế và tham gia các chương trình văn hóa của Học viện. - Quyền khác: Được đảm bảo sự tôn trọng và bình đẳng, bảo mật thông tin cá nhân và thực hiện quyền khiếu nại, tố cáo theo quy định.",0.8926,0.3719,correct,1
+018,Thẻ sinh viên mất thì sao?,"Thẻ sinh viên:
+• Mục đích: Quản lý sinh viên, nâng cao trách nhiệm, an ninh
+• Cấp phát:
+  - Lần đầu: Miễn phí khi nhập học
+  - Cấp lại: Có lệ phí, làm lại hợp đồng
+• Phạm vi sử dụng:
+  - Ra vào Học viện
+  - Thẻ dự thi
+  - Thẻ thư viện
+  - Thẻ KTX
+  - Xác nhận nhân thân
+• Trách nhiệm:
+  - Giữ gìn, đeo thẻ trong khuôn viên
+  - Xuất trình khi được yêu cầu
+  - Không cho mượn/thay đổi thông tin
+  - Không lợi dụng danh nghĩa
+  • Trường hợp mất thẻ:
+  - Đến phòng CTSV để xin cấp lại
+  - Sinh viên khi bị mất thẻ hoặc đổi thẻ (do thay đổi thông tin ghi trên thẻ hoặc bị hư hỏng, mất mát trong quá trình sử dụng) phải làm lại hợp đồng phát hành thẻ.","Nếu mất thẻ, phải báo ngay Phòng CTSV/Phòng bảo vệ; sinh viên phải mang thẻ tạm thời (do nhà trường cấp) trong thời gian làm lại; không được cho người khác mượn thẻ, nộp phí làm lại và thời gian đợi là 1 tuần.",0.6670,0.6502,incorrect,0
+019,Email sinh viên có dạng gì và nếu quên mật khẩu thì làm sao?,"Email sinh viên:
+• Địa chỉ đăng nhập: http://mail.student.ptithcm.edu.vn
+• Cấu trúc email: [Mã sinh viên]@student.ptithcm.edu.vn
+• Email lớp: [Tên lớp]@student.ptithcm.edu.vn
+• Mật khẩu mặc định: 12345678
+• Lưu ý:
+  - Thay đổi mật khẩu ngay lần đầu
+  - Gõ đầy đủ đuôi @student.ptithcm.edu.vn
+  - Mất mật khẩu: Mang thẻ SV đến P.CTSV
+  - Bắt buộc dùng email này khi liên hệ
+  - Thường xuyên kiểm tra thông báo",Email sinh viên: • Địa chỉ đăng nhập: http: //mail. student. ptithcm. edu. vn • Cấu trúc email: [Mã sinh viên]@student. ptithcm. edu. vn • Email lớp: [Tên lớp]@student. ptithcm. edu. vn • Mật khẩu mặc định: 12345678 - Thay đổi mật khẩu ngay lần đầu - Gõ đầy đủ đuôi @student. ptithcm. edu. vn - Mất mật khẩu: Mang thẻ SV đến P. CTSV - Bắt buộc dùng email này khi liên hệ - Thường xuyên kiểm tra thông báo,0.9755,0.9831,incorrect,0
+020,"Nội quy giảng đường, lớp học gồm những gì?","Nội quy lớp học:
+• Trang phục: Gọn gàng, lịch sự
+• Giờ giấc: Ra vào đúng giờ
+• Trật tự: Giữ trật tự, không gây ồn
+• Thiết bị: Không tự ý di chuyển/điều chỉnh
+• Nghiêm cấm:
+  - Xúc phạm người khác
+  - Gian lận học tập/thi cử
+  - Mang chất cấm
+  - Gây bẩn, gây rối
+  - Đánh bạc, ma túy, rượu bia
+  - Dùng điện thoại/ăn quà vặt trong giờ học
+• Vi phạm: Bị kỷ luật và bồi thường vật chất","Đến lớp đúng giờ, ăn mặc gọn gàng; ra vào đúng giờ giấc, không ăn/hút thuốc, giữ trật tự; tuân thủ hướng dẫn giảng viên; vi phạm có thể bị trừ điểm chuyên cần hoặc xử lý kỷ luật (khiển trách → buộc thôi học). - Nghiêm cấm các hành vi xúc phạm bạn học, giảng viên; gian lận trong thi cử; sử dụng chất cấm; cờ bạc và sử dụng điện thoại trong giờ học.",0.8307,0.3961,correct,1
+021,Nội quy ra/ vào cổng có quy định gì cần lưu ý?,"Quy định ra vào cổng trường:
+• Trang phục: Ăn mặc lịch sự, nghiêm túc, gọn gàng
+• Thẻ sinh viên: Bắt buộc đeo thẻ khi ra vào cổng
+• Xe cộ: Xe máy/xe đạp phải xuống xe, tắt máy, dắt bộ
+• Tốc độ: Không quá 10 km/h trong khuôn viên
+• Đỗ xe: Đúng nơi quy định
+• Xuất trình thẻ khi được yêu cầu bởi bảo vệ
+• Giữ trật tự, không gây ồn trong khuôn viên
+• Tuân thủ hướng dẫn của bảo vệ và cán bộ trường
+Lưu ý: Sinh viên quên thẻ cần liên hệ phòng CTSV để được hỗ trợ.","Quy định ra vào cổng trường: • Trang phục: Ăn mặc lịch sự, nghiêm túc, gọn gàng • Thẻ sinh viên: Bắt buộc đeo thẻ khi ra vào cổng • Xe cộ: Xe máy/xe đạp phải xuống xe, tắt máy, dắt bộ • Tốc độ: Không quá 10 km/h trong khuôn viên • Đỗ xe: Đúng nơi quy định • Xuất trình thẻ khi được yêu cầu bởi bảo vệ • Giữ trật tự, không gây ồn trong khuôn viên • Tuân thủ hướng dẫn của bảo vệ và cán bộ trường Lưu ý: Sinh viên quên thẻ cần liên hệ phòng CTSV để được hỗ trợ.",1.0000,0.9970,correct,1
+022,Nội quy ký túc xá là gì?,"Thông tin chi tiết về KTX:
+• Đăng ký ở:
+  - Nộp hồ sơ tại văn phòng KTX
+  - Ưu tiên SV năm nhất và hoàn cảnh khó khăn
+  - Đóng phí theo học kỳ
+• Cơ sở vật chất:
+  - Phòng 8 người
+  - Có điều hòa, nóng lạnh
+  - Wifi miễn phí
+  - Căn tin, siêu thị
+• Chi phí:
+  - Phí KTX: 300k/tháng
+  - Điện nước: Tính riêng
+  - Đặt cọc: 500k
+• Địa điểm:
+  - KTX khu A: 97 Man Thiện
+  - KTX khu B: Đông Hòa, Dĩ An
+• Nội quy:
+  - Đăng ký tạm trú theo quy định
+  - Chấp hành quy định giờ giấc
+  - Không nấu ăn trong phòng
+  - Không đưa người lạ vào phòng","- Nghĩa vụ sinh viên nội trú: Có quy định về giờ giấc, tiếp khách, bảo quản tài sản; sinh viên nội trú phải đăng ký tạm trú, tuân thủ giờ giới nghiêm và chịu trách nhiệm nếu làm hư hỏng tài sản. - Nghiêm cấm: Cải tạo phòng, câu thêm điện, uống rượu bia, nấu ăn trong phòng, đưa người lạ và tàn trữ các chất cấm; tổ chức các hoạt động đánh bạc, mại dâm",0.5267,0.4220,incorrect,0
+023,Học viện đào tạo theo tín chỉ — nghĩa là gì?,"Đào tạo theo tín chỉ:
+• Quy định theo Thông tư 08/2021/TT-BGDĐT
+• Thời gian:
+  - Tối thiểu: 3.5-4 năm
+  - Tối đa: 8-9 năm
+• Khối lượng:
+  - 4.5 năm: 150-155 tín chỉ
+  - 4 năm: 125-130 tín chỉ
+• Yêu cầu: Hoàn thành GDTC, GDQP, kỹ năng mềm
+• Đặc điểm:
+  - Linh hoạt trong đăng ký học phần
+  - Tự chủ trong kế hoạch học tập
+  - Có thể học vượt hoặc kéo dài","Đào tạo theo hệ tín chỉ: sinh viên đăng ký học phần từng học kỳ, tích lũy tín chỉ; có quy chế, tiến trình học tập và kiểm tra đầu ra (Tiếng Anh, các môn chuyên ngành... ). • Quy định theo Thông tư 08/2021/TT-BGDĐT",0.8036,0.7975,correct,1
+024,Sinh viên cần bao nhiêu tín chỉ để tốt nghiệp?,"Chương trình đào tạo PTIT:
+• Bậc đào tạo: Tiến sĩ (4 ngành), Thạc sĩ (5 ngành), Đại học (12 ngành)
+• Thời gian:
+  - Ngành kỹ thuật: 4.5 năm (9 học kỳ)
+  - Ngành kinh tế: 4 năm (8 học kỳ)
+• Khối lượng:
+  - 4.5 năm: 150-155 tín chỉ
+  - 4 năm: 125-130 tín chỉ
+• Yêu cầu: Hoàn thành GDTC, GDQP, kỹ năng mềm
+• Các ngành đào tạo chính:
+  - CNTT và An toàn thông tin
+  - Điện tử - Viễn thông
+  - Quản trị kinh doanh
+  - Marketing
+  - Kế toán
+  - IoT và Tự động hóa","Số tín chỉ tốt nghiệp phụ thuộc chương trình/ngành, 4, 5 năm thì cần có 150 đến 155 tín chỉ để tốt nghiệp, đối với 4 năm chỉ cần 125-130 tín chỉ để tốt nghiệp",0.7709,0.7615,correct,1
+025,"Nếu vi phạm nội quy, hình thức kỷ luật thế nào?","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊",Kỷ luật sinh viên: • Gian lận thi cử: Xử lý theo quy chế thi THPT - Lần 1: Đình chỉ học tập 1 năm - Lần 2: Buộc thôi học - Buộc thôi học - Thu hồi văn bằng đã cấp,0.4546,0.4439,incorrect,0
+026,Danh sách các phòng ban ở học viện là gì?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Bao gồm 6 phòng ban: + Phòng TCHCQTsẽ đảm nhận việc quản lý tổ chức, cơ sở vật chất, dịch vụ ở học viện. + Phòng ĐT&KHCN đảm nhận nhiệm vụ quản lý tuyển sinh, tốt nghiệp, nghiên cứu. + Phòng Giáo vụ sẽ quản lý đào tạo, xét học vụ + Phòng CTSV sẽ quản lý sinh viên, học bổng, hỗ trợ sinh viên trong các trường hợp cần thiết. + Phòng TT. KT&ĐBCLGD: Quản lý khảo thí, đảm bảo chất lượng của học sinh sinh viên.",0.4566,0.4483,incorrect,0
+027,Em muốn biết thông tin về Phòng Công tác Sinh viên,"Thông tin chi tiết các phòng ban:
+• Phòng Đào tạo & KHCN:
+  - Địa điểm: Tầng 1, nhà A2
+  - Nhiệm vụ: Quản lý đào tạo, NCKH
+• Phòng Công tác Sinh viên:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Quản lý sinh viên, học bổng
+• Phòng Giáo vụ:
+  - Địa điểm: Tầng 2, nhà A2
+  - Nhiệm vụ: Xét học vụ, điểm số
+• Phòng Tài chính:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Thu học phí, thanh toán","Thông tin các phòng ban chính: • Phòng TCHCQT: Quản lý tổ chức, cơ sở vật chất, dịch vụ • Phòng ĐT&KHCN: Quản lý tuyển sinh, tốt nghiệp, nghiên cứu • Phòng Giáo vụ: Quản lý đào tạo, xét học vụ • Phòng CTSV: Quản lý sinh viên, học bổng, hỗ trợ • Phòng KTTC: Quản lý tài chính, học phí • TT. KT&ĐBCLGD: Quản lý khảo thí, đảm bảo chất lượng",0.8446,0.3825,correct,1
+028,"Quy trình xin miễn/hỗ trợ thi, miễn môn?","Quy trình một cửa:
+1. Nhận mẫu đơn và hướng dẫn
+2. Nộp hồ sơ tại P.CTSV
+3. Kiểm tra và đối chiếu lệ phí
+4. Hoàn thiện nếu thiếu
+5. Nhận kết quả qua email
+6. Lưu trữ hồ sơ Dịch vụ:
+• Xác nhận sinh viên
+• Giải đáp thắc mắc
+• Tiếp nhận phản ánh
+• Hỗ trợ chế độ chính sách","Sinh viên nộp đơn/biểu mẫu theo quy định (có mục biểu mẫu trong Sổ tay), kèm chứng cứ/bằng chứng, gửi Phòng Giáo vụ/CTSV để xem xét theo Quy chế đào tạo.",0.6042,0.4782,incorrect,0
+029,Phòng Giáo vụ làm việc ở đâu?,"Thông tin chi tiết các phòng ban:
+• Phòng Đào tạo & KHCN:
+  - Địa điểm: Tầng 1, nhà A2
+  - Nhiệm vụ: Quản lý đào tạo, NCKH
+• Phòng Công tác Sinh viên:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Quản lý sinh viên, học bổng
+• Phòng Giáo vụ:
+  - Địa điểm: Tầng 2, nhà A2
+  - Nhiệm vụ: Xét học vụ, điểm số
+• Phòng Tài chính:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Thu học phí, thanh toán","Thông tin chi tiết các phòng ban: - Địa điểm: Tầng 1, nhà A2 - Nhiệm vụ: Quản lý đào tạo, NCKH - Địa điểm: Tầng 1, nhà A1 - Nhiệm vụ: Quản lý sinh viên, học bổng - Địa điểm: Tầng 2, nhà A2 - Nhiệm vụ: Xét học vụ, điểm số - Địa điểm: Tầng 1, nhà A1 - Nhiệm vụ: Thu học phí, thanh toán",0.9566,0.9530,correct,1
+030,Làm sao để nộp đơn xin chuyển ngành?,"Biểu mẫu sinh viên:
+• Địa chỉ tải: http://ptithcm.edu.vn/bieu-mau
+• Các loại biểu mẫu:
+  - Đơn xin nghỉ học
+  - Đơn xin chuyển ngành
+  - Đơn bảo lưu kết quả
+  - Đơn xác nhận sinh viên
+  - Đơn xin cấp bảng điểm
+  - Đơn xin miễn giảm học phí
+• Hướng dẫn:
+  - Điền đầy đủ thông tin
+  - Nộp tại phòng CTSV
+  - Đính kèm giấy tờ cần thiết","Có mẫu đơn “Chuyển ngành” trong mục Biểu mẫu; nộp hồ sơ tới Phòng Giáo vụ theo hướng dẫn, tuân thủ Quy chế tuyển/điều chuyển ngành.",0.6859,0.6914,incorrect,0
+031,"Ngành Kỹ thuật điện tử – viễn thông của PTIT gồm những chuyên ngành, kỹ năng và cơ hội việc làm gì?","Ngành Kỹ thuật điện tử - viễn thông:
+• Các chuyên ngành:
+  - Mạng và dịch vụ Internet
+  - Thông tin vô tuyến và di động
+  - Hệ thống IoT
+• Kiến thức và kỹ năng:
+  - Thiết kế hệ thống điện tử - viễn thông
+  - Vận hành mạng và thiết bị viễn thông
+  - Phát triển ứng dụng và dịch vụ
+  - Tích hợp hệ thống IoT
+• Cơ hội việc làm:
+  - Kỹ sư thiết kế/vận hành mạng
+  - Chuyên viên phát triển dịch vụ
+  - Kỹ sư IoT
+  - Nghiên cứu viên",Ngành Kỹ thuật điện tử - viễn thông: - Mạng và dịch vụ Internet - Thông tin vô tuyến và di động - Hệ thống IoT - Thiết kế hệ thống điện tử - viễn thông - Vận hành mạng và thiết bị viễn thông - Phát triển ứng dụng và dịch vụ - Tích hợp hệ thống IoT - Kỹ sư thiết kế/vận hành mạng - Chuyên viên phát triển dịch vụ - Kỹ sư IoT - Nghiên cứu viên,0.8943,0.2775,correct,1
+032,Muốn tham gia hoạt động tình nguyện / an ninh KTX thì liên hệ ai?,"Hoạt động các CLB:
+• Văn nghệ & Guitar:
+  - Tập luyện thường xuyên
+  - Thực hiện MV
+  - Tổ chức sự kiện văn nghệ
+  - Dạy nhạc miễn phí
+• Thể thao:
+  - Tập luyện định kỳ
+  - Tham gia giải đấu
+  - Tổ chức giải nội bộ
+• Học thuật:
+  - Dạy lập trình căn bản
+  - Workshop kỹ thuật
+  - Cuộc thi học thuật
+• Tình nguyện & Kết nối:
+  - Đảm bảo an ninh KTX
+  - Hỗ trợ sự kiện
+  - Hoạt động thiện nguyện
+• Truyền thông:
+  - Đào tạo MC
+  - Thiết kế, dựng video
+  - Hỗ trợ truyền thông","Hoạt động các CLB: - Tập luyện thường xuyên - Thực hiện MV - Tổ chức sự kiện văn nghệ - Dạy nhạc miễn phí - Tập luyện định kỳ - Tham gia giải đấu - Tổ chức giải nội bộ - Dạy lập trình căn bản - Workshop kỹ thuật - Cuộc thi học thuật - Đảm bảo an ninh KTX - Hỗ trợ sự kiện - Hoạt động thiện nguyện - Đào tạo MC - Thiết kế, dựng video - Hỗ trợ truyền thông",0.8992,0.2865,correct,1
+033,Làm sao để biết chuẩn đầu ra chương trình?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊",Chuẩn đầu ra (kiến thức/kỹ năng) được công bố cho từng chương trình — tra trang giới thiệu ngành trên website của Học viện hoặc liên hệ Khoa/Phòng Đào tạo.,0.3790,0.2602,incorrect,0
+034,Khi nào cần liên hệ cố vấn học tập?,"Cố vấn học tập là người hỗ trợ sinh viên trong quá trình học tập và rèn luyện:
+• Hướng dẫn đăng ký môn học, lập kế hoạch học tập
+• Tư vấn định hướng nghề nghiệp, chọn nơi thực tập, đề tài khóa luận
+• Theo dõi tình hình học tập, điểm rèn luyện, hỗ trợ giải quyết khó khăn
+• Hỗ trợ liên hệ gia đình, bảo vệ quyền lợi sinh viên
+• Giải đáp thắc mắc về quy chế, quy định đào tạo
+Sinh viên nên chủ động liên hệ với cố vấn học tập khi cần hỗ trợ về học tập, định hướng nghề nghiệp hoặc các vấn đề cá nhân liên quan đến quá trình học tại trường.","Khi cần điều chỉnh ĐKMH, thay đổi KH học tập, gặp khó khăn học thuật, hoặc cần tư vấn về tiến trình tốt nghiệp — liên hệ CVHT theo phân công của khoa.",0.5601,0.3465,incorrect,0
+035,Học viện có các lớp/kênh hướng dẫn lập kế hoạch học tập không?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+036,Muốn tìm việc làm / thực tập thì đến đâu?,"Thông tin chi tiết các phòng ban:
+• Phòng Đào tạo & KHCN:
+  - Địa điểm: Tầng 1, nhà A2
+  - Nhiệm vụ: Quản lý đào tạo, NCKH
+• Phòng Công tác Sinh viên:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Quản lý sinh viên, học bổng
+• Phòng Giáo vụ:
+  - Địa điểm: Tầng 2, nhà A2
+  - Nhiệm vụ: Xét học vụ, điểm số
+• Phòng Tài chính:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Thu học phí, thanh toán",Cổng thông tin việc làm của Học viện: https: //vieclam. ptithcm. edu. vn; Phòng/CTrung tâm hợp tác doanh nghiệp & CTSV hỗ trợ liên kết doanh nghiệp.,0.5610,0.3825,incorrect,0
+037,Trường có mẫu đơn xin nghỉ học không,"Biểu mẫu sinh viên:
+• Địa chỉ tải: http://ptithcm.edu.vn/bieu-mau
+• Các loại biểu mẫu:
+  - Đơn xin nghỉ học
+  - Đơn xin chuyển ngành
+  - Đơn bảo lưu kết quả
+  - Đơn xác nhận sinh viên
+  - Đơn xin cấp bảng điểm
+  - Đơn xin miễn giảm học phí
+• Hướng dẫn:
+  - Điền đầy đủ thông tin
+  - Nộp tại phòng CTSV
+  - Đính kèm giấy tờ cần thiết",Biểu mẫu sinh viên: • Địa chỉ tải: http: //ptithcm. edu. vn/bieu-mau - Đơn xin nghỉ học - Đơn xin chuyển ngành - Đơn bảo lưu kết quả - Đơn xác nhận sinh viên - Đơn xin cấp bảng điểm - Đơn xin miễn giảm học phí - Điền đầy đủ thông tin - Nộp tại phòng CTSV - Đính kèm giấy tờ cần thiết,0.9728,0.5053,correct,1
+038,Làm sao để biết các lớp thực hành/ phòng thực hành ở đâu?,"Thông tin chi tiết các phòng ban:
+• Phòng Đào tạo & KHCN:
+  - Địa điểm: Tầng 1, nhà A2
+  - Nhiệm vụ: Quản lý đào tạo, NCKH
+• Phòng Công tác Sinh viên:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Quản lý sinh viên, học bổng
+• Phòng Giáo vụ:
+  - Địa điểm: Tầng 2, nhà A2
+  - Nhiệm vụ: Xét học vụ, điểm số
+• Phòng Tài chính:
+  - Địa điểm: Tầng 1, nhà A1
+  - Nhiệm vụ: Thu học phí, thanh toán","Mục CLB và mô tả cơ sở vật chất nêu vị trí phòng thực hành (ví dụ phòng 2D06, sảnh A, phòng 2E01... ). Danh sách phòng ban/trung tâm & địa chỉ có trong Sổ tay.",0.7056,0.6950,correct,1
+039,Làm cách nào để tra cứu quyết định / quy định (ví dụ QĐ học bổng)?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+040,Có danh mục biểu mẫu cho sinh viên ở đâu?,"Biểu mẫu sinh viên:
+• Địa chỉ tải: http://ptithcm.edu.vn/bieu-mau
+• Các loại biểu mẫu:
+  - Đơn xin nghỉ học
+  - Đơn xin chuyển ngành
+  - Đơn bảo lưu kết quả
+  - Đơn xác nhận sinh viên
+  - Đơn xin cấp bảng điểm
+  - Đơn xin miễn giảm học phí
+• Hướng dẫn:
+  - Điền đầy đủ thông tin
+  - Nộp tại phòng CTSV
+  - Đính kèm giấy tờ cần thiết",Có mục DANH MỤC CÁC BIỂU MẪU DÀNH CHO SINH VIÊN (trang 34+) trong Sổ tay; lấy trực tiếp tại Phòng CTSV/Phòng Giáo vụ hoặc tải trên website.,0.5427,0.5489,incorrect,0
+041,Phòng/Trung tâm nào hỗ trợ sinh viên về khảo thí & đảm bảo chất lượng?,"Thông tin các phòng ban chính:
+• Phòng TCHCQT: Quản lý tổ chức, cơ sở vật chất, dịch vụ
+• Phòng ĐT&KHCN: Quản lý tuyển sinh, tốt nghiệp, nghiên cứu
+• Phòng Giáo vụ: Quản lý đào tạo, xét học vụ
+• Phòng CTSV: Quản lý sinh viên, học bổng, hỗ trợ
+• Phòng KTTC: Quản lý tài chính, học phí
+• TT.KT&ĐBCLGD: Quản lý khảo thí, đảm bảo chất lượng",Trung tâm Khảo thí & Đảm bảo Chất lượng Giáo dục (được liệt kê trong mục phòng ban) — liên hệ để biết lịch thi/kiểm định/chính sách.,0.6152,0.3601,incorrect,0
+042,Em nên làm gì để tận dụng Sổ tay hiệu quả?,"Xin lỗi, có lỗi xảy ra khi truy cập cơ sở dữ liệu.","Ghi chép kết quả học tập hàng kỳ, lưu thông tin liên hệ (CTSV, Giáo vụ, CVHT), theo dõi UIS/website để cập nhật Quy chế/Học bổng, tham gia CLB/hoạt động; Sổ tay là cẩm nang — đọc kỹ từng mục liên quan tới ngành và nhiệm vụ của mình.",0.2149,0.3124,incorrect,0
+043,Yêu cầu về Ngoại ngữ khi tốt nghiệp đầu ra là gì?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","-Đạt trình độ tiếng Anh 450 điểm TOEIC quốc tế hoặc tương đương. -Có khả năng sử dụng tiếng Anh phục vụ học tập, nghiên cứu, hoà nhập nhanh với cộng đồng công nghệ thông tin khu vực và quốc tế sau khi ra trường. - Có khả năng sử dụng tiếng Anh tốt trong các hoạt động liên quan đến nghề nghiệp được đào tạo.",0.3392,0.3411,incorrect,0
+044,"Khi tốt nghiệp, sinh viên PTIT phải đạt những yêu cầu gì về kiến thức và kỹ năng chuyên môn?","Chương trình đào tạo PTIT:
+• Bậc đào tạo: Tiến sĩ (4 ngành), Thạc sĩ (5 ngành), Đại học (12 ngành)
+• Thời gian:
+  - Ngành kỹ thuật: 4.5 năm (9 học kỳ)
+  - Ngành kinh tế: 4 năm (8 học kỳ)
+• Khối lượng:
+  - 4.5 năm: 150-155 tín chỉ
+  - 4 năm: 125-130 tín chỉ
+• Yêu cầu: Hoàn thành GDTC, GDQP, kỹ năng mềm
+• Các ngành đào tạo chính:
+  - CNTT và An toàn thông tin
+  - Điện tử - Viễn thông
+  - Quản trị kinh doanh
+  - Marketing
+  - Kế toán
+  - IoT và Tự động hóa",Học viện xây dựng yêu cầu chuẩn đầu ra về kiến thức và kỹ năng chuyên môn cho từng chương trình đào tạo. Chi tiết từng yêu cầu được cung cấp trong quá trình đào tạo và đăng trên website: https: //ptithcm. edu. vn/gioi-thieu-nganh-dao-tao.,0.6180,0.3575,incorrect,0
+045,Sinh viên phải có kỹ năng mềm gì khi ra trường?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊",Các khóa học kỹ năng: - Giao tiếp - Thuyết trình - Làm việc nhóm - Quản lý thời gian - Ghi chép hiệu quả - Tư duy phản biện - Viết CV - Phỏng vấn - Khởi nghiệp - Tin học - Kỹ năng mềm,0.4158,0.2602,incorrect,0
+046,"Về năng lực tự chủ và trách nhiệm, sinh viên cần đáp ứng gì?","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Nghĩa vụ sinh viên: - Thực hiện kế hoạch và chương trình học - Tham gia đầy đủ các hoạt động giáo dục - Thực hiện nghiêm túc quy chế thi cử - Rèn luyện đạo đức, tác phong - Tham gia hoạt động xã hội - Giữ gìn và bảo vệ tài sản - Chấp hành nội quy, quy định - Đóng học phí đúng hạn - Khai báo thông tin trung thực - Tôn trọng giảng viên, cán bộ - Đoàn kết, giúp đỡ bạn bè - Giữ gìn uy tín nhà trường",0.4384,0.2602,incorrect,0
+047,"Về hành vi đạo đức, Học viện yêu cầu gì với sinh viên tốt nghiệp?","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Sinh viên cần có phẩm chất đạo đức tốt, tính kỷ luật cao, biết làm việc tập thể theo nhóm/dự án; say mê khoa học; tự rèn luyện nâng cao phẩm chất chính trị và năng lực chuyên môn; hiểu giá trị đạo đức và nghề nghiệp, ý thức vấn đề đương đại và vai trò giải pháp chuyên môn trong bối cảnh toàn cầu và đất nước; thường xuyên học tập nâng cao trình độ, có khả năng ngoại ngữ để tự học suốt đời.",0.3282,0.2602,incorrect,0
+048,Chương trình đào tạo của Học viện kéo dài bao lâu?,"Chương trình đào tạo PTIT:
+• Bậc đào tạo: Tiến sĩ (4 ngành), Thạc sĩ (5 ngành), Đại học (12 ngành)
+• Thời gian:
+  - Ngành kỹ thuật: 4.5 năm (9 học kỳ)
+  - Ngành kinh tế: 4 năm (8 học kỳ)
+• Khối lượng:
+  - 4.5 năm: 150-155 tín chỉ
+  - 4 năm: 125-130 tín chỉ
+• Yêu cầu: Hoàn thành GDTC, GDQP, kỹ năng mềm
+• Các ngành đào tạo chính:
+  - CNTT và An toàn thông tin
+  - Điện tử - Viễn thông
+  - Quản trị kinh doanh
+  - Marketing
+  - Kế toán
+  - IoT và Tự động hóa","Đa số ngành học 4, 5 năm gồm 9 học kỳ: 8 học kỳ tích lũy kiến thức tại Học viện, 1 kỳ thực tập chuyên sâu/thực tế tại cơ sở (CNTT, CNTT CLC, CNKT Đ-ĐT, KT ĐTVT, ATTT, CNĐPT, KT ĐK&TĐH, IoT). Một số ngành 4 năm gồm 8 học kỳ: 7 học kỳ học tại Học viện, 1 kỳ thực tập chuyên sâu (QTKD, Kế toán, Marketing, Marketing CLC).",0.7720,0.7632,correct,1
+049,Sinh viên cần bao nhiêu tín chỉ để tốt nghiệp?,"Chương trình đào tạo PTIT:
+• Bậc đào tạo: Tiến sĩ (4 ngành), Thạc sĩ (5 ngành), Đại học (12 ngành)
+• Thời gian:
+  - Ngành kỹ thuật: 4.5 năm (9 học kỳ)
+  - Ngành kinh tế: 4 năm (8 học kỳ)
+• Khối lượng:
+  - 4.5 năm: 150-155 tín chỉ
+  - 4 năm: 125-130 tín chỉ
+• Yêu cầu: Hoàn thành GDTC, GDQP, kỹ năng mềm
+• Các ngành đào tạo chính:
+  - CNTT và An toàn thông tin
+  - Điện tử - Viễn thông
+  - Quản trị kinh doanh
+  - Marketing
+  - Kế toán
+  - IoT và Tự động hóa","Ngành 4, 5 năm khoảng 150–155 tín chỉ bắt buộc (chưa kể GDTC, GDQP, kỹ năng mềm). Ngành 4 năm 125–130 tín chỉ gồm khối GD đại cương, GD chuyên nghiệp, thực tập, thi tốt nghiệp. Ngoài ra phải hoàn thành GDTC, GDQP, kỹ năng mềm theo quy định.",0.8465,0.8269,correct,1
+050,Mẫu đơn xin chuyển nganh lấy ở đâu?,"Biểu mẫu sinh viên:
+• Địa chỉ tải: http://ptithcm.edu.vn/bieu-mau
+• Các loại biểu mẫu:
+  - Đơn xin nghỉ học
+  - Đơn xin chuyển ngành
+  - Đơn bảo lưu kết quả
+  - Đơn xác nhận sinh viên
+  - Đơn xin cấp bảng điểm
+  - Đơn xin miễn giảm học phí
+• Hướng dẫn:
+  - Điền đầy đủ thông tin
+  - Nộp tại phòng CTSV
+  - Đính kèm giấy tờ cần thiết",Biểu mẫu sinh viên: • Địa chỉ tải: http: //ptithcm. edu. vn/bieu-mau - Đơn xin nghỉ học - Đơn xin chuyển ngành - Đơn bảo lưu kết quả - Đơn xác nhận sinh viên - Đơn xin cấp bảng điểm - Đơn xin miễn giảm học phí - Điền đầy đủ thông tin - Nộp tại phòng CTSV - Đính kèm giấy tờ cần thiết,0.9728,0.5053,correct,1
+051,Ngành Công nghệ thông tin học những gì?,"Ngành Công nghệ thông tin:
+• Các chuyên ngành:
+  - Công nghệ phần mềm
+  - Hệ thống thông tin
+  - Mạng máy tính và truyền thông dữ liệu
+• Kiến thức và kỹ năng:
+  - Lập trình và phát triển phần mềm
+  - Thiết kế và quản trị cơ sở dữ liệu
+  - Quản trị mạng và bảo mật
+  - Phân tích thiết kế hệ thống
+• Cơ hội việc làm:
+  - Lập trình viên
+  - Kỹ sư phần mềm
+  - Quản trị viên hệ thống
+  - Chuyên viên phân tích dữ liệu",Ngành Công nghệ thông tin: - Công nghệ phần mềm - Hệ thống thông tin - Mạng máy tính và truyền thông dữ liệu - Lập trình và phát triển phần mềm - Thiết kế và quản trị cơ sở dữ liệu - Quản trị mạng và bảo mật - Phân tích thiết kế hệ thống - Lập trình viên - Kỹ sư phần mềm - Quản trị viên hệ thống - Chuyên viên phân tích dữ liệu,0.9192,0.3099,correct,1
+052,Ngành Marketing có những chuyên ngành nào?,"Ngành Marketing:
+• Các chuyên ngành:
+  - Internet Marketing
+  - Truyền thông Marketing
+  - Phân tích dữ liệu Marketing số
+• Kiến thức và kỹ năng:
+  - Truyền thông và quảng cáo
+  - Quản trị thương hiệu
+  - Phân tích dữ liệu marketing
+  - Chiến lược tiếp thị số
+• Cơ hội việc làm:
+  - Giám đốc marketing
+  - Chuyên viên quảng cáo
+  - Quản lý thương hiệu
+  - Chuyên gia phân tích dữ liệu",Ngành Marketing: - Internet Marketing - Truyền thông Marketing - Phân tích dữ liệu Marketing số - Truyền thông và quảng cáo - Quản trị thương hiệu - Phân tích dữ liệu marketing - Chiến lược tiếp thị số - Giám đốc marketing - Chuyên viên quảng cáo - Quản lý thương hiệu - Chuyên gia phân tích dữ liệu,0.9178,0.2528,correct,1
+053,Ngành An toàn thông tin học trong bao lâu?,"Ngành An toàn thông tin:
+• Các chuyên ngành:
+  - Bảo mật hệ thống
+  - An ninh mạng
+  - Quản trị an toàn dữ liệu
+• Kiến thức và kỹ năng:
+  - Bảo mật và mã hóa
+  - Phát hiện và phòng ngừa tấn công
+  - Quản lý rủi ro an ninh mạng
+  - Điều tra số và ứng cứu sự cố
+• Cơ hội việc làm:
+  - Chuyên gia bảo mật
+  - Kỹ sư an ninh mạng
+  - Chuyên viên điều tra số
+  - Quản trị viên bảo mật",Ngành An toàn thông tin: - Bảo mật hệ thống - An ninh mạng - Quản trị an toàn dữ liệu - Bảo mật và mã hóa - Phát hiện và phòng ngừa tấn công - Quản lý rủi ro an ninh mạng - Điều tra số và ứng cứu sự cố - Chuyên gia bảo mật - Kỹ sư an ninh mạng - Chuyên viên điều tra số - Quản trị viên bảo mật,0.9279,0.2798,correct,1
+054,Ngành Kỹ thuật điện tử - viễn thông có những chuyên ngành gì?,"Ngành Kỹ thuật điện tử - viễn thông:
+• Các chuyên ngành:
+  - Mạng và dịch vụ Internet
+  - Thông tin vô tuyến và di động
+  - Hệ thống IoT
+• Kiến thức và kỹ năng:
+  - Thiết kế hệ thống điện tử - viễn thông
+  - Vận hành mạng và thiết bị viễn thông
+  - Phát triển ứng dụng và dịch vụ
+  - Tích hợp hệ thống IoT
+• Cơ hội việc làm:
+  - Kỹ sư thiết kế/vận hành mạng
+  - Chuyên viên phát triển dịch vụ
+  - Kỹ sư IoT
+  - Nghiên cứu viên",Ngành Kỹ thuật điện tử - viễn thông: - Mạng và dịch vụ Internet - Thông tin vô tuyến và di động - Hệ thống IoT - Thiết kế hệ thống điện tử - viễn thông - Vận hành mạng và thiết bị viễn thông - Phát triển ứng dụng và dịch vụ - Tích hợp hệ thống IoT - Kỹ sư thiết kế/vận hành mạng - Chuyên viên phát triển dịch vụ - Kỹ sư IoT - Nghiên cứu viên,0.8943,0.2775,correct,1
+055,Ngành Quản trị kinh doanh học những môn gì?,"Ngành Quản trị kinh doanh:
+• Các chuyên ngành:
+  - Quản trị Marketing
+  - Quản trị doanh nghiệp
+  - Thương mại điện tử
+• Kiến thức và kỹ năng:
+  - Quản trị doanh nghiệp
+  - Chiến lược kinh doanh
+  - Marketing và bán hàng
+  - Quản lý dự án
+• Cơ hội việc làm:
+  - Giám đốc điều hành
+  - Quản lý dự án
+  - Chuyên viên tư vấn
+  - Khởi nghiệp kinh doanh",Ngành Quản trị kinh doanh: - Quản trị Marketing - Quản trị doanh nghiệp - Thương mại điện tử - Quản trị doanh nghiệp - Chiến lược kinh doanh - Marketing và bán hàng - Quản lý dự án - Giám đốc điều hành - Quản lý dự án - Chuyên viên tư vấn - Khởi nghiệp kinh doanh,0.8802,0.2448,correct,1
+056,Ngành Kế toán có những chuyên ngành nào?,"Ngành Kế toán:
+• Các chuyên ngành:
+  - Kế toán quốc tế
+  - Kiểm toán
+  - Kế toán doanh nghiệp
+• Kiến thức và kỹ năng:
+  - Kế toán tài chính
+  - Kiểm toán và phân tích
+  - Quản trị tài chính
+  - Thuế và pháp luật
+• Cơ hội việc làm:
+  - Kế toán trưởng
+  - Kiểm toán viên
+  - Chuyên viên tư vấn thuế
+  - Phân tích tài chính",Ngành Kế toán: - Kế toán quốc tế - Kiểm toán - Kế toán doanh nghiệp - Kế toán tài chính - Kiểm toán và phân tích - Quản trị tài chính - Thuế và pháp luật - Kế toán trưởng - Kiểm toán viên - Chuyên viên tư vấn thuế - Phân tích tài chính,0.8932,0.2736,correct,1
+057,Ngành Công nghệ IoT là gì?,"Ngành Công nghệ Internet vạn vật (IoT):
+• Các lĩnh vực chuyên sâu:
+  - Kết nối thiết bị thông minh
+  - Cảm biến và thu thập dữ liệu
+  - Phân tích dữ liệu lớn
+• Kiến thức và kỹ năng:
+  - Thiết kế hệ thống IoT
+  - Lập trình nhúng
+  - Xử lý dữ liệu thời gian thực
+  - Bảo mật IoT
+• Cơ hội việc làm:
+  - Kỹ sư IoT
+  - Chuyên gia phân tích dữ liệu
+  - Kỹ sư phát triển hệ thống
+  - Chuyên gia tích hợp hệ thống",Ngành Công nghệ Internet vạn vật (IoT): - Kết nối thiết bị thông minh - Cảm biến và thu thập dữ liệu - Phân tích dữ liệu lớn - Thiết kế hệ thống IoT - Lập trình nhúng - Xử lý dữ liệu thời gian thực - Bảo mật IoT - Kỹ sư IoT - Chuyên gia phân tích dữ liệu - Kỹ sư phát triển hệ thống - Chuyên gia tích hợp hệ thống,0.9290,0.2742,correct,1
+058,Ngành CNTT chất lượng cao có gì đặc biệt?,"Ngành Công nghệ thông tin – Chất lượng cao:
+• Các chuyên ngành:
+  - Công nghệ phần mềm
+  - Trí tuệ nhân tạo
+• Đặc điểm chương trình:
+  - Đào tạo theo chuẩn quốc tế
+  - Giảng dạy bằng tiếng Anh
+  - Thực tập tại doanh nghiệp lớn
+• Kiến thức và kỹ năng:
+  - Phát triển phần mềm nâng cao
+  - Machine Learning và AI
+  - Big Data và Cloud Computing
+• Cơ hội việc làm:
+  - Kỹ sư phần mềm cao cấp
+  - Chuyên gia AI/ML
+  - Kiến trúc sư phần mềm
+  - Quản lý dự án công nghệ",Ngành Công nghệ thông tin – Chất lượng cao: - Công nghệ phần mềm - Trí tuệ nhân tạo - Đào tạo theo chuẩn quốc tế - Giảng dạy bằng tiếng Anh - Thực tập tại doanh nghiệp lớn - Phát triển phần mềm nâng cao - Machine Learning và AI - Big Data và Cloud Computing - Kỹ sư phần mềm cao cấp - Chuyên gia AI/ML - Kiến trúc sư phần mềm - Quản lý dự án công nghệ,0.9263,0.3210,correct,1
+059,PTIT có những loại học bổng nào?,"Danh sách các loại học bổng:
+• Học bổng khuyến khích học tập:
+  - Loại xuất sắc: 120% học phí
+  - Loại giỏi: 100% học phí
+  - Loại khá: 80% học phí
+• Học bổng tài trợ doanh nghiệp:
+  - Viettel: 10-30 triệu/năm
+  - VNPT: 12-24 triệu/năm
+  - FPT: 15-45 triệu/năm
+• Học bổng đặc biệt:
+  - Học bổng vượt khó: 5-10 triệu/năm
+  - Học bổng nghiên cứu: 20-30 triệu/đề tài
+  - Học bổng trao đổi quốc tế: 100% chi phí
+• Học bổng khác:
+  - Học bổng khuyết tật
+  - Học bổng dân tộc thiểu số
+  - Học bổng con thương binh liệt sĩ",Danh sách các loại học bổng: - Loại xuất sắc: 120% học phí - Loại giỏi: 100% học phí - Loại khá: 80% học phí - Viettel: 10-30 triệu/năm - VNPT: 12-24 triệu/năm - FPT: 15-45 triệu/năm - Học bổng vượt khó: 5-10 triệu/năm - Học bổng nghiên cứu: 20-30 triệu/đề tài - Học bổng trao đổi quốc tế: 100% chi phí - Học bổng khuyết tật - Học bổng dân tộc thiểu số - Học bổng con thương binh liệt sĩ,0.9541,0.9479,correct,1
+060,Điều kiện nhận học bổng khuyến khích học tập là gì?,"Điều kiện nhận học bổng:
+• Học bổng đâù vào:
+  - Dành cho sinh viên có kết quả cao trong kỳ thi THPT quốc gia hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế dành cho học sinh THPT, đã trúng tuyển và đã nhập học tại Học viện Cơ sở theo quy định về tuyển sinh.
+• Học bổng khuyến khích:
+  - Điểm TB từ 3.2 trở lên
+  - Điểm rèn luyện từ 80
+  - Không nợ môn
+  - Tích lũy đủ số tín chỉ theo kế hoạch
+• Học bổng tài trợ:
+  - Điểm TB từ 3.0
+  - Hoàn cảnh khó khăn
+  - Tích cực hoạt động
+  - Được giới thiệu bởi khoa/trường
+• Học bổng vượt khó:
+  - Điểm TB từ 2.5
+  - Hoàn cảnh đặc biệt khó khăn
+  - Có xác nhận địa phương
+  - Tích cực tham gia hoạt động","Điều kiện nhận học bổng: - Dành cho sinh viên có kết quả cao trong kỳ thi THPT quốc gia hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế dành cho học sinh THPT, đã trúng tuyển và đã nhập học tại Học viện Cơ sở theo quy định về tuyển sinh. - Điểm TB từ 3. 2 trở lên - Điểm rèn luyện từ 80 - Không nợ môn - Tích lũy đủ số tín chỉ theo kế hoạch - Điểm TB từ 3. 0 - Hoàn cảnh khó khăn - Tích cực hoạt động - Được giới thiệu bởi khoa/trường - Điểm TB từ 2. 5 - Hoàn cảnh đặc biệt khó khăn - Có xác nhận địa phương - Tích cực tham gia hoạt động",0.9464,0.9445,correct,1
+061,Học bổng khuyến khích có giá trị bao nhiêu?,"Giá trị các loại học bổng:
+• Học bổng khuyến khích:
+  - Xuất sắc: 8-10 triệu/kỳ (120% học phí)
+  - Giỏi: 6-8 triệu/kỳ (100% học phí)
+  - Khá: 4-6 triệu/kỳ (80% học phí)
+• Học bổng doanh nghiệp:
+  - Viettel: 30-50 triệu/năm
+  - VNPT: 24-36 triệu/năm
+  - FPT: 45 triệu/năm
+• Học bổng đặc biệt:
+  - Trao đổi quốc tế: 100% chi phí
+  - Nghiên cứu: 20-30 triệu/đề tài
+  - Vượt khó: 5-10 triệu/năm
+• Điều kiện duy trì:
+  - Duy trì kết quả học tập
+  - Tham gia hoạt động theo yêu cầu
+  - Báo cáo định kỳ với nhà tài trợ",Giá trị các loại học bổng: - Xuất sắc: 8-10 triệu/kỳ (120% học phí) - Giỏi: 6-8 triệu/kỳ (100% học phí) - Khá: 4-6 triệu/kỳ (80% học phí) - Viettel: 30-50 triệu/năm - VNPT: 24-36 triệu/năm - FPT: 45 triệu/năm - Trao đổi quốc tế: 100% chi phí - Nghiên cứu: 20-30 triệu/đề tài - Vượt khó: 5-10 triệu/năm - Duy trì kết quả học tập - Tham gia hoạt động theo yêu cầu - Báo cáo định kỳ với nhà tài trợ,0.9500,0.9444,correct,1
+062,Trường có hỗ trợ vay vốn sinh viên không?,"Học bổng và vay vốn:
+• Học bổng đầu vào:
+  - 50-100% học phí năm đầu
+  - Duy trì khi đạt loại giỏi
+• Học bổng khuyến khích:
+  - Tối đa 120% học phí/học kỳ
+  - Cần tích lũy đủ tín chỉ
+• Học bổng chính sách:
+  - 100% học phí cho đối tượng chính sách
+  - Hỗ trợ 700 triệu/năm
+• Học bổng tài trợ:
+  - 200 triệu cho sinh viên khó khăn
+  - Hỗ trợ tối đa 10 triệu/sinh viên
+• Vay vốn:
+  - Theo quy định Nhà nước
+  - Lãi suất ưu đãi
+  - Thủ tục đơn giản",Các khoản vay dành cho sinh viên: - Tối đa 2. 5 triệu/tháng - Lãi suất 0. 55%/tháng - Tối đa 20 triệu/kỳ - Lãi suất ưu đãi - Tối đa 50 triệu - Trả góp trong 5 năm,0.6857,0.6962,incorrect,0
+063,Điều kiện vay vốn sinh viên là gì?,"Điều kiện vay vốn:
+• Vay NHCSXH:
+  - Là sinh viên chính quy
+  - Hoàn cảnh khó khăn
+  - Có xác nhận địa phương
+• Vay tín chấp:
+  - Điểm TB từ 2.5
+  - Không nợ môn
+  - Có người bảo lãnh
+• Yêu cầu hồ sơ:
+  - Đơn xin vay vốn
+  - Giấy xác nhận SV
+  - Sổ hộ khẩu, CMND
+  - Giấy xác nhận khó khăn","Điều kiện vay vốn: - Là sinh viên chính quy - Hoàn cảnh khó khăn - Có xác nhận địa phương - Điểm TB từ 2. 5 - Không nợ môn - Có người bảo lãnh - Đơn xin vay vốn - Giấy xác nhận SV - Sổ hộ khẩu, CMND - Giấy xác nhận khó khăn",0.9484,0.9298,correct,1
+064,Thủ tục vay vốn sinh viên như thế nào?,"Thủ tục vay vốn:
+• Bước 1: Chuẩn bị hồ sơ
+  - Đơn vay vốn
+  - Giấy tờ tùy thân
+  - Xác nhận sinh viên
+• Bước 2: Nộp hồ sơ
+  - Tại địa phương
+  - Hoặc ngân hàng
+• Bước 3: Phê duyệt
+  - Thời gian: 7-10 ngày
+  - Thông báo qua SMS
+• Bước 4: Nhận tiền
+  - Tại quầy
+  - Hoặc chuyển khoản",Thủ tục vay vốn: • Bước 1: Chuẩn bị hồ sơ - Đơn vay vốn - Giấy tờ tùy thân - Xác nhận sinh viên • Bước 2: Nộp hồ sơ - Tại địa phương - Hoặc ngân hàng • Bước 3: Phê duyệt - Thời gian: 7-10 ngày - Thông báo qua SMS • Bước 4: Nhận tiền - Tại quầy - Hoặc chuyển khoản,1.0000,0.9768,correct,1
+065,Trường có những biểu mẫu nào?,"Danh sách biểu mẫu thường dùng cho sinh viên:
+• Đơn xin nghỉ học (nghỉ ốm, nghỉ việc riêng, bảo lưu)
+• Đơn xin xác nhận (xác nhận sinh viên, bảng điểm, thực tập)
+• Đơn học vụ (đăng ký tốt nghiệp, phúc khảo, hoãn thi)
+• Đơn hành chính (làm lại thẻ, đổi chỗ ở KTX, rút hồ sơ)
+• Đơn xin chuyển ngành, đơn xin miễn giảm học phí
+• Đơn xin cấp bảng điểm, đơn xác nhận hoàn thành chương trình
+Bạn có thể tải các biểu mẫu này tại website trường hoặc nhận trực tiếp tại phòng CTSV, phòng Đào tạo hoặc văn phòng khoa.","Danh sách biểu mẫu thường dùng cho sinh viên: • Đơn xin nghỉ học (nghỉ ốm, nghỉ việc riêng, bảo lưu) • Đơn xin xác nhận (xác nhận sinh viên, bảng điểm, thực tập) • Đơn học vụ (đăng ký tốt nghiệp, phúc khảo, hoãn thi) • Đơn hành chính (làm lại thẻ, đổi chỗ ở KTX, rút hồ sơ) • Đơn xin chuyển ngành, đơn xin miễn giảm học phí • Đơn xin cấp bảng điểm, đơn xác nhận hoàn thành chương trình Bạn có thể tải các biểu mẫu này tại website trường hoặc nhận trực tiếp tại phòng CTSV, phòng Đào tạo hoặc văn phòng khoa.",1.0000,0.5155,correct,1
+066,Lấy biểu mẫu ở đâu?,"Địa điểm lấy biểu mẫu:
+• Trực tuyến:
+  - Website: ptithcm.edu.vn/bieu-mau
+  - Portal sinh viên
+  - Email từ phòng ban
+• Trực tiếp:
+  - Phòng CTSV (A1-101)
+  - Phòng Đào tạo (A2-102)
+  - Văn phòng khoa
+• Thời gian:
+  - Giờ hành chính
+  - Trực tuyến 24/7",Địa điểm lấy biểu mẫu: - Website: ptithcm. edu. vn/bieu-mau - Portal sinh viên - Email từ phòng ban - Phòng CTSV (A1-101) - Phòng Đào tạo (A2-102) - Văn phòng khoa - Giờ hành chính - Trực tuyến 24/7,0.9511,0.9459,correct,1
+067,Cách điền biểu mẫu như thế nào?,"Hướng dẫn điền biểu mẫu:
+• Thông tin cơ bản:
+  - Họ tên đầy đủ
+  - MSSV
+  - Lớp, khoa
+  - Số điện thoại
+• Nội dung:
+  - Viết rõ ràng, ngắn gọn
+  - Nêu lý do chính đáng
+  - Kèm minh chứng
+• Xác nhận:
+  - Chữ ký sinh viên
+  - Xác nhận lớp trưởng
+  - Phê duyệt CVHT
+• Nộp đơn:
+  - Đúng phòng ban
+  - Đúng thời hạn
+  - Giữ biên nhận","Hướng dẫn điền biểu mẫu: - Họ tên đầy đủ - Lớp, khoa - Số điện thoại - Viết rõ ràng, ngắn gọn - Nêu lý do chính đáng - Kèm minh chứng - Chữ ký sinh viên - Xác nhận lớp trưởng - Phê duyệt CVHT - Đúng phòng ban - Đúng thời hạn - Giữ biên nhận",0.9443,0.4888,correct,1
+068,PTIT có những câu lạc bộ nào?,"Câu lạc bộ tại PTIT:
+• Văn hóa Nghệ thuật:
+  - Đội Văn nghệ
+  - CLB Guitar (PGC)
+• Thể dục Thể thao:
+  - CLB Bóng chuyền
+  - CLB Bóng rổ
+  - CLB Cờ
+• Học thuật:
+  - CLB Lập trình (ITMC)
+  - CLB Điện tử (E-Club)
+  - CLB Tiếng Anh
+  - CLB An toàn thông tin
+• Công tác xã hội:
+  - Đội Sinh viên tình nguyện
+  - CLB Kết nối
+• Kỹ năng mềm:
+  - CLB 37 độ Sinh viên
+  - CLB Truyền thông (CMC)
+  - CLB Kỹ năng (BMA)",Câu lạc bộ tại PTIT: - Đội Văn nghệ - CLB Guitar (PGC) - CLB Bóng chuyền - CLB Bóng rổ - CLB Cờ - CLB Lập trình (ITMC) - CLB Điện tử (E-Club) - CLB Tiếng Anh - CLB An toàn thông tin - Đội Sinh viên tình nguyện - CLB Kết nối - CLB 37 độ Sinh viên - CLB Truyền thông (CMC) - CLB Kỹ năng (BMA),0.9355,0.9273,correct,1
+069,CLB Lập trình sinh hoạt ở đâu?,"Địa điểm sinh hoạt các CLB:
+• Văn nghệ: Sảnh Hội trường A
+• Guitar: Phòng Tin học ngoại ngữ
+• Bóng chuyền: Sân bóng chuyền Học viện
+• Bóng rổ: Sân TT TDTT Thủ Đức
+• ITMC: Phòng 2E01
+• E-Club: Phòng thực hành 2D06
+• Tình nguyện: Phòng I06
+• CLB Kết nối: Sảnh Hội trường A
+• CLB 37 độ: Phòng I06",Địa điểm sinh hoạt các CLB: • Văn nghệ: Sảnh Hội trường A • Guitar: Phòng Tin học ngoại ngữ • Bóng chuyền: Sân bóng chuyền Học viện • Bóng rổ: Sân TT TDTT Thủ Đức • ITMC: Phòng 2E01 • E-Club: Phòng thực hành 2D06 • Tình nguyện: Phòng I06 • CLB Kết nối: Sảnh Hội trường A • CLB 37 độ: Phòng I06,1.0000,0.9975,correct,1
+070,CLB Văn nghệ có những hoạt động gì?,"CLB Văn hóa Nghệ thuật:
+• CLB Guitar:
+  - Học đàn miễn phí
+  - Biểu diễn văn nghệ
+  - Show thường niên
+• Đội Văn nghệ:
+  - Ca hát, nhảy múa
+  - Tổ chức sự kiện
+  - Giao lưu văn nghệ
+• CLB Nghệ thuật:
+  - Vẽ, nhiếp ảnh
+  - Làm phim
+  - Triển lãm nghệ thuật","Hoạt động các CLB: - Tập luyện thường xuyên - Thực hiện MV - Tổ chức sự kiện văn nghệ - Dạy nhạc miễn phí - Tập luyện định kỳ - Tham gia giải đấu - Tổ chức giải nội bộ - Dạy lập trình căn bản - Workshop kỹ thuật - Cuộc thi học thuật - Đảm bảo an ninh KTX - Hỗ trợ sự kiện - Hoạt động thiện nguyện - Đào tạo MC - Thiết kế, dựng video - Hỗ trợ truyền thông",0.7213,0.2879,correct,1
+071,Câu lạc bộ thể dục ở trương hoạt động ra sao?,"CLB Thể dục Thể thao:
+• CLB Bóng đá:
+  - Tập luyện: T3, T5, T7
+  - Giải nội bộ
+  - Giao hữu liên trường
+• CLB Bóng chuyền:
+  - Tập luyện: T2, T4, T6
+  - Đội tuyển nam/nữ
+  - Giải đấu thường niên
+• CLB Cầu lông:
+  - Tập luyện hàng ngày
+  - Huấn luyện miễn phí
+  - Giải phong trào","CLB Thể dục Thể thao: - Tập luyện: T3, T5, T7 - Giải nội bộ - Giao hữu liên trường - Tập luyện: T2, T4, T6 - Đội tuyển nam/nữ - Giải đấu thường niên - Tập luyện hàng ngày - Huấn luyện miễn phí - Giải phong trào",0.9543,0.9476,correct,1
+072,CLB Học thuật làm gì?,"CLB Văn hóa Nghệ thuật:
+• CLB Guitar:
+  - Học đàn miễn phí
+  - Biểu diễn văn nghệ
+  - Show thường niên
+• Đội Văn nghệ:
+  - Ca hát, nhảy múa
+  - Tổ chức sự kiện
+  - Giao lưu văn nghệ
+• CLB Nghệ thuật:
+  - Vẽ, nhiếp ảnh
+  - Làm phim
+  - Triển lãm nghệ thuật","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.3608,0.2879,incorrect,0
+073,CLB Văn hóa Nghệ thuật có gì?,"CLB Văn hóa Nghệ thuật:
+• CLB Guitar:
+  - Học đàn miễn phí
+  - Biểu diễn văn nghệ
+  - Show thường niên
+• Đội Văn nghệ:
+  - Ca hát, nhảy múa
+  - Tổ chức sự kiện
+  - Giao lưu văn nghệ
+• CLB Nghệ thuật:
+  - Vẽ, nhiếp ảnh
+  - Làm phim
+  - Triển lãm nghệ thuật","CLB Văn hóa Nghệ thuật: - Học đàn miễn phí - Biểu diễn văn nghệ - Show thường niên - Ca hát, nhảy múa - Tổ chức sự kiện - Giao lưu văn nghệ - Vẽ, nhiếp ảnh - Làm phim - Triển lãm nghệ thuật",0.9190,0.2879,correct,1
+074,Xin chào!,"Chào buổi chiều! 👋
+Tôi là trợ lý ảo PTIT, tôi có thể giúp bạn:
+• Thông tin về trường PTIT
+• Chương trình đào tạo
+• Quy chế, quy định học tập
+• Học bổng, vay vốn
+• Hoạt động sinh viên
+• Và nhiều thông tin khác! Hãy cho tôi biết bạn cần hỗ trợ gì nhé!","Chào buổi sáng! 👋 • Thông tin về trường PTIT • Chương trình đào tạo • Quy chế, quy định học tập • Học bổng, vay vốn • Hoạt động sinh viên • Và nhiều thông tin khác! Hãy cho tôi biết bạn cần hỗ trợ gì nhé!",0.8898,0.2657,correct,1
+075,Tạm biệt!,"Tạm biệt bạn! 👋
+Rất vui được hỗ trợ bạn. Nếu cần thêm thông tin, hãy quay lại chat với tôi nhé!
+Chúc bạn học tập tốt! 😊","Tạm biệt bạn! 👋 Rất vui được hỗ trợ bạn. Nếu cần thêm thông tin, hãy quay lại chat với tôi nhé! Chúc bạn học tập tốt! 😊",1.0000,0.1524,correct,1
+076,Tôi không hiểu bạn nói gì,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊",0.9860,0.2602,correct,1
+077,Đoàn thanh niên của trường có gì?,"Hoạt động Đoàn Thanh niên:
+• Tổ chức:
+  - BCH Đoàn trường
+  - Đoàn khoa
+  - Chi đoàn lớp
+• Hoạt động chính:
+  - Tình nguyện xã hội
+  - Văn nghệ, thể thao
+  - Học thuật, nghiên cứu
+• Quyền lợi:
+  - Rèn luyện kỹ năng
+  - Cộng điểm rèn luyện
+  - Ưu tiên học bổng
+• Nghĩa vụ:
+  - Đóng đoàn phí
+  - Tham gia sinh hoạt
+  - Thực hiện nhiệm vụ","Hoạt động Đoàn Thanh niên: - BCH Đoàn trường - Đoàn khoa - Chi đoàn lớp - Tình nguyện xã hội - Văn nghệ, thể thao - Học thuật, nghiên cứu - Rèn luyện kỹ năng - Cộng điểm rèn luyện - Ưu tiên học bổng - Đóng đoàn phí - Tham gia sinh hoạt - Thực hiện nhiệm vụ",0.9277,0.3741,correct,1
+078,Địa chỉ trường ở đâu?,"Địa chỉ các cơ sở PTIT:
+• Cơ sở chính:
+  - 97 Man Thiện, P.Hiệp Phú, TP.Thủ Đức
+  - ĐT: (028) 3897 2222
+• Ký túc xá:
+  - KTX khu A: 97 Man Thiện
+  - KTX khu B: Đông Hòa, Dĩ An
+• Phòng ban:
+  - Đào tạo: A2-101
+  - CTSV: A1-101
+  - Tài chính: A1-102
+• Các khoa:
+  - CNTT: A3-201
+  - QTKD: A2-301
+  - Viễn thông: A3-401","Địa chỉ các cơ sở PTIT: - 97 Man Thiện, P. Hiệp Phú, TP. Thủ Đức - KTX khu A: 97 Man Thiện - KTX khu B: Đông Hòa, Dĩ An - Đào tạo: A2-101 - Tài chính: A1-102 - Viễn thông: A3-401",0.9184,0.9104,correct,1
+079,Facebook của đoàn trường là gì?,"Kênh mạng xã hội chính thức:
+• Facebook:
+  - Fanpage: PTIT.HCM
+  - Group: SV PTIT HCM
+• Website:
+  - Portal: portal.ptit.edu.vn
+  - Thư viện: lib.ptit.edu.vn
+• Youtube:
+  - Kênh PTIT Media
+  - Kênh Đoàn-Hội
+• Zalo:
+  - OA: PTIT.HCM
+  - Group: Sinh viên PTIT
+• Email:
+  - contact@ptit.edu.vn
+  - support@ptit.edu.vn",Kênh mạng xã hội chính thức: - Fanpage: PTIT. HCM - Group: SV PTIT HCM - Portal: portal. ptit. edu. vn - Thư viện: lib. ptit. edu. vn - Kênh PTIT Media - Kênh Đoàn-Hội - Group: Sinh viên PTIT - contact@ptit. edu. vn - support@ptit. edu. vn,0.9495,0.2788,correct,1
+080,Những kỹ năng nào cần có cho sinh viên?,"Các khóa học kỹ năng:
+• Kỹ năng mềm:
+  - Giao tiếp
+  - Thuyết trình
+  - Làm việc nhóm
+• Kỹ năng học tập:
+  - Quản lý thời gian
+  - Ghi chép hiệu quả
+  - Tư duy phản biện
+• Kỹ năng nghề nghiệp:
+  - Viết CV
+  - Phỏng vấn
+  - Khởi nghiệp
+• Chứng chỉ:
+  - IELTS
+  - Tin học
+  - Kỹ năng mềm",Các khóa học kỹ năng: - Giao tiếp - Thuyết trình - Làm việc nhóm - Quản lý thời gian - Ghi chép hiệu quả - Tư duy phản biện - Viết CV - Phỏng vấn - Khởi nghiệp - Tin học - Kỹ năng mềm,0.9511,0.3609,correct,1
+081,Phương pháp POWER là gì?,"Chi tiết phương pháp POWER:
+• P - Prepare (Chuẩn bị):
+  - Lập kế hoạch học tập
+  - Chuẩn bị tài liệu
+  - Đọc trước bài học
+• O - Organize (Tổ chức):
+  - Sắp xếp thời gian
+  - Phân loại tài liệu
+  - Tạo môi trường học
+• W - Work (Làm việc):
+  - Tập trung trong lớp
+  - Ghi chép đầy đủ
+  - Thực hành nhiều
+• E - Evaluate (Đánh giá):
+  - Tự kiểm tra
+  - Làm bài tập
+  - Ôn tập định kỳ
+• R - Rethink (Suy nghĩ lại):
+  - Điều chỉnh phương pháp
+  - Học hỏi kinh nghiệm
+  - Cải thiện liên tục",Chi tiết phương pháp POWER: - Lập kế hoạch học tập - Chuẩn bị tài liệu - Đọc trước bài học - Sắp xếp thời gian - Phân loại tài liệu - Tạo môi trường học - Tập trung trong lớp - Ghi chép đầy đủ - Thực hành nhiều - Tự kiểm tra - Làm bài tập - Ôn tập định kỳ - Điều chỉnh phương pháp - Học hỏi kinh nghiệm - Cải thiện liên tục,0.9203,0.3228,correct,1
+082,Làm sao để lập kế hoạch học tập?,"Lập kế hoạch học tập:
+• Ngắn hạn (tuần):
+  - Thời khóa biểu
+  - Deadline bài tập
+  - Lịch ôn tập
+• Trung hạn (học kỳ):
+  - Đăng ký môn học
+  - Lịch thi giữa kỳ
+  - Dự án nhóm
+• Dài hạn (năm học):
+  - Mục tiêu học tập
+  - Chứng chỉ cần đạt
+  - Hoạt động ngoại khóa
+• Lưu ý:
+  - Cân đối thời gian
+  - Ưu tiên deadline
+  - Dự phòng rủi ro",Lập kế hoạch học tập: - Thời khóa biểu - Deadline bài tập - Lịch ôn tập - Đăng ký môn học - Lịch thi giữa kỳ - Dự án nhóm - Mục tiêu học tập - Chứng chỉ cần đạt - Hoạt động ngoại khóa - Cân đối thời gian - Ưu tiên deadline - Dự phòng rủi ro,0.9601,0.3706,correct,1
+083,Học viện có bao nhiêu đoàn viên và chi đoàn?,"Thông tin về Liên chi đoàn PTIT:
+• Cơ cấu tổ chức: Trực thuộc Đoàn Học viện Công nghệ Bưu chính Viễn thông
+• Các Liên chi đoàn theo khoa:
+- LCD Khoa Công nghệ Thông tin
+- LCD Khoa Viễn thông 
+- LCD Khoa Điện tử
+- LCD Khoa Quản trị Kinh doanh
+- LCD Công nghệ Đa phương tiện
+- LCD An toàn Thông tin
+- LCD Kế toán
+- LCD Marketing
+• Chức năng: Tổ chức hoạt động đoàn, phát triển đoàn viên, giáo dục lý tưởng
+• Liên hệ: 
+- Email: doanthanhnien@ptithcm.edu.vn
+- Fanpage: facebook.com/doanthanhnien.ptithcm
+- Địa chỉ: Số 97 Đường Man Thiện, Phường Hiệp Phú, TP. Thủ Đức
+Sinh viên có thể liên hệ LCD của khoa mình để tham gia hoạt động đoàn.","Thông tin về Đoàn Thanh niên PTIT: • Tổ chức: Hơn 3. 500 đoàn viên, 65 chi đoàn và 8 liên chi đoàn • Cơ cấu: Trực thuộc Đoàn Học viện Công nghệ Bưu chính Viễn thông • Các Liên chi đoàn theo khoa: CNTT, Viễn thông, Điện tử, Quản trị Kinh doanh, Công nghệ Đa phương tiện, An toàn thông tin, Kế toán, Marketing • Chức năng: Tổ chức hoạt động đoàn, phát triển đoàn viên • Liên hệ: doanthanhnien@ptithcm. edu. vn",0.8187,0.8216,incorrect,0
+084,"Có bao nhiêu CLB, đội, nhóm chính thức?","Câu lạc bộ tại PTIT:
+• Văn hóa Nghệ thuật:
+  - Đội Văn nghệ
+  - CLB Guitar (PGC)
+• Thể dục Thể thao:
+  - CLB Bóng chuyền
+  - CLB Bóng rổ
+  - CLB Cờ
+• Học thuật:
+  - CLB Lập trình (ITMC)
+  - CLB Điện tử (E-Club)
+  - CLB Tiếng Anh
+  - CLB An toàn thông tin
+• Công tác xã hội:
+  - Đội Sinh viên tình nguyện
+  - CLB Kết nối
+• Kỹ năng mềm:
+  - CLB 37 độ Sinh viên
+  - CLB Truyền thông (CMC)
+  - CLB Kỹ năng (BMA)","Câu lạc bộ tại PTIT: • Tổng cộng: 14 CLB – đội – nhóm chính thức • Văn hóa Nghệ thuật: Đội Văn nghệ, CLB Guitar (PGC) • Thể dục Thể thao: CLB Bóng chuyền, CLB Bóng rổ, CLB Cờ • Học thuật: CLB Lập trình (ITMC), CLB Điện tử (E-Club), CLB Tiếng Anh, CLB An toàn thông tin • Công tác xã hội: Đội Sinh viên tình nguyện, CLB Kết nối • Kỹ năng mềm: CLB 37 độ Sinh viên, CLB Truyền thông (CMC), CLB Kỹ năng (BMA)",0.9321,0.9360,incorrect,0
+085,CLB hoạt động ở những mảng nào?,"Hoạt động các CLB:
+• Văn nghệ & Guitar:
+  - Tập luyện thường xuyên
+  - Thực hiện MV
+  - Tổ chức sự kiện văn nghệ
+  - Dạy nhạc miễn phí
+• Thể thao:
+  - Tập luyện định kỳ
+  - Tham gia giải đấu
+  - Tổ chức giải nội bộ
+• Học thuật:
+  - Dạy lập trình căn bản
+  - Workshop kỹ thuật
+  - Cuộc thi học thuật
+• Tình nguyện & Kết nối:
+  - Đảm bảo an ninh KTX
+  - Hỗ trợ sự kiện
+  - Hoạt động thiện nguyện
+• Truyền thông:
+  - Đào tạo MC
+  - Thiết kế, dựng video
+  - Hỗ trợ truyền thông","Hoạt động các CLB: - Tập luyện thường xuyên - Thực hiện MV - Tổ chức sự kiện văn nghệ - Dạy nhạc miễn phí - Tập luyện định kỳ - Tham gia giải đấu - Tổ chức giải nội bộ - Dạy lập trình căn bản - Workshop kỹ thuật - Cuộc thi học thuật - Đảm bảo an ninh KTX - Hỗ trợ sự kiện - Hoạt động thiện nguyện - Đào tạo MC - Thiết kế, dựng video - Hỗ trợ truyền thông",0.8992,0.2865,correct,1
+086,Đoàn Thanh niên có văn phòng ở đâu?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Hoạt động Đoàn Thanh niên: • Văn phòng Đoàn: số 97 Man Thiện, P. Hiệp Phú, TP. Thủ Đức • Liên hệ: doanthanhnien@ptithcm. edu. vn",0.4258,0.4119,incorrect,0
+087,Thông tin liên hệ Đoàn Thanh niên là gì?,"Hoạt động Đoàn Thanh niên:
+• Tổ chức:
+  - BCH Đoàn trường
+  - Đoàn khoa
+  - Chi đoàn lớp
+• Hoạt động chính:
+  - Tình nguyện xã hội
+  - Văn nghệ, thể thao
+  - Học thuật, nghiên cứu
+• Quyền lợi:
+  - Rèn luyện kỹ năng
+  - Cộng điểm rèn luyện
+  - Ưu tiên học bổng
+• Nghĩa vụ:
+  - Đóng đoàn phí
+  - Tham gia sinh hoạt
+  - Thực hiện nhiệm vụ","Thông tin liên hệ Đoàn Thanh niên: • Email: doanthanhnien@ptithcm. edu. vn • Fanpage: facebook. com/doanthanhnien. ptithcm • Địa chỉ: Số 97 Đường Man Thiện, Phường Hiệp Phú, TP. Thủ Đức",0.5695,0.5604,incorrect,0
+088,Đoàn có các liên chi đoàn nào?,"Thông tin về Liên chi đoàn PTIT:
+• Cơ cấu tổ chức: Trực thuộc Đoàn Học viện Công nghệ Bưu chính Viễn thông
+• Các Liên chi đoàn theo khoa:
+- LCD Khoa Công nghệ Thông tin
+- LCD Khoa Viễn thông 
+- LCD Khoa Điện tử
+- LCD Khoa Quản trị Kinh doanh
+- LCD Công nghệ Đa phương tiện
+- LCD An toàn Thông tin
+- LCD Kế toán
+- LCD Marketing
+• Chức năng: Tổ chức hoạt động đoàn, phát triển đoàn viên, giáo dục lý tưởng
+• Liên hệ: 
+- Email: doanthanhnien@ptithcm.edu.vn
+- Fanpage: facebook.com/doanthanhnien.ptithcm
+- Địa chỉ: Số 97 Đường Man Thiện, Phường Hiệp Phú, TP. Thủ Đức
+Sinh viên có thể liên hệ LCD của khoa mình để tham gia hoạt động đoàn.","Các Liên chi đoàn PTIT: • Cơ cấu tổ chức: Trực thuộc Đoàn Học viện Công nghệ Bưu chính Viễn thông • Danh sách LCD: CNTT, Viễn thông, Điện tử, Quản trị Kinh doanh, Công nghệ Đa phương tiện, An toàn thông tin, Kế toán, Marketing • Chức năng: Tổ chức hoạt động đoàn, phát triển đoàn viên • Sinh viên có thể liên hệ LCD của khoa mình để tham gia hoạt động đoàn",0.9091,0.3264,correct,1
+089,CLB Văn nghệ gồm những gì?,"CLB Văn hóa Nghệ thuật:
+• CLB Guitar:
+  - Học đàn miễn phí
+  - Biểu diễn văn nghệ
+  - Show thường niên
+• Đội Văn nghệ:
+  - Ca hát, nhảy múa
+  - Tổ chức sự kiện
+  - Giao lưu văn nghệ
+• CLB Nghệ thuật:
+  - Vẽ, nhiếp ảnh
+  - Làm phim
+  - Triển lãm nghệ thuật","CLB Văn hóa Nghệ thuật: • Đội Văn nghệ: Ca hát, nhảy múa, tổ chức sự kiện, giao lưu văn nghệ • CLB Guitar (PGC): Học đàn miễn phí, biểu diễn văn nghệ, show thường niên • CLB Nghệ thuật: Vẽ, nhiếp ảnh, làm phim",0.9490,0.2879,correct,1
+090,CLB Thể thao gồm những môn nào?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","CLB Thể dục Thể thao: • CLB Bóng chuyền: Tập luyện T2, T4, T6, đội tuyển nam/nữ, giải đấu thường niên • CLB Bóng rổ: Tập luyện định kỳ, tham gia giải đấu, tổ chức giải nội bộ • CLB Cờ: Huấn luyện miễn phí, giải phong trào • CLB Cầu lông: Tập luyện hàng ngày",0.3475,0.3320,incorrect,0
+091,CLB Học thuật gồm những gì?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊",Câu lạc bộ tại PTIT: - Đội Văn nghệ - CLB Guitar (PGC) - CLB Bóng chuyền - CLB Bóng rổ - CLB Cờ - CLB Lập trình (ITMC) - CLB Điện tử (E-Club) - CLB Tiếng Anh - CLB An toàn thông tin - Đội Sinh viên tình nguyện - CLB Kết nối - CLB 37 độ Sinh viên - CLB Truyền thông (CMC) - CLB Kỹ năng (BMA),0.3712,0.3692,incorrect,0
+092,CLB Kỹ năng mềm có gì đặc biệt?,"Hoạt động các CLB:
+• Văn nghệ & Guitar:
+  - Tập luyện thường xuyên
+  - Thực hiện MV
+  - Tổ chức sự kiện văn nghệ
+  - Dạy nhạc miễn phí
+• Thể thao:
+  - Tập luyện định kỳ
+  - Tham gia giải đấu
+  - Tổ chức giải nội bộ
+• Học thuật:
+  - Dạy lập trình căn bản
+  - Workshop kỹ thuật
+  - Cuộc thi học thuật
+• Tình nguyện & Kết nối:
+  - Đảm bảo an ninh KTX
+  - Hỗ trợ sự kiện
+  - Hoạt động thiện nguyện
+• Truyền thông:
+  - Đào tạo MC
+  - Thiết kế, dựng video
+  - Hỗ trợ truyền thông","CLB Kỹ năng mềm đặc biệt: • CLB 37 độ Sinh viên: Phát triển kỹ năng cá nhân • CLB Truyền thông (CMC): Đào tạo MC, thiết kế, dựng video, hỗ trợ truyền thông • CLB Kỹ năng (BMA): Rèn luyện kỹ năng mềm Thuộc mảng kỹ năng mềm trong hệ thống các CLB tại PTIT",0.6816,0.6824,incorrect,0
+093,CLB Sinh viên tình nguyện làm gì?,"Hoạt động các CLB:
+• Văn nghệ & Guitar:
+  - Tập luyện thường xuyên
+  - Thực hiện MV
+  - Tổ chức sự kiện văn nghệ
+  - Dạy nhạc miễn phí
+• Thể thao:
+  - Tập luyện định kỳ
+  - Tham gia giải đấu
+  - Tổ chức giải nội bộ
+• Học thuật:
+  - Dạy lập trình căn bản
+  - Workshop kỹ thuật
+  - Cuộc thi học thuật
+• Tình nguyện & Kết nối:
+  - Đảm bảo an ninh KTX
+  - Hỗ trợ sự kiện
+  - Hoạt động thiện nguyện
+• Truyền thông:
+  - Đào tạo MC
+  - Thiết kế, dựng video
+  - Hỗ trợ truyền thông","CLB Sinh viên tình nguyện: • Hoạt động chính: Đảm bảo an ninh KTX, hỗ trợ sự kiện, hoạt động thiện nguyện • Thuộc mảng Công tác xã hội • Tham gia tập luyện định kỳ và tổ chức các hoạt động tình nguyện ngoài Học viện",0.7425,0.2865,correct,1
+094,CLB Kết nối thường tổ chức hoạt động ở đâu?,"Hoạt động các CLB:
+• Văn nghệ & Guitar:
+  - Tập luyện thường xuyên
+  - Thực hiện MV
+  - Tổ chức sự kiện văn nghệ
+  - Dạy nhạc miễn phí
+• Thể thao:
+  - Tập luyện định kỳ
+  - Tham gia giải đấu
+  - Tổ chức giải nội bộ
+• Học thuật:
+  - Dạy lập trình căn bản
+  - Workshop kỹ thuật
+  - Cuộc thi học thuật
+• Tình nguyện & Kết nối:
+  - Đảm bảo an ninh KTX
+  - Hỗ trợ sự kiện
+  - Hoạt động thiện nguyện
+• Truyền thông:
+  - Đào tạo MC
+  - Thiết kế, dựng video
+  - Hỗ trợ truyền thông","CLB Kết nối: • Địa điểm hoạt động: Sảnh hội trường A và các chương trình thiện nguyện ngoài Học viện • Hoạt động: Đảm bảo an ninh KTX, hỗ trợ sự kiện, hoạt động thiện nguyện • Thuộc mảng Công tác xã hội cùng với Đội Sinh viên tình nguyện • Tổ chức các hoạt động kết nối sinh viên",0.7550,0.2865,correct,1
+095,Phương pháp học POWER là gì?,"Chi tiết phương pháp POWER:
+• P - Prepare (Chuẩn bị):
+  - Lập kế hoạch học tập
+  - Chuẩn bị tài liệu
+  - Đọc trước bài học
+• O - Organize (Tổ chức):
+  - Sắp xếp thời gian
+  - Phân loại tài liệu
+  - Tạo môi trường học
+• W - Work (Làm việc):
+  - Tập trung trong lớp
+  - Ghi chép đầy đủ
+  - Thực hành nhiều
+• E - Evaluate (Đánh giá):
+  - Tự kiểm tra
+  - Làm bài tập
+  - Ôn tập định kỳ
+• R - Rethink (Suy nghĩ lại):
+  - Điều chỉnh phương pháp
+  - Học hỏi kinh nghiệm
+  - Cải thiện liên tục","Chi tiết phương pháp POWER: • P - Prepare (Chuẩn bị): Lập kế hoạch học tập, chuẩn bị tài liệu, đọc trước bài học • O - Organize (Tổ chức): Sắp xếp thời gian, phân loại tài liệu, tạo môi trường học • W - Work (Làm việc): Tập trung trong lớp, ghi chép đầy đủ, thực hành nhiều • E - Evaluate (Đánh giá): Tự kiểm tra, làm bài tập, ôn tập định kỳ • R - Rethink (Suy nghĩ lại): Điều chỉnh phương pháp, học hỏi kinh nghiệm, cải thiện liên tục",0.9713,0.3228,correct,1
+096,Nghĩa vụ của ban cán sự lớp là gì?,"Nhiệm vụ của Ban cán sự lớp:
+• Tổ chức thực hiện nhiệm vụ học tập, rèn luyện theo kế hoạch
+• Đôn đốc sinh viên chấp hành nội quy, quy chế
+• Xây dựng nếp sống văn minh, tự giác
+• Đại diện lớp liên hệ với các đơn vị trong Học viện
+• Phối hợp với Chi đoàn tổ chức hoạt động
+• Họp định kỳ với Phòng CTSV
+• Tham gia đầy đủ các buổi họp của Nhà trường","Nhiệm vụ của Ban cán sự lớp: • Tổ chức thực hiện nhiệm vụ học tập, rèn luyện theo kế hoạch • Đôn đốc sinh viên chấp hành nội quy, quy chế, xây dựng nếp sống văn minh, tự giác • Đại diện lớp liên hệ với các đơn vị trong Học viện để giải quyết quyền lợi sinh viên • Phối hợp với Chi đoàn tổ chức hoạt động • Họp định kỳ với Phòng CTSV để nắm bắt thông tin • Tham gia đầy đủ các buổi họp của Nhà trường",0.9748,0.3266,correct,1
+097,Sinh viên có được phép ăn uống trong giảng đường không?,"Nội quy lớp học:
+• Trang phục: Gọn gàng, lịch sự
+• Giờ giấc: Ra vào đúng giờ
+• Trật tự: Giữ trật tự, không gây ồn
+• Thiết bị: Không tự ý di chuyển/điều chỉnh
+• Nghiêm cấm:
+  - Xúc phạm người khác
+  - Gian lận học tập/thi cử
+  - Mang chất cấm
+  - Gây bẩn, gây rối
+  - Đánh bạc, ma túy, rượu bia
+  - Dùng điện thoại/ăn quà vặt trong giờ học
+• Vi phạm: Bị kỷ luật và bồi thường vật chất","Nội quy lớp học: • Trang phục: Gọn gàng, lịch sự • Giờ giấc: Ra vào đúng giờ, giữ trật tự • Nghiêm cấm: Xúc phạm người khác, gian lận học tập/thi cử, ăn quà vặt và hút thuốc lá trong giảng đường • Sinh viên phải chú ý nghe giảng, thực hiện yêu cầu giáo viên • Vi phạm: Bị kỷ luật theo quy định",0.9098,0.3961,correct,1
+098,Những hành vi nào bị nghiêm cấm trong giảng đường?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Nội quy lớp học nghiêm cấm: Xúc phạm người khác Gian lận học tập/thi cử Mang chất cấm (cháy nổ, độc hại, vũ khí) Gây bẩn, gây rối Đánh bạc, ma túy, rượu bia Dùng điện thoại/ăn quà vặt trong giờ học • Vi phạm: Bị kỷ luật và bồi thường vật chất",0.4280,0.2602,incorrect,0
+099,"Khi ra vào cổng trường, sinh viên cần tuân thủ những quy định nào?","Nghĩa vụ sinh viên:
+• Học tập:
+  - Thực hiện kế hoạch và chương trình học
+  - Tham gia đầy đủ các hoạt động giáo dục
+  - Thực hiện nghiêm túc quy chế thi cử
+• Rèn luyện:
+  - Rèn luyện đạo đức, tác phong
+  - Tham gia hoạt động xã hội
+  - Giữ gìn và bảo vệ tài sản
+• Kỷ luật:
+  - Chấp hành nội quy, quy định
+  - Đóng học phí đúng hạn
+  - Khai báo thông tin trung thực
+• Văn hóa:
+  - Tôn trọng giảng viên, cán bộ
+  - Đoàn kết, giúp đỡ bạn bè
+  - Giữ gìn uy tín nhà trường","Quy định ra vào cổng trường: • Trang phục: Ăn mặc lịch sự, nghiêm túc, gọn gàng • Thẻ sinh viên: Bắt buộc đeo thẻ khi ra vào cổng • Xe cộ: Xe máy/xe đạp phải xuống xe, tắt máy, dắt bộ • Tốc độ: Không quá 10 km/h trong khuôn viên • Đỗ xe: Đúng nơi quy định • Xuất trình thẻ khi được yêu cầu bởi bảo vệ • Giữ trật tự, không gây ồn trong khuôn viên • Tuân thủ hướng dẫn của bảo vệ và cán bộ trường Lưu ý: Sinh viên quên thẻ cần liên hệ phòng CTSV để được hỗ trợ.",0.6338,0.6360,incorrect,0
+100,Sinh viên có được hút thuốc không?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Nội quy lớp học nghiêm cấm: Xúc phạm người khác Gian lận học tập/thi cử Mang chất cấm Gây bẩn, gây rối Đánh bạc, ma túy, rượu bia Dùng điện thoại/ăn quà vặt trong giờ học Hút thuốc lá là một trong những hành vi bị cấm nghiêm tại Học viện",0.4129,0.2602,incorrect,0
+101,Thẻ sinh viên có những tác dụng gì?,"Thẻ sinh viên:
+• Mục đích: Quản lý sinh viên, nâng cao trách nhiệm, an ninh
+• Cấp phát:
+  - Lần đầu: Miễn phí khi nhập học
+  - Cấp lại: Có lệ phí, làm lại hợp đồng
+• Phạm vi sử dụng:
+  - Ra vào Học viện
+  - Thẻ dự thi
+  - Thẻ thư viện
+  - Thẻ KTX
+  - Xác nhận nhân thân
+• Trách nhiệm:
+  - Giữ gìn, đeo thẻ trong khuôn viên
+  - Xuất trình khi được yêu cầu
+  - Không cho mượn/thay đổi thông tin
+  - Không lợi dụng danh nghĩa
+  • Trường hợp mất thẻ:
+  - Đến phòng CTSV để xin cấp lại
+  - Sinh viên khi bị mất thẻ hoặc đổi thẻ (do thay đổi thông tin ghi trên thẻ hoặc bị hư hỏng, mất mát trong quá trình sử dụng) phải làm lại hợp đồng phát hành thẻ.","Thẻ sinh viên: • Cấp phát: Miễn phí lần đầu khi nhập học, cấp lại có lệ phí • Phạm vi sử dụng: Ra vào Học viện Thẻ dự thi Thẻ thư viện Thẻ KTX (nếu ở nội trú) Xác nhận nhân thân • Sinh viên được dùng thẻ để hưởng các quyền ưu đãi, ưu tiên",0.8865,0.4646,correct,1
+102,Trách nhiệm của sinh viên đối với thẻ sinh viên là gì?,"Thông tin chi tiết về thẻ sinh viên:
+• Quy trình làm thẻ:
+  - Nộp ảnh 3x4 nền xanh
+  - Điền form thông tin
+  - Chờ 2 tuần để nhận thẻ
+• Trường hợp mất thẻ:
+  - Làm đơn tại P.CTSV
+  - Nộp lệ phí làm lại
+  - Thời gian chờ: 1 tuần
+• Sử dụng thẻ:
+  - Xuất trình khi vào trường
+  - Dùng để mượn sách
+  - Dùng làm thẻ ATM (nếu liên kết)","Thẻ sinh viên - Trách nhiệm: Giữ gìn, đeo thẻ trong khuôn viên khi học tập/thi cử/giao tiếp Xuất trình khi được yêu cầu Không cho mượn/thay đổi thông tin Không lợi dụng danh nghĩa • Sinh viên không được sử dụng thẻ của người khác hoặc cho mượn thẻ",0.7452,0.4747,correct,1
+103,Cấu trúc email sinh viên PTIT như thế nào?,"Email sinh viên:
+• Địa chỉ đăng nhập: http://mail.student.ptithcm.edu.vn
+• Cấu trúc email: [Mã sinh viên]@student.ptithcm.edu.vn
+• Email lớp: [Tên lớp]@student.ptithcm.edu.vn
+• Mật khẩu mặc định: 12345678
+• Lưu ý:
+  - Thay đổi mật khẩu ngay lần đầu
+  - Gõ đầy đủ đuôi @student.ptithcm.edu.vn
+  - Mất mật khẩu: Mang thẻ SV đến P.CTSV
+  - Bắt buộc dùng email này khi liên hệ
+  - Thường xuyên kiểm tra thông báo",Email sinh viên: • Cấu trúc email: [Mã sinh viên]@student. ptithcm. edu. vn (Ví dụ: n24cqcn001@student. ptithcm. edu. vn) • Mật khẩu mặc định: 12345678 • Lưu ý: Thay đổi mật khẩu ngay lần đầu đăng nhập • Địa chỉ đăng nhập: http: //mail. student. ptithcm. edu. vn,0.9379,0.9382,incorrect,0
+104,Địa chỉ đăng nhập email sinh viên là gì?,"Email sinh viên:
+• Địa chỉ đăng nhập: http://mail.student.ptithcm.edu.vn
+• Cấu trúc email: [Mã sinh viên]@student.ptithcm.edu.vn
+• Email lớp: [Tên lớp]@student.ptithcm.edu.vn
+• Mật khẩu mặc định: 12345678
+• Lưu ý:
+  - Thay đổi mật khẩu ngay lần đầu
+  - Gõ đầy đủ đuôi @student.ptithcm.edu.vn
+  - Mất mật khẩu: Mang thẻ SV đến P.CTSV
+  - Bắt buộc dùng email này khi liên hệ
+  - Thường xuyên kiểm tra thông báo",Email sinh viên: • Địa chỉ đăng nhập: http: //mail. student. ptithcm. edu. vn • Mật khẩu mặc định: 12345678 • Lưu ý: Sinh viên phải thay đổi mật khẩu ngay lần đầu đăng nhập để bảo mật • Gõ đầy đủ đuôi @student. ptithcm. edu. vn • Bắt buộc dùng email này khi liên hệ • Thường xuyên kiểm tra thông báo,0.8934,0.8918,correct,1
+105,Những hành vi nào bị nghiêm cấm trong ký túc xá? A10: Nội quy Ký túc xá nghiêm cấm:,"Nội quy Ký túc xá:
+• Nghĩa vụ sinh viên nội trú:
+  - Đăng ký tạm trú theo quy định
+  - Chấp hành quy định giờ giấc
+  - Tiết kiệm điện nước
+  - Phòng chống cháy nổ
+  - Nộp phí đúng hạn
+  - Tham gia hoạt động văn hóa, thể thao
+• Nghiêm cấm:
+  - Cải tạo phòng, câu điện
+  - Uống rượu bia, nấu ăn trong phòng
+  - Tụ tập đông người
+  - Đưa người lạ vào phòng
+  - Tàng trữ vật cấm
+  - Tổ chức đánh bạc, mại dâm",,0.0000,0.3968,incorrect,0
+106,Nghĩa vụ của sinh viên nội trú trong ký túc xá là gì?,"Nội quy Ký túc xá:
+• Nghĩa vụ sinh viên nội trú:
+  - Đăng ký tạm trú theo quy định
+  - Chấp hành quy định giờ giấc
+  - Tiết kiệm điện nước
+  - Phòng chống cháy nổ
+  - Nộp phí đúng hạn
+  - Tham gia hoạt động văn hóa, thể thao
+• Nghiêm cấm:
+  - Cải tạo phòng, câu điện
+  - Uống rượu bia, nấu ăn trong phòng
+  - Tụ tập đông người
+  - Đưa người lạ vào phòng
+  - Tàng trữ vật cấm
+  - Tổ chức đánh bạc, mại dâm","Nội quy Ký túc xá - Nghĩa vụ sinh viên nội trú: Đăng ký tạm trú theo quy định pháp luật Chấp hành quy định giờ giấc, tiếp khách, giờ tự học Tiết kiệm điện nước Phòng chống cháy nổ Nộp phí nội trú đúng hạn Tham gia hoạt động văn hóa, thể thao xây dựng KTX văn minh",0.8326,0.3968,correct,1
+107,Quy trình đăng ký môn học bao gồm những bước nào?,"Quy trình đăng ký môn học:
+1. Thông báo ĐKMH (6 tuần trước học kỳ)
+2. Liên hệ cố vấn học tập tư vấn
+3. Đăng ký môn học trực tuyến (3 tuần trước)
+4. Xem và điều chỉnh TKB (1 tuần trước)
+5. Điều chỉnh kế hoạch nếu cần (tuần đầu)
+6. Đóng học phí (tuần 2-6) Lưu ý:
+• Đăng ký qua hệ thống uis.ptithcm.edu.vn
+• Không đóng học phí = chưa đăng ký
+• Có thể điều chỉnh trong tuần đầu",Quy trình đăng ký môn học: Thông báo ĐKMH (Phòng Giáo vụ - 6 tuần trước học kỳ) Liên hệ cố vấn học tập tư vấn Đăng ký môn học trực tuyến (3 tuần trước học kỳ) Xem và điều chỉnh TKB (1 tuần trước học kỳ) Điều chỉnh kế hoạch nếu cần (tuần đầu) Đóng học phí (từ tuần 2 đến tuần 6 của học kỳ),0.9253,0.9226,correct,1
+108,Hình thức xử lý kỷ luật đối với sinh viên thi hộ hoặc nhờ người thi hộ là gì?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊",Kỷ luật sinh viên: • Thi hộ hoặc nhờ thi hộ: Lần 1: Đình chỉ học tập 1 năm Lần 2: Buộc thôi học • Gian lận thi cử: Xử lý theo quy chế thi • Sinh viên vi phạm sẽ bị xử lý nghiêm minh,0.4785,0.4649,incorrect,0
+109,"Hình thức xử lý kỷ luật đối với sinh viên sử dụng hồ sơ, văn bằng, chứng chỉ giả là gì?","Thông tin chi tiết về thẻ sinh viên:
+• Quy trình làm thẻ:
+  - Nộp ảnh 3x4 nền xanh
+  - Điền form thông tin
+  - Chờ 2 tuần để nhận thẻ
+• Trường hợp mất thẻ:
+  - Làm đơn tại P.CTSV
+  - Nộp lệ phí làm lại
+  - Thời gian chờ: 1 tuần
+• Sử dụng thẻ:
+  - Xuất trình khi vào trường
+  - Dùng để mượn sách
+  - Dùng làm thẻ ATM (nếu liên kết)","Kỷ luật sinh viên: • Sử dụng văn bằng, chứng chỉ giả làm điều kiện trúng tuyển/tốt nghiệp: Buộc thôi học Thu hồi văn bằng đã cấp • Đây là vi phạm nghiêm trọng, sinh viên sẽ bị xử lý theo quy định",0.5751,0.4747,incorrect,0
+110,Những nghĩa vụ cơ bản của sinh viên là gì?,"Nghĩa vụ sinh viên:
+• Học tập:
+  - Thực hiện kế hoạch và chương trình học
+  - Tham gia đầy đủ các hoạt động giáo dục
+  - Thực hiện nghiêm túc quy chế thi cử
+• Rèn luyện:
+  - Rèn luyện đạo đức, tác phong
+  - Tham gia hoạt động xã hội
+  - Giữ gìn và bảo vệ tài sản
+• Kỷ luật:
+  - Chấp hành nội quy, quy định
+  - Đóng học phí đúng hạn
+  - Khai báo thông tin trung thực
+• Văn hóa:
+  - Tôn trọng giảng viên, cán bộ
+  - Đoàn kết, giúp đỡ bạn bè
+  - Giữ gìn uy tín nhà trường","Nghĩa vụ sinh viên: • Học tập: Thực hiện nghiêm chỉnh quy chế của Học viện, trung thực trong học tập • Rèn luyện: Rèn luyện đạo đức, tác phong, tham gia hoạt động xã hhội • Kỷ luật: Đóng học phí đúng quy định, khai báo thông tin cá nhân trung thực • Văn hóa: Tôn trọng giảng viên, đoàn kết với bạn bè, xây dựng hình ảnh Học viện",0.9013,0.3864,correct,1
+111,Ban cán sự lớp có những nhiệm vụ gì?,"Nhiệm vụ của Ban cán sự lớp:
+• Tổ chức thực hiện nhiệm vụ học tập, rèn luyện theo kế hoạch
+• Đôn đốc sinh viên chấp hành nội quy, quy chế
+• Xây dựng nếp sống văn minh, tự giác
+• Đại diện lớp liên hệ với các đơn vị trong Học viện
+• Phối hợp với Chi đoàn tổ chức hoạt động
+• Họp định kỳ với Phòng CTSV
+• Tham gia đầy đủ các buổi họp của Nhà trường","Nhiệm vụ của Ban cán sự lớp: • Tổ chức thực hiện nhiệm vụ học tập, rèn luyện theo kế hoạch • Đôn đốc sinh viên chấp hành nội quy, quy chế • Đại diện lớp liên hệ với các đơn vị trong Học viện • Phối hợp với Chi đoàn tổ chức hoạt động • Họp định kỳ với Phòng CTSV • Tham gia đầy đủ các buổi họp do Nhà trường triệu tập",0.9684,0.3266,correct,1
+112,Điều kiện cơ bản để nhận học bổng là gì?,"Điều kiện nhận học bổng:
+• Học bổng đâù vào:
+  - Dành cho sinh viên có kết quả cao trong kỳ thi THPT quốc gia hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế dành cho học sinh THPT, đã trúng tuyển và đã nhập học tại Học viện Cơ sở theo quy định về tuyển sinh.
+• Học bổng khuyến khích:
+  - Điểm TB từ 3.2 trở lên
+  - Điểm rèn luyện từ 80
+  - Không nợ môn
+  - Tích lũy đủ số tín chỉ theo kế hoạch
+• Học bổng tài trợ:
+  - Điểm TB từ 3.0
+  - Hoàn cảnh khó khăn
+  - Tích cực hoạt động
+  - Được giới thiệu bởi khoa/trường
+• Học bổng vượt khó:
+  - Điểm TB từ 2.5
+  - Hoàn cảnh đặc biệt khó khăn
+  - Có xác nhận địa phương
+  - Tích cực tham gia hoạt động","Điều kiện nhận học bổng khuyến khích: Điểm TB học kỳ từ 3. 2 trở lên (thang điểm 4) Điểm rèn luyện từ 80 điểm Không nợ môn, không có học phần bị điểm F Tích lũy đủ số tín chỉ theo kế hoạch Không vi phạm quy chế nhà trường",0.8128,0.8014,correct,1
+113,Học bổng khuyến khích học tập có giá trị tối đa bao nhiêu?,"Giá trị các loại học bổng:
+• Học bổng khuyến khích:
+  - Xuất sắc: 8-10 triệu/kỳ (120% học phí)
+  - Giỏi: 6-8 triệu/kỳ (100% học phí)
+  - Khá: 4-6 triệu/kỳ (80% học phí)
+• Học bổng doanh nghiệp:
+  - Viettel: 30-50 triệu/năm
+  - VNPT: 24-36 triệu/năm
+  - FPT: 45 triệu/năm
+• Học bổng đặc biệt:
+  - Trao đổi quốc tế: 100% chi phí
+  - Nghiên cứu: 20-30 triệu/đề tài
+  - Vượt khó: 5-10 triệu/năm
+• Điều kiện duy trì:
+  - Duy trì kết quả học tập
+  - Tham gia hoạt động theo yêu cầu
+  - Báo cáo định kỳ với nhà tài trợ",Giá trị học bổng khuyến khích: • Xuất sắc: 8-10 triệu/kỳ (120% học phí) - tối đa 24 triệu đồng/học kỳ • Giỏi: 6-8 triệu/kỳ (100% học phí) • Khá: 4-6 triệu/kỳ (80% học phí) • Dành cho sinh viên đạt kết quả tốt và tích lũy đủ tín chỉ,0.8729,0.8705,correct,1
+114,Học bổng đầu vào dành cho đối tượng nào?,"Điều kiện nhận học bổng:
+• Học bổng đâù vào:
+  - Dành cho sinh viên có kết quả cao trong kỳ thi THPT quốc gia hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế dành cho học sinh THPT, đã trúng tuyển và đã nhập học tại Học viện Cơ sở theo quy định về tuyển sinh.
+• Học bổng khuyến khích:
+  - Điểm TB từ 3.2 trở lên
+  - Điểm rèn luyện từ 80
+  - Không nợ môn
+  - Tích lũy đủ số tín chỉ theo kế hoạch
+• Học bổng tài trợ:
+  - Điểm TB từ 3.0
+  - Hoàn cảnh khó khăn
+  - Tích cực hoạt động
+  - Được giới thiệu bởi khoa/trường
+• Học bổng vượt khó:
+  - Điểm TB từ 2.5
+  - Hoàn cảnh đặc biệt khó khăn
+  - Có xác nhận địa phương
+  - Tích cực tham gia hoạt động","Điều kiện nhận học bổng đầu vào: Dành cho sinh viên có kết quả cao trong kỳ thi THPT quốc gia Hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế dành cho học sinh THPT Đã trúng tuyển và đã nhập học tại Học viện theo quy định về tuyển sinh Có thể nhận từ 50% đến 100% học phí năm đầu",0.8606,0.8569,correct,1
+115,Học bổng chính sách dành cho những đối tượng nào?,"Điều kiện nhận học bổng:
+• Học bổng đâù vào:
+  - Dành cho sinh viên có kết quả cao trong kỳ thi THPT quốc gia hoặc các kỳ thi học sinh giỏi quốc gia, quốc tế dành cho học sinh THPT, đã trúng tuyển và đã nhập học tại Học viện Cơ sở theo quy định về tuyển sinh.
+• Học bổng khuyến khích:
+  - Điểm TB từ 3.2 trở lên
+  - Điểm rèn luyện từ 80
+  - Không nợ môn
+  - Tích lũy đủ số tín chỉ theo kế hoạch
+• Học bổng tài trợ:
+  - Điểm TB từ 3.0
+  - Hoàn cảnh khó khăn
+  - Tích cực hoạt động
+  - Được giới thiệu bởi khoa/trường
+• Học bổng vượt khó:
+  - Điểm TB từ 2.5
+  - Hoàn cảnh đặc biệt khó khăn
+  - Có xác nhận địa phương
+  - Tích cực tham gia hoạt động","Quyền lợi sinh viên - Học bổng chính sách: • Nhận học bổng, trợ cấp • Miễn giảm học phí theo quy định - tối đa 100% học phí • Sinh viên thuộc diện chính sách (con thương binh, hộ nghèo/cận nghèo, dân tộc thiểu số, khuyết tật, mồ côi) được xét cấp mỗi học kỳ • Vay vốn học tập để trang trải chi phí",0.7558,0.7378,correct,1
+116,Học viện vay vốn sinh viên là gì?,"Điều kiện vay vốn:
+• Vay NHCSXH:
+  - Là sinh viên chính quy
+  - Hoàn cảnh khó khăn
+  - Có xác nhận địa phương
+• Vay tín chấp:
+  - Điểm TB từ 2.5
+  - Không nợ môn
+  - Có người bảo lãnh
+• Yêu cầu hồ sơ:
+  - Đơn xin vay vốn
+  - Giấy xác nhận SV
+  - Sổ hộ khẩu, CMND
+  - Giấy xác nhận khó khăn","Điều kiện vay vốn: • Vay NHCSXH: Có! Học viện hỗ trợ sinh viên có hoàn cảnh khó khăn Là sinh viên chính quy Hoàn cảnh khó khăn, có xác nhận địa phương • Vay tín chấp: Điểm TB từ 2. 5, không nợ môn, có người bảo lãnh • Để học tập và trang trải chi phí sinh hoạt",0.8823,0.8619,correct,1
+117,Em muốn gửi thắc mắc về học vụ thì liên hệ ai?,"Quy trình một cửa:
+1. Nhận mẫu đơn và hướng dẫn
+2. Nộp hồ sơ tại P.CTSV
+3. Kiểm tra và đối chiếu lệ phí
+4. Hoàn thiện nếu thiếu
+5. Nhận kết quả qua email
+6. Lưu trữ hồ sơ Dịch vụ:
+• Xác nhận sinh viên
+• Giải đáp thắc mắc
+• Tiếp nhận phản ánh
+• Hỗ trợ chế độ chính sách","Thông tin chi tiết các phòng ban: • Phòng Công tác Sinh viên: Địa điểm: Tầng 1, nhà A1 Nhiệm vụ: Quản lý sinh viên, học bổng • Liên hệ phòng Công Tác sinh viên để biết thêm chi tiết • Phòng Đào tạo & KHCN: Tầng 1, nhà A2 • Phòng Giáo vụ: Tầng 2, nhà A2",0.6145,0.6142,incorrect,0
+118,Trách nhiệm chính của Cố vấn học tập (CVHT) là gì?,"Cố vấn học tập là người hỗ trợ sinh viên trong quá trình học tập và rèn luyện:
+• Hướng dẫn đăng ký môn học, lập kế hoạch học tập
+• Tư vấn định hướng nghề nghiệp, chọn nơi thực tập, đề tài khóa luận
+• Theo dõi tình hình học tập, điểm rèn luyện, hỗ trợ giải quyết khó khăn
+• Hỗ trợ liên hệ gia đình, bảo vệ quyền lợi sinh viên
+• Giải đáp thắc mắc về quy chế, quy định đào tạo
+Sinh viên nên chủ động liên hệ với cố vấn học tập khi cần hỗ trợ về học tập, định hướng nghề nghiệp hoặc các vấn đề cá nhân liên quan đến quá trình học tại trường.","Cố vấn học tập hỗ trợ sinh viên trong quá trình học tập và rèn luyện: • Hướng dẫn hiểu về truyền thống, tầm nhìn của Học viện • Hướng dẫn đăng ký môn học, lập kế hoạch học tập • Tư vấn định hướng nghề nghiệp, chọn nơi thực tập, đề tài khóa luận • Hỗ trợ tìm kiếm học liệu • Giải đáp thắc mắc về quy chế, quy định đào tạo",0.8872,0.3465,correct,1
+119,Cố vấn học tập có những nghĩa vụ gì đối với sinh viên?,"Cố vấn học tập là người hỗ trợ sinh viên trong quá trình học tập và rèn luyện:
+• Hướng dẫn đăng ký môn học, lập kế hoạch học tập
+• Tư vấn định hướng nghề nghiệp, chọn nơi thực tập, đề tài khóa luận
+• Theo dõi tình hình học tập, điểm rèn luyện, hỗ trợ giải quyết khó khăn
+• Hỗ trợ liên hệ gia đình, bảo vệ quyền lợi sinh viên
+• Giải đáp thắc mắc về quy chế, quy định đào tạo
+Sinh viên nên chủ động liên hệ với cố vấn học tập khi cần hỗ trợ về học tập, định hướng nghề nghiệp hoặc các vấn đề cá nhân liên quan đến quá trình học tại trường.","Cố vấn học tập: • Thường xuyên liên hệ, nắm bắt tình hình học tập và rèn luyện của sinh viên • Theo dõi điểm rèn luyện, hỗ trợ giải quyết khó khăn • Quan tâm sinh viên có hoàn cảnh đặc biệt • Hỗ trợ liên hệ gia đình, bảo vệ quyền lợi sinh viên • Phối hợp hỗ trợ giải quyết khó khăn",0.7850,0.3465,correct,1
+120,Quy trình sinh viên theo quy chế một cửa bao gồm những bước nào?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Quy trình một cửa: Sinh viên nhận mẫu đơn và hướng dẫn, đăng ký online/nộp trực tiếp P. CTSV tiếp nhận, kiểm tra hồ sơ và đối chiếu lệ phí Hoàn thiện nếu thiếu hồ sơ Các đơn vị chức năng trả lời qua email Bộ phận một cửa nhận kết quả và trả lời sinh viên Cập nhật tình hình và lưu trữ hồ sơ",0.4035,0.2602,incorrect,0
+121,Trời hôm nay có mưa không?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+122,Có quán cà phê nào gần trường không?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+123,Cách sửa máy tính bị màn hình xanh?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+124,Điện thoại iPhone 15 giá bao nhiêu?,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+125,PTIT có bao nhiêu sinh viên,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+126,PTIT có bao nhiêu giảng viên,"Câu lạc bộ tại PTIT:
+• Văn hóa Nghệ thuật:
+  - Đội Văn nghệ
+  - CLB Guitar (PGC)
+• Thể dục Thể thao:
+  - CLB Bóng chuyền
+  - CLB Bóng rổ
+  - CLB Cờ
+• Học thuật:
+  - CLB Lập trình (ITMC)
+  - CLB Điện tử (E-Club)
+  - CLB Tiếng Anh
+  - CLB An toàn thông tin
+• Công tác xã hội:
+  - Đội Sinh viên tình nguyện
+  - CLB Kết nối
+• Kỹ năng mềm:
+  - CLB 37 độ Sinh viên
+  - CLB Truyền thông (CMC)
+  - CLB Kỹ năng (BMA)","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.4417,0.2991,incorrect,0
+127,PTIT có doanh thu như thế nào,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+128,Sinh viên hay sử dụng máy tính nào,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+129,Giảng viên nào trên 50 tuổi đang dạy tại trường,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
+130,Nhân viên bảo vệ của trường tên gì,"Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅
+Bạn có thể:
+• Kiểm tra lại cách hỏi
+• Tìm hiểu thông tin trên website: ptithcm.edu.vn
+• Liên hệ trực tiếp phòng ban liên quan
+• Hoặc hỏi tôi về chủ đề khác Tôi luôn sẵn sàng hỗ trợ bạn! 😊","Xin lỗi, hiện tại tôi chưa có thông tin về vấn đề này. 😅 • Kiểm tra lại cách hỏi • Tìm hiểu thông tin trên website: ptithcm. edu. vn • Liên hệ trực tiếp phòng ban liên quan • Hoặc hỏi tôi về chủ đề khác",0.8991,0.2602,correct,1
